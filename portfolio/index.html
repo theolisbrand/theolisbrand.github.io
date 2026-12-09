@@ -30,6 +30,138 @@
         <link rel="stylesheet" href="assets/css/main.css">
         <!--<< Dark.css >>-->
         <link rel="stylesheet" href="assets/css/dark.css">
+        
+/* OLIS PORTFOLIO HEADER */
+.olis-portfolio-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    padding: 25px 50px;
+}
+
+.olis-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.olis-header-logo img {
+    max-width: 150px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.olis-menu-toggle {
+    width: 48px;
+    height: 48px;
+    border: 0;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.olis-menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 2px;
+    background: #fff;
+    transition: all .3s ease;
+}
+
+.olis-menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.65);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+    transition: all .3s ease;
+}
+
+.olis-slide-menu {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 400px;
+    max-width: 90%;
+    height: 100vh;
+    background: #111;
+    color: #fff;
+    z-index: 1001;
+    padding: 35px;
+    transition: right .4s ease;
+}
+
+.olis-menu-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.olis-menu-top img {
+    max-width: 145px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.olis-menu-close {
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.olis-slide-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.olis-slide-menu ul li a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.olis-slide-menu ul li a:hover {
+    color: #aaa;
+}
+
+body.olis-menu-open .olis-menu-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+body.olis-menu-open .olis-slide-menu {
+    right: 0;
+}
+
+@media (max-width: 767px) {
+    .olis-portfolio-header {
+        padding: 20px;
+    }
+
+    .olis-header-logo img {
+        max-width: 125px;
+    }
+
+    .olis-slide-menu {
+        padding: 25px;
+    }
+}
+
     </head>
     <body class="dark-bg-one">
 
@@ -52,784 +184,56 @@
             <div class="mouseCursor cursor-outer"></div>
             <div class="mouseCursor cursor-inner"></div>
 
-            <header class="header-section header-1" id="sticky-header">
-               <div class="container">
-                 <div class="header-main">
+            
+<!-- OLIS PORTFOLIO HEADER -->
+<header class="olis-portfolio-header">
+    <div class="olis-header-inner">
 
-                    <!-- ===================== DESKTOP NAVBAR ===================== -->
-                    <nav class="navbar p-0 navbar-expand-xl d-none d-xl-flex">
-                        <a class="navbar-brand" href="index-dark.html">
-                            <img src="assets/img/logo/white-logo.svg" alt="logo">
-                        </a>
+        <!-- LOGO -->
+        <a href="https://theolisbrand.github.io/" class="olis-header-logo">
+            <img src="../img/logo-header.png" alt="The OLIS Brand">
+        </a>
 
-                            <button class="navbar-toggler" type="button"
-                                data-bs-toggle="collapse"
-                                data-bs-target="#navbarSupportedContent"
-                                aria-controls="navbarSupportedContent"
-                                aria-expanded="false"
-                                aria-label="Toggle navigation">
-                                <span class="navbar-toggler-icon"></span>
-                            </button>
+        <!-- HAMBURGER -->
+        <button class="olis-menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    </div>
+</header>
 
-                                <ul class="navbar-nav mx-auto mb-lg-0">
+<!-- SLIDE-OUT MENU -->
+<div class="olis-menu-overlay"></div>
 
-                                   <!-- HOME -->
-                                    <li class="nav-item menu-thumb">
-                                        <a class="nav-link active" href="#">
-                                            Home <i class="fas fa-chevron-down"></i>
-                                        </a>
-                                        <ul class="sub-menu has-homemenu list-unstyled">
-                                            <li>
-                                                <div class="homemenu-items">
-                                                    <div class="row gy-3 row-cols-xl-5 row-cols-md-2 row-cols-2">
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-1.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index.html" class="hometitle">
-                                                                   Digital Agency (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-1.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark.html" class="hometitle">
-                                                                   Digital Agency (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-2.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-2.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-2.html" class="hometitle">
-                                                                   Design Studio (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-2.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-2.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-2.html" class="hometitle">
-                                                                   Design Studio (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-3.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-3.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-3.html" class="hometitle">
-                                                                   Creative Agency (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-3.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-3.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-3.html" class="hometitle">
-                                                                   Creative Agency (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-4.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-4.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-4.html" class="hometitle">
-                                                                   Modern Agency (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-4.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-4.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-4.html" class="hometitle">
-                                                                   Modern Agency (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-5.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-5.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-5.html" class="hometitle">
-                                                                   Marketing Agency (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-5.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-5.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-5.html" class="hometitle">
-                                                                   Marketing Agency (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-6.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-6.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-6.html" class="hometitle">
-                                                                   video production agency  (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-6.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-6.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-6.html" class="hometitle">
-                                                                  video production agency  (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-7.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-7.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-7.html" class="hometitle">
-                                                                  Agency Portfolio  (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-7.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-7.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-7.html" class="hometitle">
-                                                                  Agency Portfolio  (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-13.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-8.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-8.html" class="hometitle">
-                                                                 Startup Agency  (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-13.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-8.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-8.html" class="hometitle">
-                                                                  Startup Agency  (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-14.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-9.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-9.html" class="hometitle">
-                                                                 Personal portfolio   (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-14.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-9.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-9.html" class="hometitle">
-                                                                  Personal portfolio   (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                         <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-15.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-10.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-10.html" class="hometitle">
-                                                                 Designer   (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-15.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="index-dark-10.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="index-dark-10.html" class="hometitle">
-                                                                  Designer   (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-8.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-parallax.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-parallax.html" class="hometitle">
-                                                                 portfolio parallax (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-8.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-parallax-dark.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-parallax-dark.html" class="hometitle">
-                                                                  portfolio parallax (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-9.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="smart-portfolio.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="smart-portfolio.html" class="hometitle">
-                                                                 smart-portfolio (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-9.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="smart-portfolio-dark.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="smart-portfolio-dark.html" class="hometitle">
-                                                                  smart-portfolio (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-10.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-minimal.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-minimal.html" class="hometitle">
-                                                                 portfolio-minimal (Light)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-dark-10.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-minimal-dark.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-minimal-dark.html" class="hometitle">
-                                                                  portfolio-minimal (Dark)
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-11.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-horizontal.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-horizontal.html" class="hometitle">
-                                                                    portfolio horizontal
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                        <div class="col homemenu">
-                                                            <div class="homemenu-thumb">
-                                                                <img src="assets/img/header/home-12.jpg" alt="img">
-                                                                <div class="demo-button">
-                                                                   <a class="theme-btn" href="portfolio-vertical.html">
-                                                                        Demo Page <i class="fa-solid fa-arrow-up-right"></i>
-                                                                    </a>
-                                                                </div>
-                                                            </div>
-                                                            <div class="homemenu-content text-center">
-                                                                <a href="portfolio-vertical.html" class="hometitle">
-                                                                    portfolio vertical
-                                                                </a>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </li>
+<nav class="olis-slide-menu" aria-label="Main navigation">
 
-                                    <!-- ABOUT -->
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="about-dark.html">About Us</a>
-                                    </li>
+    <div class="olis-menu-top">
+        <a href="https://theolisbrand.github.io/">
+            <img src="../img/logo-sidebar.png" alt="The OLIS Brand">
+        </a>
 
-                                    <!-- SERVICES -->
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="#">
-                                            Services <i class="fas fa-chevron-down"></i>
-                                        </a>
-                                        <ul class="sub-menu list-unstyled">
-                                            <li><a href="service-dark.html">Service Page</a></li>
-                                            <li><a href="service-details-dark.html">Service Details</a></li>
-                                        </ul>
-                                    </li>
+        <button class="olis-menu-close" type="button"
+                aria-label="Close navigation">
+            &times;
+        </button>
+    </div>
 
-                                    <!-- PAGES -->
-                                    <li class="has-dropdown nav-item">
-                                        <a class="nav-link" href="javascript:void(0)">
-                                            Pages <i class="fas fa-chevron-down"></i>
-                                        </a>
+    <ul>
+        <li>
+            <a href="https://theolisbrand.github.io/">
+                Back to Home <span>&#8599;</span>
+            </a>
+        </li>
+    </ul>
 
-                                        <ul class="sub-menu list-unstyled">
-                                           
-                                            <li class="has-dropdown">
-                                                <a href="javascript:void(0)">
-                                                    Portfolio <i class="fas fa-angle-right"></i>
-                                                </a>
-                                                <ul class="sub-menu list-unstyled">
-                                                    <li><a href="project-dark.html">Portfolio page</a></li>
-                                                    <li><a href="project-details-dark.html">Portfolio Details</a></li>
-                                                </ul>
-                                            </li>
+</nav>
+<!-- /OLIS PORTFOLIO HEADER -->
 
-                                            <!-- Projects -->
-                                            <li class="has-dropdown">
-                                                <a href="javascript:void(0)">
-                                                    Team <i class="fas fa-angle-right"></i>
-                                                </a>
-                                                <ul class="sub-menu list-unstyled">
-                                                    <li><a href="team-dark.html">Team page</a></li>
-                                                    <li><a href="team-details-dark.html">Team Details</a></li>
-                                                </ul>
-                                            </li>
-                                            <li><a href="faq-dark.html">Faq Page</a></li>
-                                            <li><a href="404-dark.html">404 Error</a></li>
-                                        </ul>
-                                    </li>
-
-                                    <!-- BLOG -->
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="#">
-                                            Blog <i class="fas fa-chevron-down"></i>
-                                        </a>
-                                        <ul class="sub-menu list-unstyled">
-                                            <li><a href="news-dark.html">Blog Standard</a></li>
-                                            <li><a href="news-details-dark.html">Blog Details</a></li>
-                                        </ul>
-                                    </li>
-
-                                    <!-- CONTACT -->
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="contact-dark.html">Contact</a>
-                                    </li>
-
-                                </ul>
-
-                                <div class="menu-right-info">
-                                    <a href="contact-dark.html" class="lets-talk-btn">
-                                        Let’s Talk
-                                    </a>
-                                    <div class="sidebar__toggle offcanvas-btn">
-                                        <span></span>
-                                        <span></span>
-                                        <span></span>
-                                    </div>
-                                </div>
-
-                            </div>
-                    </nav>
-
-                </div>
-               </div>
-
-                <div class="offcanvas-overlay position-fixed top-0 start-0 w-100 h-100"></div>
-                <div class="offcanvas-menu position-fixed">
-                    <div class="header-top d-flex align-items-center justify-content-between gap-4">
-                        <div class="logo">
-                            <a href="index-dark.html">
-                            <img src="assets/img/logo/white-logo.svg" alt="logo">
-                            </a>
-                        </div>
-                        <button class="offcasvas-close black-bg border-0 text-white d-flex align-items-center justify-content-center rounded-pill">
-                            <i class="fa-regular fa-xmark"></i>
-                        </button>
-                    </div>
-                    <span class="action-title">Happy You’re Here</span>
-                    <a href="contact-dark.html" class="news-btn">
-                        <span class="text">
-                            <span class="text-default">Know more us  <i class="fa-regular fa-arrow-up-right"></i></span>
-                            <span class="text-hover">Know more us  <i class="fa-regular fa-arrow-up-right"></i></span>
-                        </span>
-                    </a>
-                    <div class="offcanvas_gallery d-none d-lg-block">
-                        <img class="gallery_img" src="assets/img/header/offcanvas1.jpg" alt="gallery">
-                        <img class="gallery_img" src="assets/img/header/offcanvas2.jpg" alt="gallery">
-                        <img class="gallery_img" src="assets/img/header/offcanvas3.jpg" alt="gallery">
-                        <img class="gallery_img" src="assets/img/header/offcanvas4.jpg" alt="gallery">
-                    </div>
-                    <div class="off-contact-info">
-                    <span class="info-title">Contact Info</span>
-                    <div class="contact-details">
-                        <span class="sub-info">Phone</span>
-                        <p>
-                            <a href="tel:+18005550123">+1 (800) 555-0123</a>
-                        </p>
-                    </div>
-                    <div class="contact-details">
-                        <span class="sub-info">Email</span>
-                        <p>
-                            <a href="mailto:hello@agnex.com">hello@agnex.com</a>
-                        </p>
-                    </div>
-                    <div class="contact-details">
-                        <span class="sub-info">Location</span>
-                        <p>
-                            374 William S Canning Blvd USA
-                        </p>
-                    </div>
-                    </div>
-                    <div class="social-icon-list">
-                        <span class="follow-title">
-                            Follow us:
-                        </span>
-                        <div class="social-icon d-flex align-items-center">
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fab fa-vimeo-v"></i></a>
-                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                        </div>
-                        
-                    </div>
-                </div>
-
-                <!-- ===================== MOBILE MENU ===================== -->
-                <div class="mobile-menu-area d-block d-xl-none">
-
-                    <div class="container">
-                        <div class="mobile-topbar">
-                            <div class="d-flex justify-content-between align-items-center">
-
-                                <div class="logo">
-                                    <a href="index-dark.html">
-                                        <img src="assets/img/logo/white-logo.svg" alt="logo">
-                                    </a>
-                                </div>
-
-                                <div class="menu-search d-flex align-items-center gap-4">
-                                
-                                <div class="bars">
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-                               </div>
-
-                            </div>
-                            
-                        </div>
-                    </div>
-
-                    <div class="mobile-menu-overlay"></div>
-
-                    <div class="mobile-menu-main">
-
-                        <div class="logo">
-                            <a href="index-dark.html">
-                                <img src="assets/img/logo/white-logo.svg" alt="logo">
-                            </a>
-                        </div>
-
-                        <div class="close-mobile-menu">
-                            <i class="fas fa-times"></i>
-                        </div>
-
-                        <div class="menu-body">
-                            <div class="menu-list">
-                                <ul class="list-unstyled">
-
-                                   <li class="sub-mobile-menu">
-                                        <a href="javascript:void(0)">
-                                            Home <i class="fas fa-chevron-down float-end"></i>
-                                        </a>
-                                        <ul class="list-unstyled">
-                                            <li><a href="index.html">Digital Agency (Light)</a></li>
-                                            <li><a href="index-dark.html">Digital Agency (Dark)</a></li>
-                                            <li><a href="index-2.html">Design Studio (Light)</a></li>
-                                            <li><a href="index-dark-2.html">Design Studio (Dark)</a></li>
-                                            <li><a href="index-3.html">Creative Agency (Light)</a></li>
-                                            <li><a href="index-dark-3.html">Creative Agency (Dark)</a></li>
-                                            <li><a href="index-4.html">Modern Agency (Light)</a></li>
-                                            <li><a href="index-dark-4.html">Modern Agency (Dark)</a></li>
-                                            <li><a href="index-5.html">Marketing  Agency (Light)</a></li>
-                                            <li><a href="index-dark-5.html">Marketing  Agency (Dark)</a></li>
-                                            <li><a href="index-6.html">video production  Agency (Light)</a></li>
-                                            <li><a href="index-dark-6.html">video production  Agency (Dark)</a></li>
-                                            <li><a href="index-7.html">Agency Portfolio (Light)</a></li>
-                                            <li><a href="index-dark-7.html">Agency Portfolio (Dark)</a></li>
-                                            <li><a href="index-8.html">Startup Agency (Light)</a></li>
-                                            <li><a href="index-dark-8.html">Startup Agency (Dark)</a></li>
-                                            <li><a href="index-9.html">Personal portfolio (Light)</a></li>
-                                            <li><a href="index-dark-9.html">Personal portfolio (Dark)</a></li>
-                                            <li><a href="index-10.html">Designer (Light)</a></li>
-                                            <li><a href="index-dark-10.html">Designer (Dark)</a></li>
-                                            <li><a href="portfolio-parallax.html">portfolio parallax (Light)</a></li>
-                                            <li><a href="portfolio-parallax-dark.html">portfolio parallax (Dark)</a></li>
-                                            <li><a href="smart-portfolio.html">smart-portfolio (Light)</a></li>
-                                            <li><a href="smart-portfolio-dark.html">smart-portfolio (Dark)</a></li>
-                                            <li><a href="portfolio-minimal.html">portfolio-minimal (Light)</a></li>
-                                            <li><a href="portfolio-minimal-dark.html">portfolio-minimal (Dark)</a></li>
-                                            <li><a href="portfolio-horizontal.html">portfolio horizontal</a></li>
-                                            <li><a href="portfolio-vertical.html">portfolio vertical</a></li>
-                                        </ul>
-                                    </li>
-
-                                    <li><a href="about-dark.html">About Us</a></li>
-
-                                    <li class="sub-mobile-menu">
-                                        <a href="javascript:void(0)">
-                                            Services <i class="fas fa-chevron-down float-end"></i>
-                                        </a>
-                                        <ul class="list-unstyled">
-                                            <li><a href="service-dark.html">Service Page</a></li>
-                                            <li><a href="service-details-dark.html">Service Details</a></li>
-                                        </ul>
-                                    </li>
-
-                                     <li class="sub-mobile-menu has-dropdown">
-                                        <a href="javascript:void(0)">
-                                            Pages <i class="fas fa-chevron-down float-end"></i>
-                                        </a>
-                                        <ul class="list-unstyled">
-                                            <li class="sub-child-menu has-dropdown">
-                                                <a href="javascript:void(0)">
-                                                    Portfolio <i class="fas fa-chevron-down float-end"></i>
-                                                </a>
-                                                <ul class="list-unstyled">
-                                                    <li><a href="project-dark.html">Portfolio page</a></li>
-                                                    <li><a href="project-details-dark.html">Portfolio Details</a></li>
-                                                </ul>
-                                            </li>
-
-                                            <li class="sub-child-menu has-dropdown">
-                                                <a href="javascript:void(0)">
-                                                    Team <i class="fas fa-chevron-down float-end"></i>
-                                                </a>
-                                                <ul class="list-unstyled">
-                                                    <li><a href="team-dark.html">Team page</a></li>
-                                                    <li><a href="team-details-dark.html">Team Details</a></li>
-                                                </ul>
-                                            </li>
-                                            <li><a href="faq-dark.html">Faq Page</a></li>
-                                            <li><a href="404-dark.html">404 Error</a></li>
-                                        </ul>
-                                    </li>
-                                    <li class="sub-mobile-menu">
-                                        <a href="javascript:void(0)">
-                                            Blog <i class="fas fa-chevron-down float-end"></i>
-                                        </a>
-                                        <ul class="list-unstyled">
-                                            <li><a href="news-dark.html">Blog Standard</a></li>
-                                            <li><a href="news-details-dark.html">Blog Details</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a href="contact-dark.html">Contact</a></li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="off-contact-area">
-                            <div class="off-contact-info">
-                                <span class="info-title">Contact Info</span>
-                                <div class="contact-details">
-                                    <span class="sub-info">Phone</span>
-                                    <p>
-                                        <a href="tel:+18005550123">+1 (800) 555-0123</a>
-                                    </p>
-                                </div>
-                                <div class="contact-details">
-                                    <span class="sub-info">Email</span>
-                                    <p>
-                                        <a href="mailto:hello@agnex.com">hello@agnex.com</a>
-                                    </p>
-                                </div>
-                                <div class="contact-details">
-                                    <span class="sub-info">Location</span>
-                                    <p>
-                                        374 William S Canning Blvd USA
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="social-icon-list">
-                                <span class="follow-title">
-                                    Follow us:
-                                </span>
-                                <div class="social-icon d-flex align-items-center">
-                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
-                                    <a href="#"><i class="fab fa-vimeo-v"></i></a>
-                                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
-                                </div>
-                                
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-                <!-- ===================== MOBILE MENU END ===================== -->
-
-            </header>
 
            <div id="smooth-wrapper">
                 <div id="smooth-content">
@@ -1267,6 +671,31 @@
         <!--<< Main.js >>-->
         <script src="assets/js/main.js"></script>
         <script type="module" src="assets/js/distortion-img.js"></script>
+
         
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const toggle = document.querySelector(".olis-menu-toggle");
+    const close = document.querySelector(".olis-menu-close");
+    const overlay = document.querySelector(".olis-menu-overlay");
+
+    function openMenu() {
+        document.body.classList.add("olis-menu-open");
+        toggle.setAttribute("aria-expanded", "true");
+    }
+
+    function closeMenu() {
+        document.body.classList.remove("olis-menu-open");
+        toggle.setAttribute("aria-expanded", "false");
+    }
+
+    toggle.addEventListener("click", openMenu);
+    close.addEventListener("click", closeMenu);
+    overlay.addEventListener("click", closeMenu);
+
+});
+</script>
+
     </body>
 </html>
