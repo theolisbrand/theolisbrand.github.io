@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Projects | The OLIS Brand</title>
+<meta name="description" content="Explore creative projects by The OLIS Brand.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+    background:#101010;
+    color:#fff;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    height:100px;
+    padding:25px 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo img{
+    max-width:150px;
+    max-height:55px;
+}
+
+.menu{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.intro{
+    padding:65px 6% 45px;
+}
+
+.intro small{
+    color:#aaa;
+    text-transform:uppercase;
+    letter-spacing:3px;
+}
+
+.intro h1{
+    font-size:clamp(38px,6vw,76px);
+    font-weight:500;
+    margin:20px 0;
+}
+
+.intro p{
+    color:#aaa;
+    max-width:550px;
+    line-height:1.8;
+}
+
+.categories{
+    padding:20px 6% 100px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.category{
+    position:relative;
+    min-height:300px;
+    display:flex;
+    align-items:flex-end;
+    padding:28px;
+    text-decoration:none;
+    color:white;
+    overflow:hidden;
+    background:
+      linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,.05)),
+      var(--tile-image),
+      #292929;
+    background-size:cover;
+    background-position:center;
+    transition:transform .3s ease;
+}
+
+.category:hover{
+    transform:translateY(-5px);
+}
+
+.category h2{
+    font-size:25px;
+    font-weight:500;
+}
+
+.category span{
+    display:block;
+    color:#ccc;
+    font-size:12px;
+    margin-top:8px;
+}
+
+footer{
+    padding:30px 6%;
+    border-top:1px solid #333;
+    color:#888;
+    font-size:13px;
+}
+
+@media(max-width:900px){
+    .categories{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:600px){
+    header{height:80px}
+    .categories{grid-template-columns:1fr}
+    .category{min-height:260px}
+    .intro{padding-top:45px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="https://theolisbrand.github.io/">
+        <img src="../img/logo-header.png" alt="The OLIS Brand">
+    </a>
+    <a class="menu" href="https://theolisbrand.github.io/">
+        BACK TO HOME ↗
+    </a>
+</header>
+
+<section class="intro">
+    <small>THE OLIS BRAND / SELECTED WORK</small>
+    <h1>Explore Our Projects.</h1>
+    <p>
+        From brand identities to visual storytelling,
+        explore a collection of creative work across
+        different disciplines.
+    </p>
+</section>
+
+<section class="categories">
+
+    <a class="category" href="projects.html?category=branding"
+       style="--tile-image:url('assets/img/categories/branding.jpg')">
+        <div><h2>Brand Identity</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=logo-design"
+       style="--tile-image:url('assets/img/categories/logo-design.jpg')">
+        <div><h2>Logo Design</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=graphic-design"
+       style="--tile-image:url('assets/img/categories/graphic-design.jpg')">
+        <div><h2>Graphic Design</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=album-artwork"
+       style="--tile-image:url('assets/img/categories/album-artwork.jpg')">
+        <div><h2>Album Artwork</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=digital-art"
+       style="--tile-image:url('assets/img/categories/digital-art.jpg')">
+        <div><h2>Digital Art</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=photography"
+       style="--tile-image:url('assets/img/categories/photography.jpg')">
+        <div><h2>Photography</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=event-photography"
+       style="--tile-image:url('assets/img/categories/event-photography.jpg')">
+        <div><h2>Event Photography</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=product-photography"
+       style="--tile-image:url('assets/img/categories/product-photography.jpg')">
+        <div><h2>Product Photography</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=videography"
+       style="--tile-image:url('assets/img/categories/videography.jpg')">
+        <div><h2>Videography</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=motion-design"
+       style="--tile-image:url('assets/img/categories/motion-design.jpg')">
+        <div><h2>Motion Design</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=packaging"
+       style="--tile-image:url('assets/img/categories/packaging.jpg')">
+        <div><h2>Packaging & Merchandise</h2><span>Explore projects ↗</span></div>
+    </a>
+
+    <a class="category" href="projects.html?category=web-design"
+       style="--tile-image:url('assets/img/categories/web-design.jpg')">
+        <div><h2>Web Design</h2><span>Explore projects ↗</span></div>
+    </a>
+
+</section>
+
+<footer>
+    © The OLIS Brand. All rights reserved.
+</footer>
+
+</body>
+</html>
