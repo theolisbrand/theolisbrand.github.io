@@ -4,205 +4,488 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Explore Projects | The OLIS Brand</title>
-<meta name="description" content="Explore creative projects by The OLIS Brand.">
+<meta name="description" content="Explore creative projects, designs, photography and films by The OLIS Brand.">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-
-body{
-    background:#101010;
-    color:#fff;
-    font-family:Arial, sans-serif;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-header{
-    height:100px;
-    padding:25px 6%;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
 }
 
-.logo img{
-    max-width:150px;
-    max-height:55px;
+header {
+    min-height: 100px;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.menu{
-    color:#fff;
-    text-decoration:none;
-    font-size:14px;
+.logo img {
+    max-width: 150px;
+    max-height: 55px;
 }
 
-.intro{
-    padding:65px 6% 45px;
+.menu {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
 }
 
-.intro small{
-    color:#aaa;
-    text-transform:uppercase;
-    letter-spacing:3px;
+.intro {
+    padding: 65px 6% 55px;
 }
 
-.intro h1{
-    font-size:clamp(38px,6vw,76px);
-    font-weight:500;
-    margin:20px 0;
+.intro small {
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 3px;
 }
 
-.intro p{
-    color:#aaa;
-    max-width:550px;
-    line-height:1.8;
+.intro h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    font-weight: 500;
+    margin: 20px 0;
 }
 
-.categories{
-    padding:20px 6% 100px;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
+.intro p {
+    color: #aaa;
+    max-width: 580px;
+    line-height: 1.8;
 }
 
-.category{
-    position:relative;
-    min-height:300px;
-    display:flex;
-    align-items:flex-end;
-    padding:28px;
-    text-decoration:none;
-    color:white;
-    overflow:hidden;
+.category-section {
+    padding: 25px 6% 45px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.section-heading span {
+    color: #777;
+    font-size: 12px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category {
+    position: relative;
+    min-height: 280px;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    text-decoration: none;
+    color: #fff;
+    overflow: hidden;
     background:
-      linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,.05)),
-      var(--tile-image),
-      #292929;
-    background-size:cover;
-    background-position:center;
-    transition:transform .3s ease;
+        linear-gradient(0deg, rgba(0,0,0,.85), rgba(0,0,0,.05)),
+        var(--tile-image),
+        #292929;
+    background-size: cover;
+    background-position: center;
+    transition: transform .3s ease;
 }
 
-.category:hover{
-    transform:translateY(-5px);
+.category:hover {
+    transform: translateY(-5px);
 }
 
-.category h2{
-    font-size:25px;
-    font-weight:500;
+.category h3 {
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
 }
 
-.category span{
-    display:block;
-    color:#ccc;
-    font-size:12px;
-    margin-top:8px;
+.category span {
+    display: block;
+    color: #ccc;
+    font-size: 12px;
+    margin-top: 9px;
 }
 
-footer{
-    padding:30px 6%;
-    border-top:1px solid #333;
-    color:#888;
-    font-size:13px;
+.featured-category {
+    min-height: 350px;
+    background:
+        linear-gradient(0deg, rgba(0,0,0,.85), rgba(0,0,0,.05)),
+        var(--tile-image),
+        #292929;
+    background-size: cover;
+    background-position: center;
 }
 
-@media(max-width:900px){
-    .categories{grid-template-columns:repeat(2,1fr)}
+footer {
+    padding: 35px 6%;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 13px;
 }
 
-@media(max-width:600px){
-    header{height:80px}
-    .categories{grid-template-columns:1fr}
-    .category{min-height:260px}
-    .intro{padding-top:45px}
+@media(max-width: 900px) {
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        min-height: 80px;
+        padding: 20px;
+    }
+
+    .logo img {
+        max-width: 125px;
+    }
+
+    .intro {
+        padding: 45px 6%;
+    }
+
+    .category-section {
+        padding: 20px 6% 35px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .category {
+        min-height: 260px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
     <a class="logo" href="https://theolisbrand.github.io/">
         <img src="../img/logo-header.png" alt="The OLIS Brand">
     </a>
+
     <a class="menu" href="https://theolisbrand.github.io/">
         BACK TO HOME ↗
     </a>
 </header>
 
+<!-- INTRODUCTION -->
 <section class="intro">
     <small>THE OLIS BRAND / SELECTED WORK</small>
+
     <h1>Explore Our Projects.</h1>
+
     <p>
-        From brand identities to visual storytelling,
-        explore a collection of creative work across
-        different disciplines.
+        A collection of ideas, visuals and stories brought to life
+        through creativity, design and visual storytelling.
+        Explore the different disciplines of our work.
     </p>
 </section>
 
-<section class="categories">
 
-    <a class="category" href="projects.html?category=branding"
-       style="--tile-image:url('assets/img/categories/branding.jpg')">
-        <div><h2>Brand Identity</h2><span>Explore projects ↗</span></div>
-    </a>
+<!-- 1. ARTWORK & ILLUSTRATION -->
+<section class="category-section">
 
-    <a class="category" href="projects.html?category=logo-design"
-       style="--tile-image:url('assets/img/categories/logo-design.jpg')">
-        <div><h2>Logo Design</h2><span>Explore projects ↗</span></div>
-    </a>
+    <div class="section-heading">
+        <h2>Artwork & Illustration</h2>
+        <span>01 / CREATIVE ARTWORK</span>
+    </div>
 
-    <a class="category" href="projects.html?category=graphic-design"
-       style="--tile-image:url('assets/img/categories/graphic-design.jpg')">
-        <div><h2>Graphic Design</h2><span>Explore projects ↗</span></div>
-    </a>
+    <div class="categories">
 
-    <a class="category" href="projects.html?category=album-artwork"
-       style="--tile-image:url('assets/img/categories/album-artwork.jpg')">
-        <div><h2>Album Artwork</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=album-cover-designs"
+           style="--tile-image:url('assets/img/categories/album-cover-designs.jpg')">
+            <div>
+                <h3>Album Cover Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=digital-art"
-       style="--tile-image:url('assets/img/categories/digital-art.jpg')">
-        <div><h2>Digital Art</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=book-cover-designs"
+           style="--tile-image:url('assets/img/categories/book-cover-designs.jpg')">
+            <div>
+                <h3>Book Cover Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=photography"
-       style="--tile-image:url('assets/img/categories/photography.jpg')">
-        <div><h2>Photography</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=digital-art-illustration"
+           style="--tile-image:url('assets/img/categories/digital-art-illustration.jpg')">
+            <div>
+                <h3>Digital Arts & Illustration</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=event-photography"
-       style="--tile-image:url('assets/img/categories/event-photography.jpg')">
-        <div><h2>Event Photography</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=hustle-and-bossu-comics"
+           style="--tile-image:url('assets/img/categories/hustle-and-bossu-comics.jpg')">
+            <div>
+                <h3>Hustle & Bossu Comics</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=product-photography"
-       style="--tile-image:url('assets/img/categories/product-photography.jpg')">
-        <div><h2>Product Photography</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=movie-poster-designs"
+           style="--tile-image:url('assets/img/categories/movie-poster-designs.jpg')">
+            <div>
+                <h3>Movie Poster Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=videography"
-       style="--tile-image:url('assets/img/categories/videography.jpg')">
-        <div><h2>Videography</h2><span>Explore projects ↗</span></div>
-    </a>
+        <a class="category" href="projects.html?category=photo-manipulation"
+           style="--tile-image:url('assets/img/categories/photo-manipulation.jpg')">
+            <div>
+                <h3>Photo Manipulation</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
 
-    <a class="category" href="projects.html?category=motion-design"
-       style="--tile-image:url('assets/img/categories/motion-design.jpg')">
-        <div><h2>Motion Design</h2><span>Explore projects ↗</span></div>
-    </a>
-
-    <a class="category" href="projects.html?category=packaging"
-       style="--tile-image:url('assets/img/categories/packaging.jpg')">
-        <div><h2>Packaging & Merchandise</h2><span>Explore projects ↗</span></div>
-    </a>
-
-    <a class="category" href="projects.html?category=web-design"
-       style="--tile-image:url('assets/img/categories/web-design.jpg')">
-        <div><h2>Web Design</h2><span>Explore projects ↗</span></div>
-    </a>
-
+    </div>
 </section>
 
+
+<!-- 2. BRANDING & DESIGN -->
+<section class="category-section">
+
+    <div class="section-heading">
+        <h2>Branding & Design</h2>
+        <span>02 / DESIGN & COMMUNICATION</span>
+    </div>
+
+    <div class="categories">
+
+        <a class="category" href="projects.html?category=branding"
+           style="--tile-image:url('assets/img/categories/branding.jpg')">
+            <div>
+                <h3>Branding</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=logo-designs"
+           style="--tile-image:url('assets/img/categories/logo-designs.jpg')">
+            <div>
+                <h3>Logo Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=creative-ads"
+           style="--tile-image:url('assets/img/categories/creative-ads.jpg')">
+            <div>
+                <h3>Creative Ads</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=graphic-designs"
+           style="--tile-image:url('assets/img/categories/graphic-designs.jpg')">
+            <div>
+                <h3>Graphic Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=copywriting"
+           style="--tile-image:url('assets/img/categories/copywriting.jpg')">
+            <div>
+                <h3>Copywriting</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=merch-designs"
+           style="--tile-image:url('assets/img/categories/merch-designs.jpg')">
+            <div>
+                <h3>Merch Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=packaging-design"
+           style="--tile-image:url('assets/img/categories/packaging-design.jpg')">
+            <div>
+                <h3>Packaging Design</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=prints-environmental-designs"
+           style="--tile-image:url('assets/img/categories/prints-environmental-designs.jpg')">
+            <div>
+                <h3>Prints & Environmental Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- 3. PHOTOGRAPHY -->
+<section class="category-section">
+
+    <div class="section-heading">
+        <h2>Photography</h2>
+        <span>03 / CAPTURED MOMENTS</span>
+    </div>
+
+    <div class="categories">
+
+        <a class="category" href="projects.html?category=product-photography"
+           style="--tile-image:url('assets/img/categories/product-photography.jpg')">
+            <div>
+                <h3>Product Photography</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=event-photography"
+           style="--tile-image:url('assets/img/categories/event-photography.jpg')">
+            <div>
+                <h3>Event Photography</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- 4. VIDEO & MOTION -->
+<section class="category-section">
+
+    <div class="section-heading">
+        <h2>Video & Motion</h2>
+        <span>04 / FILM & STORYTELLING</span>
+    </div>
+
+    <div class="categories">
+
+        <a class="category" href="projects.html?category=videography"
+           style="--tile-image:url('assets/img/categories/videography.jpg')">
+            <div>
+                <h3>Videography</h3>
+                <span>Watch Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=documentaries-short-films"
+           style="--tile-image:url('assets/img/categories/documentaries-short-films.jpg')">
+            <div>
+                <h3>Documentaries & Short Films</h3>
+                <span>Watch Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=interviews"
+           style="--tile-image:url('assets/img/categories/interviews.jpg')">
+            <div>
+                <h3>Interviews</h3>
+                <span>Watch Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=motion-design"
+           style="--tile-image:url('assets/img/categories/motion-design.jpg')">
+            <div>
+                <h3>Motion Design</h3>
+                <span>Watch Projects ↗</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- 5. INFORMATION & PRESENTATION DESIGN -->
+<section class="category-section">
+
+    <div class="section-heading">
+        <h2>Information & Presentation</h2>
+        <span>05 / VISUAL COMMUNICATION</span>
+    </div>
+
+    <div class="categories">
+
+        <a class="category" href="projects.html?category=infographics"
+           style="--tile-image:url('assets/img/categories/infographics.jpg')">
+            <div>
+                <h3>Infographics</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+        <a class="category" href="projects.html?category=presentation-designs"
+           style="--tile-image:url('assets/img/categories/presentation-designs.jpg')">
+            <div>
+                <h3>Presentation Designs</h3>
+                <span>Explore Projects ↗</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- SPECIAL FEATURE: RAISE A GLASS -->
+<section class="category-section">
+
+    <div class="section-heading">
+        <h2>Featured Series</h2>
+        <span>06 / ORIGINAL CONTENT</span>
+    </div>
+
+    <div class="categories">
+
+        <!-- Replace the YouTube link below with the actual Raise A Glass channel or playlist URL -->
+        <a class="category featured-category"
+           href="https://www.youtube.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="--tile-image:url('assets/img/categories/raise-a-glass.jpg')">
+
+            <div>
+                <h3>Raise A Glass</h3>
+                <span>Watch the Series on YouTube ↗</span>
+            </div>
+
+        </a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
 <footer>
     © The OLIS Brand. All rights reserved.
 </footer>
