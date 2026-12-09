@@ -1,0 +1,15 @@
+@import url('https://fonts.cdnfonts.com/css/bdo-grotesk');
+
+:root {
+    --theme: #F24700;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'BDO Grotesk', sans-serif !important;
+}
+
