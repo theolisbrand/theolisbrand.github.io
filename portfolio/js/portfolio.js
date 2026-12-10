@@ -105,13 +105,33 @@ detail.innerHTML = `
     <p>${escapeHTML(project.description || "")}</p>
   </div>
 
-  <div class="project-meta">
-    ${project.client ? `<span><b>CLIENT</b>${escapeHTML(project.client)}</span>` : ""}
-    ${project.date ? `<span><b>DATE</b>${escapeHTML(project.date)}</span>` : ""}
-    ${project.year ? `<span><b>YEAR</b>${escapeHTML(project.year)}</span>` : ""}
-    ${project.role ? `<span><b>ROLE</b>${escapeHTML(project.role)}</span>` : ""}
-    <span>
-      <b>CATEGORIES</b>
+  
+<div class="project-meta">
+
+  ${project.date || project.year ? `
+    <div class="project-meta-item">
+      <span class="meta-label">DATE</span>
+      <span class="meta-value">${escapeHTML(project.date || project.year)}</span>
+    </div>
+  ` : ""}
+
+  ${project.client ? `
+    <div class="project-meta-item">
+      <span class="meta-label">CLIENT</span>
+      <span class="meta-value">${escapeHTML(project.client)}</span>
+    </div>
+  ` : ""}
+
+  ${project.role ? `
+    <div class="project-meta-item">
+      <span class="meta-label">ROLE</span>
+      <span class="meta-value">${escapeHTML(project.role)}</span>
+    </div>
+  ` : ""}
+
+  <div class="project-meta-item">
+    <span class="meta-label">CATEGORIES</span>
+    <span class="meta-value meta-categories">
       ${project.categories.map(category => `
         <a href="projects.html?category=${encodeURIComponent(category)}">
           ${escapeHTML(categoryName(category))}
@@ -120,6 +140,7 @@ detail.innerHTML = `
     </span>
   </div>
 
+</div>
   ${project.image ? `
     <img
       class="project-hero-image"
@@ -170,3 +191,62 @@ detail.innerHTML = `
 `;
   }
 })();
+
+
+/* PORTFOLIO IMAGE LIGHTBOX */
+
+document.addEventListener("click", function(event) {
+  const image = event.target.closest(
+    ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img"
+  );
+
+  if (!image) return;
+
+  event.preventDefault();
+  event.stopPropagation();
+
+  let lightbox = document.querySelector(".portfolio-lightbox");
+
+  if (!lightbox) {
+    lightbox = document.createElement("div");
+    lightbox.className = "portfolio-lightbox";
+
+    lightbox.innerHTML = `
+      <button class="portfolio-lightbox-close" aria-label="Close image viewer">
+        &times;
+      </button>
+      <img src="" alt="">
+    `;
+
+    document.body.appendChild(lightbox);
+
+    lightbox.addEventListener("click", function(e) {
+      if (
+        e.target === lightbox ||
+        e.target.closest(".portfolio-lightbox-close")
+      ) {
+        lightbox.classList.remove("is-open");
+        document.body.classList.remove("lightbox-open");
+      }
+    });
+  }
+
+  const lightboxImage = lightbox.querySelector("img");
+
+  lightboxImage.src = image.currentSrc || image.src;
+  lightboxImage.alt = image.alt || "Portfolio project image";
+
+  lightbox.classList.add("is-open");
+  document.body.classList.add("lightbox-open");
+});
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    const lightbox = document.querySelector(".portfolio-lightbox");
+
+    if (lightbox) {
+      lightbox.classList.remove("is-open");
+      document.body.classList.remove("lightbox-open");
+    }
+  }
+});
