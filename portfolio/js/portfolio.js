@@ -77,7 +77,7 @@
       return;
     }
 
-    document.title = `${project.title} | The OLIS Brand}`;
+    document.title = `${project.title} | The OLIS Brand`;
 
     detail.innerHTML = `
       <a class="back-link" href="javascript:history.back()">← BACK</a>
