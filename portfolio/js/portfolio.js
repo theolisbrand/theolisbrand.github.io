@@ -36,19 +36,25 @@
     title.textContent = category[0];
     description.textContent = "Selected projects by The OLIS Brand.";
 
-    const projects = data.projects
-  .filter(project => project.categories.includes(selectedCategory))
-  .slice();
+    
+const projects = data.projects.filter(project =>
+  project.categories.includes(selectedCategory)
+);
 
-// Randomise the project order
-for (let i = projects.length - 1; i > 0; i--) {
-  const j = Math.floor(Math.random() * (i + 1));
-  [projects[i], projects[j]] = [projects[j], projects[i]];
-}
+const layouts = [
+  "project-card--large",
+  "project-card--small",
+  "project-card--small",
+  "project-card--wide",
+  "project-card--small",
+  "project-card--large",
+  "project-card--small",
+  "project-card--wide"
+];
 
 gallery.innerHTML = projects.length
   ? projects.map((project, index) => `
-      <a class="project-card ${projects.length <= 2 || index % 5 >= 3 ? "project-card--wide" : ""}"
+      <a class="project-card ${layouts[index % layouts.length]}"
          href="project.html?id=${encodeURIComponent(project.id)}">
 
         <div class="project-image">
