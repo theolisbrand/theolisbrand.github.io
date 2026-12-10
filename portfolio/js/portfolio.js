@@ -36,30 +36,40 @@
     title.textContent = category[0];
     description.textContent = "Selected projects by The OLIS Brand.";
 
-    const projects = data.projects.filter(project =>
-      project.categories.includes(selectedCategory)
-    );
+    const projects = data.projects
+  .filter(project => project.categories.includes(selectedCategory))
+  .slice();
 
-    gallery.innerHTML = projects.length
-      ? projects.map(project => `
-          <a class="project-card" href="project.html?id=${encodeURIComponent(project.id)}">
-            <div class="project-image">
-              <img src="${escapeHTML(project.image)}"
-                   alt="${escapeHTML(project.title)}"
-                   loading="lazy">
-            </div>
-            <div class="project-card-info">
-              <h3>${escapeHTML(project.title)}</h3>
-              <span>${project.categories.map(categoryName).join(" / ")}</span>
-            </div>
-          </a>
-        `).join("")
-      : `
-        <div class="empty-state">
-          <h2>Projects coming soon.</h2>
-          <p>We're preparing this collection. Check back shortly.</p>
+// Randomise the project order
+for (let i = projects.length - 1; i > 0; i--) {
+  const j = Math.floor(Math.random() * (i + 1));
+  [projects[i], projects[j]] = [projects[j], projects[i]];
+}
+
+gallery.innerHTML = projects.length
+  ? projects.map((project, index) => `
+      <a class="project-card ${projects.length <= 2 || index % 5 >= 3 ? "project-card--wide" : ""}"
+         href="project.html?id=${encodeURIComponent(project.id)}">
+
+        <div class="project-image">
+          <img src="${escapeHTML(project.image)}"
+               alt="${escapeHTML(project.title)}"
+               loading="lazy">
         </div>
-      `;
+
+        <div class="project-card-info">
+          <h3>${escapeHTML(project.title)}</h3>
+          <span>${project.categories.map(categoryName).join(" / ")}</span>
+        </div>
+
+      </a>
+    `).join("")
+  : `
+      <div class="empty-state">
+        <h2>Projects coming soon.</h2>
+        <p>We're preparing this collection. Check back shortly.</p>
+      </div>
+    `;
   }
 
   const detail = document.getElementById("project-detail");
