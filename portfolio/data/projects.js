@@ -55,8 +55,8 @@ projects: [
     {
       title: "Bosses, Barbies & Bardis",
       artists: "Nicki Minaj ft. Cardi B",
-      image: "assets/img/projects/Bardis.jpg",
-      mockup: "assets/img/projects/Bardis Mockup.jpg",
+      image: "assets/img/projects/BBB.jpg",
+      mockup: "assets/img/projects/BBB Mockup.jpg",
       description: "A playful meeting of two of rap's biggest female personalities. The concept draws on Nicki Minaj's Barbie identity and Cardi B's Bardis nickname, bringing the two together through wordplay around bosses, Barbies and baddies."
     },
     {
