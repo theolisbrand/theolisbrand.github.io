@@ -1,28 +1,29 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* GLOBAL TYPOGRAPHY */
 
 html,
 body,
-button,
-input,
-textarea,
-select {
+body * {
   font-family: 'Inter', sans-serif !important;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-a,
-span,
-figcaption {
-  font-family: 'Inter', sans-serif;
+body {
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.85;
+  letter-spacing: 0;
+}
 .container {
     width: 88%;
     max-width: 1400px;
