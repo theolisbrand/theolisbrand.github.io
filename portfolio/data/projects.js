@@ -25,5 +25,42 @@ window.OLIS_PORTFOLIO = {
     ["Presentation Design", "presentation-designs"]
   ],
 
-  projects: []
+projects: [
+  {
+    id: "project-collabo",
+    title: "Project:Collabo",
+    image: "assets/img/projects/collabo-main.jpg",
+    categories: ["album-cover-designs"],
+    gallery: []
+  },
+  {
+    id: "akunna",
+    title: "Akunna",
+    image: "assets/img/projects/Akunna Mockup.jpg",
+    categories: ["album-cover-designs", "digital-art-illustration"],
+    gallery: []
+  },
+  {
+    id: "bombom",
+    title: "Bombom",
+    image: "assets/img/projects/bumbum.jpg",
+    categories: ["album-cover-designs", "digital-art-illustration"],
+    gallery: []
+  },
+  {
+    id: "afro-bongo-vibes",
+    title: "Afro Bongo Vibes",
+    image: "assets/img/projects/Afro Bongo Vibes.jpg",
+    categories: ["album-cover-designs"],
+    gallery: []
+  },
+  {
+    id: "cashout",
+    title: "Cashout",
+    image: "assets/img/projects/Cashout.jpg",
+    categories: ["album-cover-designs"],
+    gallery: []
+  }
+]
+
 };
