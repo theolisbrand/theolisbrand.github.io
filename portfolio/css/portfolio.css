@@ -144,50 +144,54 @@ footer {
 }
 
 
-/* =====================================
-   THE OLIS BRAND — RANDOM PROJECT GRID
-===================================== */
+
+/* THE OLIS BRAND — ASYMMETRICAL PROJECT GRID */
 
 .project-grid {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
-    gap: 28px 20px;
+    gap: 30px 20px;
     align-items: start;
-    width: 100%;
 }
-
-/* Standard project cards: one-third width */
 
 .project-card {
-    grid-column: span 4;
     display: block;
+    grid-column: span 4;
     min-width: 0;
-    text-decoration: none;
     color: #FFFFFF;
+    text-decoration: none;
 }
 
-/* Wide project cards: half width */
-
-.project-card--wide {
+.project-card--large {
     grid-column: span 6;
 }
 
-/* Image container */
+.project-card--small {
+    grid-column: span 3;
+}
+
+.project-card--wide {
+    grid-column: span 8;
+}
 
 .project-image {
     width: 100%;
-    aspect-ratio: 1 / 1.05;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
     background: #080808;
 }
 
-/* Wide image proportions */
-
-.project-card--wide .project-image {
-    aspect-ratio: 1.35 / 1;
+.project-card--large .project-image {
+    aspect-ratio: 1.15 / 1;
 }
 
-/* Project images */
+.project-card--wide .project-image {
+    aspect-ratio: 1.6 / 1;
+}
+
+.project-card--small .project-image {
+    aspect-ratio: 0.9 / 1;
+}
 
 .project-image img {
     display: block;
@@ -201,45 +205,30 @@ footer {
     transform: scale(1.04);
 }
 
-/* Project information */
-
 .project-card-info {
-    padding: 14px 2px 0;
+    padding-top: 13px;
 }
 
 .project-card-info h3 {
     color: #FFFFFF;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 500;
     margin: 0 0 7px;
-    transition: color 0.3s ease;
-}
-
-.project-card:hover .project-card-info h3 {
-    color: #648DE5;
 }
 
 .project-card-info span {
-    display: block;
     color: #648DE5;
     font-size: 11px;
-    letter-spacing: 0.5px;
-    line-height: 1.6;
 }
-
-/* Tablet */
 
 @media (max-width: 900px) {
-    .project-grid {
-        gap: 24px 16px;
-    }
-
-    .project-card-info h3 {
-        font-size: 15px;
+    .project-card,
+    .project-card--large,
+    .project-card--small,
+    .project-card--wide {
+        grid-column: span 6;
     }
 }
-
-/* Mobile: two-column grid */
 
 @media (max-width: 600px) {
     .project-grid {
@@ -248,23 +237,16 @@ footer {
     }
 
     .project-card,
+    .project-card--large,
+    .project-card--small,
     .project-card--wide {
         grid-column: span 1;
     }
 
-    .project-card--wide .project-image {
-        aspect-ratio: 1 / 1.05;
-    }
-
-    .project-card-info {
-        padding-top: 10px;
-    }
-
-    .project-card-info h3 {
-        font-size: 14px;
-    }
-
-    .project-card-info span {
-        font-size: 10px;
+    .project-image,
+    .project-card--large .project-image,
+    .project-card--wide .project-image,
+    .project-card--small .project-image {
+        aspect-ratio: 1 / 1.1;
     }
 }
