@@ -1,4 +1,28 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+  font-family: 'Inter', sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+figcaption {
+  font-family: 'Inter', sans-serif;
+}
+
 .container {
     width: 88%;
     max-width: 1400px;
@@ -336,4 +360,33 @@ footer {
     grid-template-columns: 1fr;
     gap: 24px;
   }
+}
+
+
+
+/* RESPONSIVE PORTFOLIO IMAGES */
+
+.project-hero-image,
+.project-gallery-image,
+.project-concept-images img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Category and project thumbnails */
+.project-card .project-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.project-card .project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
