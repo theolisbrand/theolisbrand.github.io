@@ -63,3 +63,82 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+
+/* THE OLIS BRAND COLOUR SYSTEM */
+
+:root {
+    --olis-black: #000000;
+    --olis-white: #FFFFFF;
+    --olis-navy: #012D5A;
+    --olis-blue: #648DE5;
+}
+
+html,
+body {
+    background: var(--olis-black);
+    color: var(--olis-white);
+}
+
+body {
+    color: var(--olis-white);
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, label {
+    color: inherit;
+}
+
+a {
+    color: var(--olis-blue);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--olis-white);
+}
+
+button,
+.button {
+    background: var(--olis-navy);
+    color: var(--olis-white);
+    border: 1px solid var(--olis-blue);
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.button:hover {
+    background: var(--olis-blue);
+    color: var(--olis-black);
+}
+
+.project-card {
+    background: #080808;
+    border: 1px solid rgba(100, 141, 229, 0.2);
+}
+
+.project-card:hover {
+    border-color: var(--olis-blue);
+}
+
+.project-card-info span,
+.eyebrow {
+    color: var(--olis-blue);
+}
+
+.text-link,
+.back-link {
+    color: var(--olis-blue);
+}
+
+header,
+footer {
+    background: var(--olis-black);
+    color: var(--olis-white);
+    border-color: rgba(100, 141, 229, 0.2);
+}
+
+.empty-state {
+    color: var(--olis-white);
+}
