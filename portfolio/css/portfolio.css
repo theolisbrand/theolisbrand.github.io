@@ -244,9 +244,96 @@ footer {
     }
 
     .project-image,
-    .project-card--large .project-image,
+    .project-card--large 
+    .project-image,
     .project-card--wide .project-image,
     .project-card--small .project-image {
         aspect-ratio: 1 / 1.1;
     }
+}
+
+
+
+/* PROJECT CONCEPT SECTIONS */
+
+.project-concepts {
+  margin-top: 100px;
+}
+
+.project-concept {
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.project-concept:first-child {
+  padding-top: 0;
+}
+
+.project-concept-heading {
+  margin-bottom: 28px;
+}
+
+.project-concept-heading h2 {
+  font-size: clamp(28px, 4vw, 48px);
+  margin: 12px 0 8px;
+  color: #ffffff;
+}
+
+.concept-artists {
+  color: #648DE5;
+  font-size: 15px;
+  margin: 0;
+}
+
+.project-concept-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.project-concept-images figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.project-concept-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background: #080808;
+}
+
+.project-concept-images figcaption {
+  margin-top: 12px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #648DE5;
+}
+
+.project-concept-description {
+  max-width: 850px;
+  margin-top: 24px;
+}
+
+.project-concept-description p {
+  color: rgba(255,255,255,0.75);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .project-concepts {
+    margin-top: 65px;
+  }
+
+  .project-concept {
+    padding: 45px 0;
+  }
+
+  .project-concept-images {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }
