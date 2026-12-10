@@ -95,38 +95,78 @@ gallery.innerHTML = projects.length
 
     document.title = `${project.title} | The OLIS Brand`;
 
-    detail.innerHTML = `
-      <a class="back-link" href="javascript:history.back()">← BACK</a>
+    
+detail.innerHTML = `
+  <a class="back-link" href="javascript:history.back()">← BACK</a>
 
-      <div class="project-detail-heading">
-        <span class="eyebrow">SELECTED WORK</span>
-        <h1>${escapeHTML(project.title)}</h1>
-        <p>${escapeHTML(project.description)}</p>
-      </div>
+  <div class="project-detail-heading">
+    <span class="eyebrow">SELECTED WORK</span>
+    <h1>${escapeHTML(project.title)}</h1>
+    <p>${escapeHTML(project.description || "")}</p>
+  </div>
 
-      <div class="project-meta">
-        ${project.client ? `<span><b>CLIENT</b>${escapeHTML(project.client)}</span>` : ""}
-        ${project.year ? `<span><b>YEAR</b>${escapeHTML(project.year)}</span>` : ""}
-        <span>
-          <b>CATEGORIES</b>
-          ${project.categories.map(slug =>
-            `<a href="projects.html?category=${encodeURIComponent(slug)}">${escapeHTML(categoryName(slug))}</a>`
-          ).join(", ")}
-        </span>
-      </div>
+  <div class="project-meta">
+    ${project.client ? `<span><b>CLIENT</b>${escapeHTML(project.client)}</span>` : ""}
+    ${project.date ? `<span><b>DATE</b>${escapeHTML(project.date)}</span>` : ""}
+    ${project.year ? `<span><b>YEAR</b>${escapeHTML(project.year)}</span>` : ""}
+    ${project.role ? `<span><b>ROLE</b>${escapeHTML(project.role)}</span>` : ""}
+    <span>
+      <b>CATEGORIES</b>
+      ${project.categories.map(category => `
+        <a href="projects.html?category=${encodeURIComponent(category)}">
+          ${escapeHTML(categoryName(category))}
+        </a>
+      `).join(", ")}
+    </span>
+  </div>
 
-      <img class="project-hero-image"
-           src="${escapeHTML(project.image)}"
-           alt="${escapeHTML(project.title)}">
+  ${project.image ? `
+    <img
+      class="project-hero-image"
+      src="${escapeHTML(project.image)}"
+      alt="${escapeHTML(project.title)}"
+    >
+  ` : ""}
 
-      ${(project.gallery || []).map(image => `
-        <img class="project-gallery-image"
-             src="${escapeHTML(image)}"
-             alt="${escapeHTML(project.title)}"
-             loading="lazy">
+  ${project.concepts && project.concepts.length ? `
+    <section class="project-concepts">
+      ${project.concepts.map((concept, index) => `
+        <article class="project-concept">
+          <div class="project-concept-heading">
+            <span class="eyebrow">CONCEPT ${String(index + 1).padStart(2, "0")}</span>
+            <h2>${escapeHTML(concept.title)}</h2>
+            <p class="concept-artists">${escapeHTML(concept.artists)}</p>
+          </div>
+
+          <div class="project-concept-images">
+            <figure>
+              <img
+                src="${escapeHTML(concept.image)}"
+                alt="${escapeHTML(concept.title)} original cover artwork"
+                loading="lazy"
+              >
+              <figcaption>ORIGINAL ARTWORK</figcaption>
+            </figure>
+
+            <figure>
+              <img
+                src="${escapeHTML(concept.mockup)}"
+                alt="${escapeHTML(concept.title)} cover mockup"
+                loading="lazy"
+              >
+              <figcaption>MOCKUP PRESENTATION</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-concept-description">
+            <p>${escapeHTML(concept.description)}</p>
+          </div>
+        </article>
       `).join("")}
+    </section>
+  ` : ""}
 
-      <a class="text-link" href="index.html">← Explore more projects</a>
-    `;
+  <a class="text-link" href="index.html">← Explore more projects</a>
+`;
   }
 })();
