@@ -276,3 +276,232 @@ projects: [
 ]
 
 };
+
+{
+  id: "9-mileon",
+  title: "9Mileon Branding",
+  client: "9Mileon",
+  date: "2022",
+
+  description: "A complete brand identity development for 9Mileon, from the initial concept to the final visual applications.",
+
+  role: "Brand identity development, creative direction and design delivery",
+
+  image: "assets/img/projects/9-mileon-creative-design.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Primary Logo",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-primary-logo.jpg",
+          alt: "9 Mileon primary logo"
+        }
+      ]
+    },
+    {
+      title: "Logo Sketches",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-logo-sketches.jpg",
+          alt: "9 Mileon logo development sketches"
+        }
+      ]
+    },
+    
+{
+  title: "Logo Concept",
+  layout: "single",
+  items: [
+    {
+      src: "assets/img/projects/9-mileon-logo-concept.jpg",
+      alt: "9 Mileon logo concept presentation"
+    }
+  ]
+},
+{
+  title: "About the Brand",
+  layout: "single",
+  items: [
+    {
+      src: "assets/img/projects/9-mileon-about-brand.jpg",
+      alt: "9 Mileon brand overview presentation"
+    }
+  ]
+},
+
+    {
+      title: "Logo Variations",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-logo-variations.jpg",
+          alt: "9 Mileon logo variations"
+        }
+      ]
+    },
+    {
+      title: "Typography",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-typography.jpg",
+          alt: "9 Mileon brand typography"
+        }
+      ]
+    },
+    {
+      title: "Colour Palette",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-colour-palette.jpg",
+          alt: "9 Mileon brand colour palette"
+        }
+      ]
+    },
+    {
+      title: "Mobile App and App Icon",
+      layout: "grid",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-app-icon.jpg",
+          alt: "9 Mileon mobile app icon"
+        },
+    {
+      title: "App Onboarding",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-onboarding.jpg",
+          alt: "9 Mileon app onboarding screens"
+        }
+      ]
+    },
+    {
+      title: "Website Design",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-website.jpg",
+          alt: "9 Mileon website displayed on laptop, desktop and phone"
+        }
+      ]
+    },
+    {
+      title: "Merchandise",
+      layout: "three",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-hoodie.jpg",
+          alt: "9 Mileon branded hoodie",
+          caption: "HOODIE"
+        },
+        {
+          src: "assets/img/projects/9-mileon-tshirt.jpg",
+          alt: "9 Mileon branded T-shirt",
+          caption: "T-SHIRT"
+        },
+        {
+          src: "assets/img/projects/9-mileon-cap.jpg",
+          alt: "9 Mileon branded cap",
+          caption: "CAP"
+        }
+      ]
+    },
+    {
+      title: "Business Cards",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-business-cards.jpg",
+          alt: "9 Mileon business card designs"
+        }
+      ]
+    },
+    {
+      title: "Banner Design",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-banner.jpg",
+          alt: "9 Mileon branded banner"
+        }
+      ]
+    },
+    {
+      title: "Jotter Design",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-jotter.jpg",
+          alt: "9 Mileon branded jotter"
+        }
+      ]
+    },
+    {
+      title: "Instagram Profile",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-instagram-profile.jpg",
+          alt: "9 Mileon Instagram profile presentation"
+        }
+      ]
+    },
+    {
+      title: "Letterhead",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-letterhead.jpg",
+          alt: "9 Mileon branded letterhead"
+        }
+      ]
+    },
+    {
+      title: "Branded Pen",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-pen.jpg",
+          alt: "9 Mileon branded pen"
+        }
+      ]
+    },
+    {
+      title: "Flyer Design",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-flyer.jpg",
+          alt: "9 Mileon promotional flyer"
+        }
+      ]
+    },
+    {
+      title: "Stationery",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-stationery.jpg",
+          alt: "9 Mileon stationery presentation"
+        }
+      ]
+    },
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-logo-animation.webp",
+          alt: "9 Mileon animated logo"
+        }
+      ]
+    }
+  ]
+}
