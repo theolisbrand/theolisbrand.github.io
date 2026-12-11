@@ -339,7 +339,7 @@ detail.innerHTML = `
 
 document.addEventListener("click", function(event) {
   const image = event.target.closest(
-    ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img"
+    ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image"
   );
 
   if (!image) return;
