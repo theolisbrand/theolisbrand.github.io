@@ -186,7 +186,7 @@ detail.innerHTML = `
   </div>
 
 </div>
-  ${project.image ? `
+    ${project.image ? `
     <img
       class="project-hero-image"
       src="${escapeHTML(project.image)}"
@@ -194,6 +194,22 @@ detail.innerHTML = `
     >
   ` : ""}
 
+  ${project.gallery && project.gallery.length ? `
+    <section class="project-gallery">
+      ${project.gallery.map((image, index) => `
+        <figure class="project-gallery-item">
+          <img
+            class="project-gallery-image"
+            src="${escapeHTML(image)}"
+            alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+            loading="lazy"
+          >
+        </figure>
+      `).join("")}
+    </section>
+  ` : ""}
+
+  ${project.concepts && project.concepts.length ? `
   ${project.concepts && project.concepts.length ? `
     <section class="project-concepts">
       ${project.concepts.map((concept, index) => `
