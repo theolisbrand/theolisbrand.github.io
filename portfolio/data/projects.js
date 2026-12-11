@@ -359,7 +359,7 @@ projects: [
     },
     {
       title: "Mobile App and App Icon",
-      layout: "grid",
+      layout: "single",
       items: [
         {
           src: "assets/img/projects/9-mileon-app-icon.jpg",
@@ -392,17 +392,14 @@ projects: [
         {
           src: "assets/img/projects/9-mileon-hoodie.jpg",
           alt: "9 Mileon branded hoodie",
-          caption: "HOODIE"
         },
         {
           src: "assets/img/projects/9-mileon-tshirt.jpg",
           alt: "9 Mileon branded T-shirt",
-          caption: "T-SHIRT"
         },
         {
           src: "assets/img/projects/9-mileon-cap.jpg",
           alt: "9 Mileon branded cap",
-          caption: "CAP"
         }
       ]
     },
