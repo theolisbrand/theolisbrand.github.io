@@ -358,13 +358,15 @@ projects: [
       ]
     },
     {
-      title: "Mobile App and App Icon",
-      layout: "single",
-      items: [
-        {
-          src: "assets/img/projects/9-mileon-app-icon.jpg",
-          alt: "9 Mileon mobile app icon"
-        },
+  title: "Mobile App and App Icon",
+  layout: "single",
+  items: [
+    {
+      src: "assets/img/projects/9-mileon-app-icon.jpg",
+      alt: "9 Mileon mobile app icon"
+    }
+  ]
+},
     {
       title: "App Onboarding",
       layout: "single",
