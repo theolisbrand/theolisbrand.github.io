@@ -210,7 +210,6 @@ detail.innerHTML = `
   ` : ""}
 
   ${project.concepts && project.concepts.length ? `
-  ${project.concepts && project.concepts.length ? `
     <section class="project-concepts">
       ${project.concepts.map((concept, index) => `
         <article class="project-concept">
