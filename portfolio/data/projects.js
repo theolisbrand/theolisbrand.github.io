@@ -143,8 +143,7 @@ projects: [
     "photo-manipulation"
   ],
   gallery: []
-
-  
+},
   
 {
   id: "parenting-101",
@@ -272,7 +271,6 @@ projects: [
   gallery: [
     "assets/img/projects/Dust and Gold.jpg"
   ]
-},
 }
 
 ]
