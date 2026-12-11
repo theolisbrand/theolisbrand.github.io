@@ -655,7 +655,7 @@ body.lightbox-open {
   margin: 0;
   min-width: 0;
   overflow: hidden;
-  background: #111;
+  background: transparent;
 }
 
 .project-section-image,
