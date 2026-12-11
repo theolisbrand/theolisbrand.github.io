@@ -268,22 +268,17 @@ projects: [
   role: "Concept Development, Creative Direction and Book Cover Design",
   image: "assets/img/projects/Dust and Gold Mockup.jpeg",
   categories: ["book-cover-designs"],
-  gallery: [
+      gallery: [
     "assets/img/projects/Dust and Gold.jpg"
   ]
-}
-
-]
-
-};
-
+},
 {
   id: "9-mileon",
-  title: "9Mileon Branding",
-  client: "9Mileon",
+  title: "9 Mileon Branding",
+  client: "9 Mileon",
   date: "2022",
 
-  description: "A complete brand identity development for 9Mileon, from the initial concept to the final visual applications.",
+  description: "A complete brand identity development for 9 Mileon, from the initial concept to the final visual applications.",
 
   role: "Brand identity development, creative direction and design delivery",
 
@@ -312,28 +307,26 @@ projects: [
         }
       ]
     },
-    
-{
-  title: "Logo Concept",
-  layout: "single",
-  items: [
     {
-      src: "assets/img/projects/9-mileon-logo-concept.jpg",
-      alt: "9 Mileon logo concept presentation"
-    }
-  ]
-},
-{
-  title: "About the Brand",
-  layout: "single",
-  items: [
+      title: "Logo Concept",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-logo-concept.jpg",
+          alt: "9 Mileon logo concept presentation"
+        }
+      ]
+    },
     {
-      src: "assets/img/projects/9-mileon-about-brand.jpg",
-      alt: "9 Mileon brand overview presentation"
-    }
-  ]
-},
-
+      title: "About the Brand",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-about-brand.jpg",
+          alt: "9 Mileon brand overview presentation"
+        }
+      ]
+    },
     {
       title: "Logo Variations",
       layout: "single",
@@ -372,6 +365,12 @@ projects: [
           src: "assets/img/projects/9-mileon-app-icon.jpg",
           alt: "9 Mileon mobile app icon"
         },
+        {
+          src: "assets/img/projects/9-mileon-mobile-app.jpg",
+          alt: "9 Mileon mobile app presentation"
+        }
+      ]
+    },
     {
       title: "App Onboarding",
       layout: "single",
@@ -505,3 +504,13 @@ projects: [
     }
   ]
 }
+
+]
+};
+
+
+
+
+
+
+  
