@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 /* GLOBAL TYPOGRAPHY */
@@ -595,5 +596,90 @@ body.lightbox-open {
   .project-gallery {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+}
+
+
+/* BRANDING PROJECT SECTIONS */
+
+.project-section {
+  margin: 75px 0;
+}
+
+.project-section-heading {
+  margin-bottom: 28px;
+}
+
+.project-section-heading .eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #648DE5;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.project-section-heading h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 600;
+}
+
+.project-section-heading p,
+.project-section-text p {
+  max-width: 760px;
+  color: #bdbdbd;
+  line-height: 1.8;
+}
+
+.project-section-text {
+  margin: 20px 0 30px;
+  max-width: 850px;
+}
+
+.project-section-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-section-media--single {
+  grid-template-columns: 1fr;
+}
+
+.project-section-media--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-section-item {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+.project-section-image,
+.project-section-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-section-item figcaption {
+  padding: 12px;
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 700px) {
+  .project-section {
+    margin: 50px 0;
+  }
+
+  .project-section-media,
+  .project-section-media--three {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
