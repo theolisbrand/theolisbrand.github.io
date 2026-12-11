@@ -487,5 +487,59 @@ footer {
     © 2026 Ebuka Olisaemeka. All Rights Reserved.
 </footer>
 
+    
+<script>
+(function () {
+    const container = document.querySelector(".categories");
+
+    if (!container) return;
+
+    const storageKey = "olis-category-order-v1";
+
+    const categories = Array.from(container.children)
+        .filter(element => element.matches(".category"));
+
+    if (categories.length < 2) return;
+
+    const getKey = element => element.getAttribute("href");
+
+    const currentKeys = categories.map(getKey);
+
+    let savedOrder = null;
+
+    try {
+        savedOrder = JSON.parse(sessionStorage.getItem(storageKey));
+    } catch (error) {
+        savedOrder = null;
+    }
+
+    const isValidOrder =
+        Array.isArray(savedOrder) &&
+        savedOrder.length === currentKeys.length &&
+        currentKeys.every(key => savedOrder.includes(key));
+
+    if (!isValidOrder) {
+        savedOrder = [...currentKeys];
+
+        for (let i = savedOrder.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [savedOrder[i], savedOrder[j]] =
+                [savedOrder[j], savedOrder[i]];
+        }
+
+        sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
+    }
+
+    const categoryMap = new Map(
+        categories.map(element => [getKey(element), element])
+    );
+
+    savedOrder.forEach(key => {
+        const element = categoryMap.get(key);
+        if (element) container.appendChild(element);
+    });
+})();
+</script>
+
 </body>
 </html>
