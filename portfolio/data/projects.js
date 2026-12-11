@@ -143,6 +143,136 @@ projects: [
     "photo-manipulation"
   ],
   gallery: []
+
+  
+  
+{
+  id: "parenting-101",
+  title: "Parenting 101: Problems of Unguarded Growth",
+  description: "An illustrated book cover design exploring the consequences of unguided growth. The central artwork depicts an adult hand holding a child's hand, reflected in a broken mirror. Set against a grassy field of contrasting green and yellow tones, the imagery represents the effects of unhealthy development and the importance of proper guidance during childhood.",
+  client: "Otito Nosike",
+  year: "2025",
+  role: "Creative Concept Development, Illustration and Book Cover Design",
+  image: "assets/img/projects/Parenting 101.jpg",
+  categories: [
+    "book-cover-designs"
+  ],
+  gallery: [
+    "assets/img/projects/Parenting 101 Mockup 1.jpg",
+    "assets/img/projects/Parenting 101 Mockup 2.jpg",
+    "assets/img/projects/Parenting 101 Mockup 3.jpg",
+    "assets/img/projects/Parenting 101 Mockup 4.jpg"
+  ]
+},
+  
+{
+  id: "beginners-guide-african-market",
+  title: "The Beginner's Guide to Growing in the African Market",
+  description: "Book cover design for a research paper exploring opportunities and growth within the African market. The creative concept draws inspiration from a busy African marketplace, using the energy and activity of a market setting to visually communicate the publication's subject.",
+  client: "Elan Africa",
+  year: "2022–2023",
+  role: "Official Designer, Concept Development and Book Cover Design",
+  image: "assets/img/projects/Beginner's Guide to Growing in the African Market Mockup.jpeg",
+  categories: [
+    "book-cover-designs"
+  ],
+  gallery: [
+    "assets/img/projects/Beginner's Guide to Growing in the African Market.jpg"
+  ]
+},
+  
+{
+  id: "tales-of-boys-around-us",
+  title: "The Tales of Boys Around Us",
+  description: "Book cover design for a poetry anthology reflecting on the author's childhood experiences and memories of growing up. The creative concept draws inspiration from a nostalgic village setting at sunset, featuring silhouettes of boys playing football. The warm atmosphere and familiar childhood scene capture the innocence, freedom and experiences of growing up.",
+  client: "Folajuwon Adeyi (Pepper)",
+  year: "2021",
+  role: "Concept Development, Creative Direction and Book Cover Design",
+  image: "assets/img/projects/The Tales of Boys Around Us Mockup.jpg",
+  categories: [
+    "book-cover-designs"
+  ],
+  gallery: [
+    "assets/img/projects/The Tales of Boys Around Us.jpeg"
+  ]
+},
+  {
+  id: "jotter-designs",
+  title: "Branded Jotter Designs",
+  description: "A collection of branded jotter designs created for different businesses and organisations. Each design reflects the identity of its respective brand, translating its visual elements into practical branded stationery. The concepts and designs were developed from start to finish.",
+  role: "Concept Development and Complete Design",
+  image: "assets/img/projects/Jotter Design 1.jpg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/Jotter Design 2.jpg",
+    "assets/img/projects/Jotter Design 3.jpg",
+    "assets/img/projects/Jotter Design 4.jpg",
+    "assets/img/projects/Jotter Design 5.jpg",
+    "assets/img/projects/Jotter Design 6.jpeg"
+  ]
+},
+  {
+  id: "magazine-cover-designs",
+  title: "Magazine Cover Designs",
+  description: "A collection of magazine cover designs developed for different creative directions. The concepts and designs were developed from idea to final execution.",
+  role: "Concept Development, Creative Direction and Editorial Design",
+  image: "assets/img/projects/Magazine Design 1.jpeg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/Magazine Design 2.jpg"
+  ]
+},
+  {
+  id: "report-card-design",
+  title: "Report Card Design",
+  description: "Report card design created for an elementary school, featuring a clear and organised layout for presenting pupils' academic performance. The concept and visual design were developed from scratch as part of the school's communication materials.",
+  client: "Pershing Hills Elementary",
+  year: "2021",
+  role: "Concept Development and Report Card Design",
+  image: "assets/img/projects/Report Card Design Mockup.jpeg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/Report Card Design Concept.jpg"
+  ]
+},
+  {
+  id: "exercise-book-design",
+  title: "Exercise Book Designs",
+  description: "A growing collection of exercise book cover designs, exploring different visual approaches to educational stationery. The collection will feature multiple designs as additional work is added.",
+  role: "Concept Development and Exercise Book Design",
+  image: "assets/img/projects/Exercise Book 1 Mockup.jpg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/Exercise Book 1 Concept.jpg",
+    "assets/img/projects/Exercise Book 1 Mockup.jpg"
+  ]
+},
+  {
+  id: "on-becoming",
+  title: "On Becoming: Dust & Gold",
+  description: "A book cover concept exploring the author's personal growth, the experiences that have shaped who he is, and the journey towards who he is becoming. The visual direction features a human figure formed from clay and gold, still taking shape to represent an ongoing process of growth, transformation and self-discovery.",
+  client: "Otito Nosike",
+  year: "2026",
+  role: "Concept Development, Creative Direction and Book Cover Design",
+  image: "assets/img/projects/On Becoming Mockup.jpeg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/On Becoming.jpg"
+  ]
+},
+{
+  id: "dust-and-gold",
+  title: "On Becoming: Dust & Gold",
+  description: "A book cover concept exploring the different dimensions of an author's life and personal development. The design uses seven distinct layers to represent the experiences and influences that shape an individual, including family, relationships, faith and other defining aspects of life. Together, the layers communicate the complexity of personal growth and the journey of becoming.",
+  client: "Otito Nosike",
+  year: "2026",
+  role: "Concept Development, Creative Direction and Book Cover Design",
+  image: "assets/img/projects/Dust and Gold Mockup.jpeg",
+  categories: ["book-cover-designs"],
+  gallery: [
+    "assets/img/projects/Dust and Gold.jpg"
+  ]
+},
 }
 
 ]
