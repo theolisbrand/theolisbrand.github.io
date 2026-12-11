@@ -365,12 +365,6 @@ projects: [
           src: "assets/img/projects/9-mileon-app-icon.jpg",
           alt: "9 Mileon mobile app icon"
         },
-        {
-          src: "assets/img/projects/9-mileon-mobile-app.jpg",
-          alt: "9 Mileon mobile app presentation"
-        }
-      ]
-    },
     {
       title: "App Onboarding",
       layout: "single",
