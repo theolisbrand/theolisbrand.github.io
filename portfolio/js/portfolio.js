@@ -3,6 +3,48 @@
   const data = window.OLIS_PORTFOLIO;
   if (!data) return;
 
+  /* SESSION-BASED PROJECT SHUFFLING */
+
+  function shuffleProjectsForSession(projects, category) {
+    const storageKey = `olis-project-order-${category}-v1`;
+    const currentIds = projects.map(project => project.id);
+
+    if (currentIds.length < 2) return projects;
+
+    let savedOrder = null;
+
+    try {
+      savedOrder = JSON.parse(sessionStorage.getItem(storageKey));
+    } catch (error) {
+      savedOrder = null;
+    }
+
+    const isValidOrder =
+      Array.isArray(savedOrder) &&
+      savedOrder.length === currentIds.length &&
+      currentIds.every(id => savedOrder.includes(id));
+
+    if (!isValidOrder) {
+      savedOrder = [...currentIds];
+
+      for (let i = savedOrder.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [savedOrder[i], savedOrder[j]] =
+          [savedOrder[j], savedOrder[i]];
+      }
+
+      sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
+    }
+
+    const projectMap = new Map(
+      projects.map(project => [project.id, project])
+    );
+
+    return savedOrder
+      .map(id => projectMap.get(id))
+      .filter(Boolean);
+  }
+
   const params = new URLSearchParams(window.location.search);
   const selectedCategory = params.get("category");
 
@@ -37,8 +79,11 @@
     description.textContent = "Selected projects by The OLIS Brand.";
 
     
-const projects = data.projects.filter(project =>
-  project.categories.includes(selectedCategory)
+const projects = shuffleProjectsForSession(
+  data.projects.filter(project =>
+    project.categories.includes(selectedCategory)
+  ),
+  selectedCategory
 );
 
 const layouts = [
