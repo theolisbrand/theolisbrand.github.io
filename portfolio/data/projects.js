@@ -496,8 +496,183 @@ projects: [
       ]
     }
   ]
-}
+},
+  
+{
+  id: "afam-anyika",
+  title: "Afam Anyika Personal Branding",
+   client: "Afam Anyika",
+  year: "2023",
 
+    description: "A personal brand identity developed for Afam Anyika, built around the individuality and defining elements of his personal style. The identity takes its starting point from his handwritten signature, transformed into a distinctive logo. Further visual inspiration was drawn from his familiar appearance, including his signature glasses, haircut and beard style. These personal details informed the creative direction, resulting in an identity that is authentic, recognisable and closely connected to the individual behind the brand.",
+
+  role: "Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/afam-anyika-primary-logo.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Primary Logo",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-primary-logo.jpg",
+          alt: "Afam Anyika signature logo"
+        }
+      ]
+    },
+    {
+      title: "Logo Variations",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-logo-variations.jpg",
+          alt: "Afam Anyika logo variations"
+        }
+      ]
+    },
+    {
+      title: "About the Brand",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-about-brand.jpg",
+          alt: "Afam Anyika personal brand overview"
+        }
+      ]
+    },
+    {
+      title: "Typography",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-typography.jpg",
+          alt: "Afam Anyika brand typography"
+        }
+      ]
+    },
+    {
+      title: "Colour Palette",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-colour-palette.jpg",
+          alt: "Afam Anyika brand colour palette"
+        }
+      ]
+    },
+    {
+      title: "Instagram Profile",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-instagram-profile.jpg",
+          alt: "Afam Anyika Instagram visual identity"
+        }
+      ]
+    },
+    
+{
+  title: "Social Media Art Direction",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/afam-anyika-social-moodboard-1.jpg",
+      alt: "Afam Anyika social media art direction moodboard one"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-social-moodboard-2.jpg",
+      alt: "Afam Anyika social media art direction moodboard two"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-social-moodboard-3.jpg",
+      alt: "Afam Anyika social media art direction moodboard three"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-social-moodboard-4.jpg",
+      alt: "Afam Anyika social media art direction moodboard four"
+    }
+  ]
+},
+
+    {
+      title: "Business Cards",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-business-cards.jpg",
+          alt: "Afam Anyika branded business cards"
+        }
+      ]
+    },
+    {
+      title: "Letterhead",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-letterhead.jpg",
+          alt: "Afam Anyika branded letterhead"
+        }
+      ]
+    },
+    {
+      title: "Branded Jotter",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-jotter.jpg",
+          alt: "Afam Anyika branded jotter"
+        }
+      ]
+    },
+
+{
+  title: "Branded Wear",
+  layout: "three",
+  items: [
+    {
+      src: "assets/img/projects/afam-anyika-wristband.jpg",
+      alt: "Afam Anyika branded wristband"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-tshirt.jpg",
+      alt: "Afam Anyika branded T-shirt"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-polo.jpg",
+      alt: "Afam Anyika branded polo shirt"
+    }
+  ]
+},
+
+{
+  title: "Other Brand Applications",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/afam-anyika-mug.jpg",
+      alt: "Afam Anyika branded mug"
+    },
+    {
+      src: "assets/img/projects/afam-anyika-stamp.jpg",
+      alt: "Afam Anyika branded stamp"
+    }
+  ]
+},
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/afam-anyika-logo-animation.webp",
+          alt: "Afam Anyika animated signature logo"
+        }
+      ]
+    }
+  ]
+}
 ]
 };
 
