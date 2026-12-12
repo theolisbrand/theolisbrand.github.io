@@ -208,6 +208,7 @@ projects: [
     "assets/img/projects/Jotter Design 4.jpg",
     "assets/img/projects/Jotter Design 5.jpg",
     "assets/img/projects/Jotter Design 6.jpeg"
+    "assets/img/projects/Afam Anyika Jotter.jpg"
   ]
 },
   {
