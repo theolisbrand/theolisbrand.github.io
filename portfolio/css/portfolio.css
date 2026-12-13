@@ -581,8 +581,10 @@ body.lightbox-open {
 
 .project-gallery-item {
   margin: 0;
-  background: #111;
+  min-width: 0;
   overflow: hidden;
+  background: transparent;
+  align-self: start;
 }
 
 .project-gallery-image {
@@ -656,13 +658,16 @@ body.lightbox-open {
   min-width: 0;
   overflow: hidden;
   background: transparent;
+  align-self: start;
 }
 
 .project-section-image,
 .project-section-video {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  object-fit: contain;
 }
 
 .project-section-item figcaption {
