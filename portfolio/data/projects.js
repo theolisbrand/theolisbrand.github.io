@@ -673,7 +673,194 @@ projects: [
       ]
     }
   ]
-}
+},
+  {
+  id: "benand-university",
+  title: "Benand University Branding",
+  client: "Benand University",
+  description: "A comprehensive brand identity and visual application project for Benand University, extending the institution's identity across digital platforms, stationery, campus environments and branded merchandise. The project explores how a consistent visual identity can shape the university's presence across its communications, physical spaces and everyday interactions.",
+  role: "Brand Identity Development, Creative Direction and Complete Brand Application Design",
+
+  image: [
+    "assets/img/projects/benand-university-logo-depiction-1.jpg",
+    "assets/img/projects/benand-university-logo-depiction-2.jpg",
+    "assets/img/projects/benand-university-logo-depiction-3.jpg",
+    "assets/img/projects/benand-university-logo-depiction-4.jpg"
+  ][Math.floor(Math.random() * 4)],
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-primary-logo.jpg",
+          alt: "Benand University primary logo"
+        },
+        {
+          src: "assets/img/projects/benand-university-logo-depiction-1.jpg",
+          alt: "First creative visual depiction of the Benand University logo"
+        },
+        {
+          src: "assets/img/projects/benand-university-logo-depiction-2.jpg",
+          alt: "Second creative visual depiction of the Benand University logo"
+        },
+        {
+          src: "assets/img/projects/benand-university-logo-depiction-3.jpg",
+          alt: "Third creative visual depiction of the Benand University logo"
+        },
+        {
+          src: "assets/img/projects/benand-university-logo-depiction-4.jpg",
+          alt: "Fourth creative visual depiction of the Benand University logo"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-website-ipad-iphone.jpg",
+          alt: "Benand University website displayed on iPad and iPhone"
+        },
+        {
+          src: "assets/img/projects/benand-university-website-laptop.jpg",
+          alt: "Benand University website displayed on a laptop"
+        },
+        {
+          src: "assets/img/projects/benand-university-instagram-stories.jpg",
+          alt: "Benand University Instagram Stories designs"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery & Print Collateral",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-business-cards.jpg",
+          alt: "Benand University business card mockup"
+        },
+        {
+          src: "assets/img/projects/benand-university-envelope.jpg",
+          alt: "Benand University branded envelope"
+        },
+        {
+          src: "assets/img/projects/benand-university-id-card.jpg",
+          alt: "Benand University identification card"
+        },
+        {
+          src: "assets/img/projects/benand-university-pamphlet.jpg",
+          alt: "Benand University pamphlet design"
+        },
+        {
+          src: "assets/img/projects/benand-university-stationery.jpg",
+          alt: "Benand University stationery presentation"
+        },
+        {
+          src: "assets/img/projects/benand-university-notebook.jpg",
+          alt: "Benand University branded notebook and jotter"
+        }
+      ]
+    },
+
+    {
+      title: "Campus & Environmental Branding",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-office-wall.jpg",
+          alt: "Benand University office environment with full-wall branding and branded chairs"
+        },
+        {
+          src: "assets/img/projects/benand-university-glass-wall-portrait.jpg",
+          alt: "Benand University glass wall portrait"
+        },
+        {
+          src: "assets/img/projects/benand-university-school-flag.jpg",
+          alt: "Benand University school flag"
+        },
+        {
+          src: "assets/img/projects/benand-university-directional-signage.jpg",
+          alt: "Benand University campus directional signage"
+        }
+      ]
+    },
+
+    {
+      title: "Branded Wear",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-branded-wear-1.jpg",
+          alt: "First colour variation of Benand University branded shirt and hoodie"
+        },
+        {
+          src: "assets/img/projects/benand-university-branded-wear-2.jpg",
+          alt: "Second colour variation of Benand University branded shirt and hoodie"
+        },
+        {
+          src: "assets/img/projects/benand-university-printed-hoodie.jpg",
+          alt: "Photograph of the physically produced Benand University hoodie"
+        }
+      ]
+    },
+
+    {
+      title: "Other Brand Applications",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-bag.jpg",
+          alt: "Benand University branded bag"
+        },
+        {
+          src: "assets/img/projects/benand-university-water-bottle.jpg",
+          alt: "Benand University branded water bottle"
+        },
+        {
+          src: "assets/img/projects/benand-university-flash-drive.jpg",
+          alt: "Benand University branded flash drive"
+        },
+        {
+          src: "assets/img/projects/benand-university-pen.jpg",
+          alt: "Benand University branded pen"
+        },
+        {
+          src: "assets/img/projects/benand-university-roll-up-banner.jpg",
+          alt: "Benand University roll-up banner"
+        },
+        {
+          src: "assets/img/projects/benand-university-laptop-sticker.jpg",
+          alt: "Benand University laptop sticker"
+        },
+        {
+          src: "assets/img/projects/benand-university-tote-bag.jpg",
+          alt: "Benand University branded tote bag"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/benand-university-logo-animation-blue.webp",
+          alt: "Benand University animated logo on a blue background"
+        },
+        {
+          src: "assets/img/projects/benand-university-logo-animation-white.webp",
+          alt: "Benand University animated logo on a white background"
+        }
+      ]
+    }
+  ]
+},
 ]
 };
 
