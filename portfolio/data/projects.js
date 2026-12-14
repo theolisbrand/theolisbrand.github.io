@@ -1202,7 +1202,7 @@ projects: [
       layout: "two",
       items: [
         {
-          src: "assets/img/projects/co-ignite-business-card.JPG",
+          src: "assets/img/projects/co-ignite-business-card.jpg",
           alt: "Co-ignite branded business card"
         }
       ]
