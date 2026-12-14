@@ -208,7 +208,8 @@ projects: [
     "assets/img/projects/Jotter Design 4.jpg",
     "assets/img/projects/Jotter Design 5.jpg",
     "assets/img/projects/Jotter Design 6.jpeg",
-    "assets/img/projects/afam-anyika-jotter.jpg"
+    "assets/img/projects/afam-anyika-jotter.jpg",
+    "assets/img/projects/fauna-scents-jotter.jpg"
   ]
 },
   {
@@ -1372,6 +1373,177 @@ projects: [
     }
   ]
 },
+
+  
+{
+  id: "fauna-scents",
+  title: "Fauna Scents Branding",
+  client: "Folorunsho Augustina Naomi",
+  year: "2022",
+  image: "assets/img/projects/fauna-scents-creative-logo.jpg",
+  description: "Fauna Scents is a fragrance retail brand offering perfumes, body sprays, diffusers, body mists, roll-ons and other fragrance products. The brand name was coined from the initials of the owner's name, Folorunsho Augustina Naomi. Beyond its personal origin, the name inspired a creative direction built around the idea of unleashing one's animal instincts through scent. The brand's tagline, 'Unleash', became the foundation for a visual concept exploring the different animal identities people may associate with themselves, from the strength of a lion to the elegance of a swan. The resulting identity gives the brand a distinctive personality while celebrating individuality and self-expression.",
+  role: "Brand Naming, Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+  categories: ["branding", "graphic-designs"],
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-logo.jpg",
+          alt: "Fauna Scents primary logo"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-logo-variations.jpg",
+          alt: "Fauna Scents logo variations"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-creative-logo-2.jpg",
+          alt: "Additional creative visual presentation of the Fauna Scents logo"
+        }
+      ]
+    },
+    {
+      title: "Brand Overview & Typography",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-about-brand.jpg",
+          alt: "Fauna Scents brand overview"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-font-styles.jpg",
+          alt: "Fauna Scents brand typography"
+        }
+      ]
+    },
+    {
+      title: "The Unleash Campaign",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-eagle.jpg",
+          alt: "Fauna Scents eagle creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-viper.jpg",
+          alt: "Fauna Scents viper creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-cheetah.jpg",
+          alt: "Fauna Scents cheetah creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-peacock.jpg",
+          alt: "Fauna Scents peacock creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-panda.jpg",
+          alt: "Fauna Scents panda creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-wolf.jpg",
+          alt: "Fauna Scents wolf creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-bear.jpg",
+          alt: "Fauna Scents bear creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-swan.jpg",
+          alt: "Fauna Scents swan creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-emu.jpg",
+          alt: "Fauna Scents emu creative campaign design"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-lion.jpg",
+          alt: "Fauna Scents lion creative campaign design"
+        }
+      ]
+    },
+    {
+      title: "Digital Presence",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-instagram-phone.jpg",
+          alt: "Fauna Scents Instagram profile presented on a smartphone"
+        }
+      ]
+    },
+    {
+      title: "Stationery & Print Collateral",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-business-card.jpg",
+          alt: "Fauna Scents branded business card"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-jotter.jpg",
+          alt: "Fauna Scents branded jotter"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-thank-you-card.jpg",
+          alt: "Fauna Scents thank you card"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-voucher.jpg",
+          alt: "Fauna Scents branded voucher"
+        }
+      ]
+    },
+    {
+      title: "Branded Wear",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-cap.jpg",
+          alt: "Fauna Scents branded cap"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-t-shirt.jpg",
+          alt: "Fauna Scents branded T-shirt"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-hoodie.jpg",
+          alt: "Fauna Scents branded hoodie"
+        }
+      ]
+    },
+    {
+      title: "Retail & Brand Applications",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-storefront.jpg",
+          alt: "Fauna Scents storefront branding"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-store-signage.jpg",
+          alt: "Fauna Scents store signage"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-nylon-bag.jpg",
+          alt: "Fauna Scents branded nylon shopping bag"
+        }
+      ]
+    },
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/fauna-scents-logo-animation.webp",
+          alt: "Fauna Scents animated logo"
+        }
+      ]
+    }
+  ]
+},
+
 
 ]
 };
