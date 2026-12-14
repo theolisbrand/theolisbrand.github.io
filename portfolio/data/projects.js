@@ -1079,12 +1079,173 @@ projects: [
     }
   ]
 },
+
+  {
+  id: "co-ignite",
+  title: "Co-ignite Brand Identity",
+  client: "Sumahyya",
+  year: "2022",
+
+  description: "A brand concept and visual identity developed for Co-ignite, an initiative envisioned to bring creative individuals together to promote awareness and action around the Sustainable Development Goals (SDGs). The name Co-ignite was coined from the idea of becoming aware of fundamental truths and inspiring people to act on them. The identity reflects this purpose through a distinctive wordmark, with the letters 'I' and 'T' creatively shaped to resemble two people holding hands — symbolising collaboration, unity and shared responsibility. From naming and concept development to the complete visual identity, the project was developed to give the proposed initiative a recognisable and meaningful visual presence.",
+
+  role: "Brand Naming, Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/co-ignite-creative-logo.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-logo.jpg",
+          alt: "Co-ignite primary logo"
+        },
+        {
+          src: "assets/img/projects/co-ignite-brand-information.jpg",
+          alt: "Co-ignite brand information, typography and colour specifications"
+        },
+        {
+          src: "assets/img/projects/co-ignite-colour-origin-1.jpg",
+          alt: "First explanation of the inspiration behind the Co-ignite brand colours"
+        },
+        {
+          src: "assets/img/projects/co-ignite-colour-origin-2.jpg",
+          alt: "Second explanation of the inspiration behind the Co-ignite brand colours"
+        },
+        {
+          src: "assets/img/projects/co-ignite-colour-origin-3.jpg",
+          alt: "Third explanation of the inspiration behind the Co-ignite brand colours"
+        },
+        {
+          src: "assets/img/projects/co-ignite-colour-origin-4.jpg",
+          alt: "Fourth explanation of the inspiration behind the Co-ignite brand colours"
+        },
+        {
+          src: "assets/img/projects/co-ignite-logo-construction.jpeg",
+          alt: "Geometric construction of the Co-ignite logo using circles"
+        },
+        {
+          src: "assets/img/projects/co-ignite-pattern.jpg",
+          alt: "Co-ignite brand pattern design"
+        },
+        {
+          src: "assets/img/projects/co-ignite-creative-logo.jpg",
+          alt: "Creative visual presentation of the Co-ignite logo"
+        }
+      ]
+    },
+
+    {
+      title: "Sustainable Development Goals",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-sdg-01.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 1"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-02.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 2"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-03.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 3"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-04.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 4"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-05.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 5"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-06.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 6"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-07.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 7"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-08.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 8"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-09.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 9"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-10.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 10"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-11.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 11"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-12.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 12"
+        },
+        {
+          src: "assets/img/projects/co-ignite-sdg-13.jpg",
+          alt: "Co-ignite Sustainable Development Goal concept 13"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-business-card.jpg",
+          alt: "Co-ignite branded business card"
+        }
+      ]
+    },
+
+    {
+      title: "Editorial Design",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-magazine-cover.jpg",
+          alt: "Co-ignite magazine cover design"
+        },
+        {
+          src: "assets/img/projects/Magazine Design 2.jpg,
+          alt: "Co-ignite magazine cover presented in a mockup"
+        }
+      ]
+    },
+
+    {
+      title: "Environmental Branding",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-office-wall.jpg",
+          alt: "Co-ignite branded office wall mockup"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/co-ignite-logo-animation.webp",
+          alt: "Animated Co-ignite logo"
+        }
+      ]
+    }
+  ]
+},
 ]
 };
-
-
-
-
-
-
   
