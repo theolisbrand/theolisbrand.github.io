@@ -972,6 +972,113 @@ projects: [
     }
   ]
 },
+
+  {
+  id: "chisco",
+  title: "Chisco Branding",
+  client: "Christopher Okafor",
+  year: "2021",
+
+  description: "A brand identity developed for Chisco, an automotive chemicals company. The project involved creating a distinctive visual identity that communicates the brand's presence within the automotive chemicals industry. From concept development to the final identity and its applications, the creative direction focused on establishing a consistent and recognisable brand across its physical and digital touchpoints.",
+
+  role: "Brand Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/chisco-creative-logo-chemical.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-primary-logo.jpg",
+          alt: "Chisco primary logo"
+        },
+        {
+          src: "assets/img/projects/chisco-brand-information.jpg",
+          alt: "Chisco brand information, typography and colour palette"
+        },
+        {
+          src: "assets/img/projects/chisco-logo-process.jpg",
+          alt: "Chisco logo development process"
+        },
+        {
+          src: "assets/img/projects/chisco-creative-logo-chemical.jpg",
+          alt: "Chemical-themed creative visual presentation of the Chisco logo"
+        },
+                {
+          src: "assets/img/projects/chisco-logo-variations.jpg",
+          alt: "Additional creative visual presentation of the Chisco logo2"
+        },
+        {
+          src: "assets/img/projects/chisco-creative-logo-2.jpg",
+          alt: "Additional creative visual presentation of the Chisco logo"
+        }
+      ]
+    },
+
+    {
+      title: "Branded Wear",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-branded-polo.jpg",
+          alt: "Chisco branded polo shirt"
+        },
+        {
+          src: "assets/img/projects/chisco-branded-t-shirt.jpg",
+          alt: "Chisco branded T-shirt"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-stationery.jpg",
+          alt: "Chisco branded stationery"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-social-media-header.jpg",
+          alt: "Chisco social media header design"
+        }
+      ]
+    },
+
+    {
+      title: "Environmental Branding",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-office-building.jpg",
+          alt: "Chisco branded office building mockup"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/chisco-logo-animation.webp",
+          alt: "Animated Chisco logo"
+        }
+      ]
+    }
+  ]
+},
 ]
 };
 
