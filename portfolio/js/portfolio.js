@@ -281,73 +281,89 @@ detail.innerHTML = `
   </div>
 
   ${project.sections && project.sections.length
-    ? renderProjectSections(project.sections)
-    : `
-      ${project.image ? `
-        <img
-          class="project-hero-image"
-          src="${escapeHTML(project.image)}"
-          alt="${escapeHTML(project.title)}"
-        >
-      ` : ""}
+  ? `
+    ${project.gallery && project.gallery.length ? `
+      <section class="project-gallery">
+        ${project.gallery.map((image, index) => `
+          <figure class="project-gallery-item">
+            <img
+              class="project-gallery-image"
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+              loading="lazy"
+            >
+          </figure>
+        `).join("")}
+      </section>
+    ` : ""}
 
-      ${project.gallery && project.gallery.length ? `
-        <section class="project-gallery">
-          ${project.gallery.map((image, index) => `
-            <figure class="project-gallery-item">
-              <img
-                class="project-gallery-image"
-                src="${escapeHTML(image)}"
-                alt="${escapeHTML(project.title)} gallery image ${index + 1}"
-                loading="lazy"
-              >
-            </figure>
-          `).join("")}
-        </section>
-      ` : ""}
+    ${renderProjectSections(project.sections)}
+  `
+  : `
+    ${project.image ? `
+      <img
+        class="project-hero-image"
+        src="${escapeHTML(project.image)}"
+        alt="${escapeHTML(project.title)}"
+      >
+    ` : ""}
 
-      ${project.concepts && project.concepts.length ? `
-        <section class="project-concepts">
-          ${project.concepts.map((concept, index) => `
-            <article class="project-concept">
-              <div class="project-concept-heading">
-                <span class="eyebrow">
-                  CONCEPT ${String(index + 1).padStart(2, "0")}
-                </span>
-                <h2>${escapeHTML(concept.title)}</h2>
-                <p class="concept-artists">${escapeHTML(concept.artists)}</p>
-              </div>
+    ${project.gallery && project.gallery.length ? `
+      <section class="project-gallery">
+        ${project.gallery.map((image, index) => `
+          <figure class="project-gallery-item">
+            <img
+              class="project-gallery-image"
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+              loading="lazy"
+            >
+          </figure>
+        `).join("")}
+      </section>
+    ` : ""}
 
-              <div class="project-concept-images">
-                <figure>
-                  <img
-                    src="${escapeHTML(concept.image)}"
-                    alt="${escapeHTML(concept.title)} original cover artwork"
-                    loading="lazy"
-                  >
-                  <figcaption>ORIGINAL ARTWORK</figcaption>
-                </figure>
+    ${project.concepts && project.concepts.length ? `
+      <section class="project-concepts">
+        ${project.concepts.map((concept, index) => `
+          <article class="project-concept">
+            <div class="project-concept-heading">
+              <span class="eyebrow">
+                CONCEPT ${String(index + 1).padStart(2, "0")}
+              </span>
+              <h2>${escapeHTML(concept.title)}</h2>
+              <p class="concept-artists">${escapeHTML(concept.artists)}</p>
+            </div>
 
-                <figure>
-                  <img
-                    src="${escapeHTML(concept.mockup)}"
-                    alt="${escapeHTML(concept.title)} cover mockup"
-                    loading="lazy"
-                  >
-                  <figcaption>MOCKUP PRESENTATION</figcaption>
-                </figure>
-              </div>
+            <div class="project-concept-images">
+              <figure>
+                <img
+                  src="${escapeHTML(concept.image)}"
+                  alt="${escapeHTML(concept.title)} original cover artwork"
+                  loading="lazy"
+                >
+                <figcaption>ORIGINAL ARTWORK</figcaption>
+              </figure>
 
-              <div class="project-concept-description">
-                <p>${escapeHTML(concept.description)}</p>
-              </div>
-            </article>
-          `).join("")}
-        </section>
-      ` : ""}
-    `
-  }
+              <figure>
+                <img
+                  src="${escapeHTML(concept.mockup)}"
+                  alt="${escapeHTML(concept.title)} cover mockup"
+                  loading="lazy"
+                >
+                <figcaption>MOCKUP PRESENTATION</figcaption>
+              </figure>
+            </div>
 
+            <div class="project-concept-description">
+              <p>${escapeHTML(concept.description)}</p>
+            </div>
+          </article>
+        `).join("")}
+      </section>
+    ` : ""}
+  `
+}
   <a class="text-link" href="index.html">← Explore more projects</a>
 `;
   }
