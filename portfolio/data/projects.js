@@ -1756,7 +1756,18 @@ projects: [
           alt: "Maison Tenuto animated logo"
         }
       ]
+    },
+    {
+  title: "Campaign Video",
+  layout: "single",
+  items: [
+    {
+      type: "youtube",
+      videoId: "h7UZHu7rcok",
+      title: "Maison Tenuto Fragrance Campaign"
     }
+  ]
+},
   ]
 },
 
