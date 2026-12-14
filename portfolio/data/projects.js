@@ -878,47 +878,54 @@ projects: [
 
   sections: [
     {
-      title: "Logo Identity",
-      layout: "two",
-      items: [
-        {
-          src: "assets/img/projects/canaan-valley-client-sketch-1.jpg",
-          alt: "First initial logo sketch supplied by the client"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-client-sketch-2.jpg",
-          alt: "Second initial logo sketch supplied by the client"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-client-sketch-3.jpg",
-          alt: "Third initial logo sketch supplied by the client"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-client-sketch-4.jpg",
-          alt: "Fourth initial logo sketch supplied by the client"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-logo-concept-brand-information.jpg",
-          alt: "Canaan Valley logo concept, typography and colour palette"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-logo-development-process.jpg",
-          alt: "Logo development process showing the bird reference, initial sketches and final illustration"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-logo-variations.jpg",
-          alt: "Canaan Valley Empowerment Foundation logo variations"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-primary-logo.jpg",
-          alt: "Canaan Valley Empowerment Foundation primary logo"
-        },
-        {
-          src: "assets/img/projects/canaan-valley-creative-logo.jpg",
-          alt: "Creative visual presentation of the Canaan Valley Empowerment Foundation logo"
-        }
-      ]
+  title: "Client Ideas",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/canaan-valley-client-sketch-1.jpg",
+      alt: "First initial logo sketch supplied by the client"
     },
+    {
+      src: "assets/img/projects/canaan-valley-client-sketch-2.jpg",
+      alt: "Second initial logo sketch supplied by the client"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-client-sketch-3.jpg",
+      alt: "Third initial logo sketch supplied by the client"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-client-sketch-4.jpg",
+      alt: "Fourth initial logo sketch supplied by the client"
+    }
+  ]
+},
+
+{
+  title: "Logo Identity",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/canaan-valley-primary-logo.jpg",
+      alt: "Canaan Valley Empowerment Foundation primary logo"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-logo-concept-brand-information.jpg",
+      alt: "Canaan Valley logo concept, typography and colour palette"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-logo-variations.jpg",
+      alt: "Canaan Valley Empowerment Foundation logo variations"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-logo-development-process.jpg",
+      alt: "Logo development process showing the bird reference, initial sketches and final illustration"
+    },
+    {
+      src: "assets/img/projects/canaan-valley-creative-logo.jpg",
+      alt: "Creative visual presentation of the Canaan Valley Empowerment Foundation logo"
+    }
+  ]
+},
 
     {
       title: "Digital Presence",
