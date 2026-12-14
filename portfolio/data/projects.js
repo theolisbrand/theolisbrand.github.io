@@ -1217,7 +1217,7 @@ projects: [
           alt: "Co-ignite magazine cover design"
         },
         {
-          src: "assets/img/projects/Magazine Design 2.jpg,
+          src: "assets/img/projects/Magazine Design 2.jpg",
           alt: "Co-ignite magazine cover presented in a mockup"
         }
       ]
