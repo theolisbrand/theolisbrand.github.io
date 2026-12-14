@@ -1246,6 +1246,133 @@ projects: [
     }
   ]
 },
+
+
+{
+  id: "d-light-ed",
+  title: "D'Light Ed",
+  client: "D'Gathering of Creatives",
+  year: "2024",
+  image: "assets/img/projects/d-light-ed-creative-logo.jpg",
+  description: "D'Light Ed is an initiative by D'Gathering of Creatives, an organisation dedicated to celebrating and connecting creatives. The initiative seeks to enlighten and inspire the next generation of creatives, challenging the perception that creative pursuits such as singing, dancing and other artistic expressions are merely hobbies rather than valuable skills and opportunities. Through this initiative, D'Light Ed encourages young people to recognise the value of their creativity, develop their abilities and use their skills to make a meaningful impact on the next generation.",
+  role: "Brand Naming, Concept Development and Logo Concept Creation",
+  categories: ["branding"],
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-logo.jpg",
+          alt: "D'Light Ed primary logo"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-logo-variations.jpg",
+          alt: "D'Light Ed logo variations"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-logo-expansion.jpg",
+          alt: "D'Light Ed logo expansion"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-creative-logo.jpg",
+          alt: "Creative visual presentation of the D'Light Ed logo"
+        }
+      ]
+    },
+    {
+      title: "Brand Pattern",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-pattern.jpg",
+          alt: "D'Light Ed branded pattern design"
+        }
+      ]
+    },
+    {
+      title: "Brand Typography & Colour",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-typography.jpg",
+          alt: "D'Light Ed brand typography"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-colour-scheme.jpg",
+          alt: "D'Light Ed brand colour scheme"
+        }
+      ]
+    },
+    {
+      title: "Digital & Social Media",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-social-media.jpg",
+          alt: "D'Light Ed social media design direction"
+        }
+      ]
+    },
+    {
+      title: "Stationery & Print Collateral",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-jotter-pamphlet.jpg",
+          alt: "D'Light Ed branded jotter and pamphlet"
+        }
+      ]
+    },
+    {
+  src: "assets/img/projects/d-light-ed-billboard.jpg",
+  alt: "D'Light Ed billboard design"
+},
+    {
+      title: "Branded Wear",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-cap-shirt.jpg",
+          alt: "D'Light Ed branded face cap and shirt"
+        }
+      ]
+    },
+    {
+      title: "Promotional & Brand Applications",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-flyer-wall-poster-banner.jpg",
+          alt: "D'Light Ed flyer, wall poster and roll-up banner"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-stickers-id-card-lanyard.jpg",
+          alt: "D'Light Ed stickers, ID card and lanyard"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-bag-boot-bag.jpg",
+          alt: "D'Light Ed branded bag and tote bag"
+        }
+      ]
+    },
+    {
+      title: "Logo Animation",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/d-light-ed-logo-animation-blue.webp",
+          alt: "D'Light Ed logo animation on a blue background"
+        },
+        {
+          src: "assets/img/projects/d-light-ed-logo-animation-white.webp",
+          alt: "D'Light Ed logo animation on a white background"
+        }
+      ]
+    }
+  ]
+},
+
 ]
 };
   
