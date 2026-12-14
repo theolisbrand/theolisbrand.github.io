@@ -87,6 +87,25 @@ function renderProjectSections(sections) {
         `;
       }
 
+      if (item.type === "youtube") {
+  return `
+    <figure class="project-section-item">
+      <div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.videoId)}"
+          title="${escapeHTML(item.title || section.title)}"
+          style="position:absolute;inset:0;width:100%;height:100%;border:0;"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+      ${caption}
+    </figure>
+  `;
+}
+
       return `
         <figure class="project-section-item">
           <img
