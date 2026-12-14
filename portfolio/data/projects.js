@@ -861,6 +861,110 @@ projects: [
     }
   ]
 },
+
+  {
+  id: "canaan-valley-empowerment-foundation",
+  title: "Canaan Valley Empowerment Foundation",
+  client: "Kenechukwu Umerah",
+  year: "2022",
+
+  description: "A visual identity developed for Canaan Valley Empowerment Foundation, a charitable organisation dedicated to empowering and supporting less privileged people. The creative direction was inspired by the client's initial sketches, which explored the ideas of a bird, broken chains and children. The final illustrative logo features a bird spreading its wings, surrounded by broken chains within a circular composition. The negative space within the illustration also reveals people holding hands, symbolising unity, care and collective support. The result is a distinctive identity built around freedom, hope and empowerment.",
+
+  role: "Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/canaan-valley-creative-logo.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/canaan-valley-client-sketch-1.jpg",
+          alt: "First initial logo sketch supplied by the client"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-client-sketch-2.jpg",
+          alt: "Second initial logo sketch supplied by the client"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-client-sketch-3.jpg",
+          alt: "Third initial logo sketch supplied by the client"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-client-sketch-4.jpg",
+          alt: "Fourth initial logo sketch supplied by the client"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-logo-concept-brand-information.jpg",
+          alt: "Canaan Valley logo concept, typography and colour palette"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-logo-development-process.jpg",
+          alt: "Logo development process showing the bird reference, initial sketches and final illustration"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-logo-variations.jpg",
+          alt: "Canaan Valley Empowerment Foundation logo variations"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-primary-logo.jpg",
+          alt: "Canaan Valley Empowerment Foundation primary logo"
+        },
+        {
+          src: "assets/img/projects/canaan-valley-creative-logo.jpg",
+          alt: "Creative visual presentation of the Canaan Valley Empowerment Foundation logo"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/canaan-valley-website-laptop.jpg",
+          alt: "Canaan Valley Empowerment Foundation website displayed on a laptop"
+        }
+      ]
+    },
+
+    {
+      title: "Branded Wear & Merchandise",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/canaan-valley-branded-merchandise.jpg",
+          alt: "Canaan Valley branded polos, caps, identification cards and tote bags"
+        }
+      ]
+    },
+
+    {
+      title: "Other Brand Applications",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/canaan-valley-wall-poster-collection.jpg",
+          alt: "Collection of Canaan Valley Empowerment Foundation branded wall posters"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/canaan-valley-logo-animation.webp",
+          alt: "Animated Canaan Valley Empowerment Foundation logo"
+        }
+      ]
+    }
+  ]
+},
 ]
 };
 
