@@ -1544,6 +1544,223 @@ projects: [
   ]
 },
 
+  
+{
+  id: "maison-tenuto",
+  title: "Maison Tenuto Branding",
+  client: "Mel Tenuto",
+  year: "2026",
+  image: "assets/img/projects/maison-tenuto-creative-logo.jpg",
+  description: "Maison Tenuto is a fragrance house that creates its own signature scents. While the name Maison Tenuto draws from the French idea of a house or home, the creative direction takes inspiration from the musical meaning of Tenuto. In music, Tenuto is an instruction to sustain a note for its full value. This became the starting point for a creative concept exploring the relationship between fragrance and music. Just as people connect with particular genres, sounds and musical expressions, they also connect with scents that reflect their personalities, moods and individual preferences. The identity explores this connection, positioning fragrance as another form of personal expression — something that can leave a lasting impression, much like music.",
+  role: "Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+  categories: ["branding"],
+
+  gallery: [
+    "assets/img/projects/maison-tenuto-creative-logo.jpg"
+  ],
+
+  sections: [
+    {
+      title: "Brand Overview",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-brand-overview.jpg",
+          alt: "Maison Tenuto brand overview"
+        }
+      ]
+    },
+
+    {
+      title: "Brand Strategy",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-brand-strategy.jpg",
+          alt: "Maison Tenuto brand strategy"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-purpose-mission-vision.jpg",
+          alt: "Maison Tenuto purpose, mission and vision"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-values.jpg",
+          alt: "Maison Tenuto brand values"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-positioning.jpg",
+          alt: "Maison Tenuto brand positioning"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-uvp-usp.jpg",
+          alt: "Maison Tenuto unique value and selling propositions"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-target-audience.jpg",
+          alt: "Maison Tenuto target audience"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-customer-personas.jpg",
+          alt: "Maison Tenuto customer personas"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-customer-journey.jpg",
+          alt: "Maison Tenuto customer journey"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-personality.jpg",
+          alt: "Maison Tenuto brand personality"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-voice.jpg",
+          alt: "Maison Tenuto brand voice"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-promise.jpg",
+          alt: "Maison Tenuto brand promise"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-story.jpg",
+          alt: "Maison Tenuto brand story"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-brand-naming.jpg",
+          alt: "Maison Tenuto brand naming"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-product-naming-1.jpg",
+          alt: "Maison Tenuto product naming system — design one"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-product-naming-2.jpg",
+          alt: "Maison Tenuto product naming system — design two"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-product-naming-3.jpg",
+          alt: "Maison Tenuto product naming system — design three"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-tagline.jpg",
+          alt: "Maison Tenuto tagline"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Identity",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-logo-sketches.jpg",
+          alt: "Maison Tenuto initial logo sketches and concepts"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-main-logo.jpg",
+          alt: "Maison Tenuto primary logo"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-variations-1.jpg",
+          alt: "Maison Tenuto logo variations"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-variations-2.jpg",
+          alt: "Additional Maison Tenuto logo variations"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-construction.jpg",
+          alt: "Maison Tenuto logo construction grid"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-spacing.jpg",
+          alt: "Maison Tenuto logo spacing guidelines"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-incorrect-logo-usage.jpg",
+          alt: "Maison Tenuto incorrect logo usage guidelines"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-mockup-1.jpg",
+          alt: "Maison Tenuto logo presentation mockup"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-mockup-2.jpg",
+          alt: "Maison Tenuto brand identity mockup"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-logo-mockup-3.jpg",
+          alt: "Maison Tenuto logo application mockup"
+        }
+      ]
+    },
+
+    {
+      title: "Visual Identity",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-moodboard-1.png",
+          alt: "Maison Tenuto visual identity moodboard"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-materials-finishes.jpg",
+          alt: "Maison Tenuto materials and finishes inspiration"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-packaging-moodboard.png",
+          alt: "Maison Tenuto packaging inspiration moodboard"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-photography-art-direction.png",
+          alt: "Maison Tenuto photography and art direction board"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-visual-inspiration.png",
+          alt: "Maison Tenuto visual identity inspiration board"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-colour-palette.jpg",
+          alt: "Maison Tenuto colour palette"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-typography.jpg",
+          alt: "Maison Tenuto typography system"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-iconography.jpg",
+          alt: "Maison Tenuto iconography"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-visual-language.jpg",
+          alt: "Maison Tenuto visual language"
+        }
+      ]
+    },
+
+    {
+      title: "Content Strategy & Direction",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-content-pillars.jpg",
+          alt: "Maison Tenuto content pillars"
+        },
+        {
+          src: "assets/img/projects/maison-tenuto-voice-feed-rhythm.jpg",
+          alt: "Maison Tenuto communication voice and social media feed rhythm"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/maison-tenuto-logo-animation.webp",
+          alt: "Maison Tenuto animated logo"
+        }
+      ]
+    }
+  ]
+},
+
+
 
 ]
 };
