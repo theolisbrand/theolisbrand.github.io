@@ -1083,7 +1083,7 @@ projects: [
   {
   id: "co-ignite",
   title: "Co-ignite Brand Identity",
-  client: "Sumahyya",
+  client: "Sumayyah Jibril-Adeyemi",
   year: "2022",
 
   description: "A brand concept and visual identity developed for Co-ignite, an initiative envisioned to bring creative individuals together to promote awareness and action around the Sustainable Development Goals (SDGs). The name Co-ignite was coined from the idea of becoming aware of fundamental truths and inspiring people to act on them. The identity reflects this purpose through a distinctive wordmark, with the letters 'I' and 'T' creatively shaped to resemble two people holding hands — symbolising collaboration, unity and shared responsibility. From naming and concept development to the complete visual identity, the project was developed to give the proposed initiative a recognisable and meaningful visual presence.",
