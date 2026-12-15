@@ -6,6 +6,51 @@
   /* SESSION-BASED PROJECT SHUFFLING */
 
   
+function shuffleProjectsForSession(projects, category) {
+  const storageKey = `olis-project-order-${category}-v1`;
+  const currentIds = projects.map(project => project.id);
+
+  if (currentIds.length < 2) return projects;
+
+  let savedOrder = null;
+
+  try {
+    savedOrder = JSON.parse(sessionStorage.getItem(storageKey));
+  } catch (error) {
+    savedOrder = null;
+  }
+
+  const isValidOrder =
+    Array.isArray(savedOrder) &&
+    savedOrder.length === currentIds.length &&
+    currentIds.every(id => savedOrder.includes(id));
+
+  if (!isValidOrder) {
+    savedOrder = [...currentIds];
+
+    for (let i = savedOrder.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [savedOrder[i], savedOrder[j]] =
+        [savedOrder[j], savedOrder[i]];
+    }
+
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
+    } catch (error) {
+      // Continue without saved ordering if storage is unavailable.
+    }
+  }
+
+  const projectMap = new Map(
+    projects.map(project => [project.id, project])
+  );
+
+  return savedOrder
+    .map(id => projectMap.get(id))
+    .filter(Boolean);
+}
+
+  
 /* CREATIVE ADS GALLERY HELPERS */
 
 function shuffleCreativeAdsForSession(items) {
@@ -380,6 +425,7 @@ if (selectedCategory === "creative-ads" && creativeAdsProject) {
           <p>We're preparing this collection. Check back shortly.</p>
         </div>
       `;
+}
 }
 
   const detail = document.getElementById("project-detail");
