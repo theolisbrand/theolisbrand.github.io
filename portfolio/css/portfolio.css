@@ -769,3 +769,121 @@ body.lightbox-open {
     max-height: 76vh;
   }
 }
+
+
+
+/* CREATIVE ADS — COMPACT DIRECT GALLERY */
+
+#project-gallery.creative-ads-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+  padding-bottom: 100px;
+}
+
+.creative-ad-tile {
+  position: relative;
+  display: block;
+  min-width: 0;
+  margin: 0;
+  background: #080808;
+  overflow: hidden;
+}
+
+.creative-ad-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.15;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #080808;
+}
+
+.creative-ad-image,
+.creative-ad-youtube-thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.4s ease;
+}
+
+.creative-ad-tile:hover .creative-ad-image,
+.creative-ad-video:hover .creative-ad-youtube-thumb {
+  transform: scale(1.04);
+}
+
+.creative-ad-count {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 6px 10px;
+  background: rgba(1, 45, 90, 0.94);
+  border: 1px solid rgba(100, 141, 229, 0.7);
+  color: #fff;
+  font-size: 11px;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+.creative-ad-hidden-image {
+  display: none !important;
+}
+
+.creative-ad-video {
+  text-decoration: none;
+}
+
+.creative-ad-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(1, 45, 90, 0.92);
+  border: 1px solid #648DE5;
+  color: #fff;
+  font-size: 16px;
+}
+
+@media (max-width: 1000px) {
+  #project-gallery.creative-ads-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 700px) {
+  #project-gallery.creative-ads-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .creative-ad-image-wrap {
+    aspect-ratio: 1 / 1.15;
+  }
+
+  .creative-ad-count {
+    right: 5px;
+    bottom: 5px;
+    padding: 5px 7px;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  #project-gallery.creative-ads-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
