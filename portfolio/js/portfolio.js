@@ -109,11 +109,12 @@ function renderProjectSections(sections) {
       return `
         <figure class="project-section-item">
           <img
-            class="project-section-image"
-            src="${escapeHTML(item.src)}"
-            alt="${escapeHTML(item.alt || section.title)}"
-            loading="lazy"
-          >
+  class="project-section-image"
+  src="${escapeHTML(item.src)}"
+  alt="${escapeHTML(item.alt || section.title)}"
+  ${item.lightboxGroup ? `data-lightbox-group="${escapeHTML(item.lightboxGroup)}"` : ""}
+  loading="lazy"
+>
           ${caption}
         </figure>
       `;
