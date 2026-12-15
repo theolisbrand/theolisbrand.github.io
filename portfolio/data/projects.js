@@ -1965,7 +1965,135 @@ projects: [
   ]
 },
 
+{
+  id: "siluxe",
+  title: "Siluxe Branding",
+  client: "Amaka Obiosa",
+  year: "2024",
 
+  description: "A complete brand identity developed for Siluxe, a brand specialising in hair accessories such as scrunchies and bonnets, with plans to expand into other luxury silk and nightwear products. The name Siluxe was coined by combining 'Isi', the Igbo word for head, with 'Luxe', representing luxury. This naming concept connects the brand to its initial focus on hair accessories while creating room for future growth into a wider range of lifestyle and silk-based products. The project covered the brand's naming, strategic direction, creative concept and complete visual identity.",
+
+  role: "Brand Naming, Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/siluxe-creative-logo-1.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-main-logo.jpg",
+          alt: "Siluxe primary brand logo"
+        },
+        {
+          src: "assets/img/projects/siluxe-creative-logo-1.jpg",
+          alt: "Siluxe creative logo presentation"
+        },
+        {
+          src: "assets/img/projects/siluxe-creative-logo-2.jpg",
+          alt: "Second creative visual presentation of the Siluxe logo"
+        },
+        {
+          src: "assets/img/projects/siluxe-creative-logo-3.jpg",
+          alt: "Third creative visual presentation of the Siluxe logo"
+        }
+      ]
+    },
+
+    {
+      title: "Brand Overview & Typography",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-brand-information.jpg",
+          alt: "Siluxe brand overview and brand information"
+        },
+        {
+          src: "assets/img/projects/siluxe-font-styles.jpg",
+          alt: "Siluxe brand typography and font styles"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-website.jpg",
+          alt: "Siluxe website design"
+        },
+        {
+          src: "assets/img/projects/siluxe-social-media-stories.jpg",
+          alt: "Siluxe social media Stories designs"
+        }
+      ]
+    },
+
+    {
+      title: "Advertising & Promotion",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-billboard.jpg",
+          alt: "Siluxe billboard advertisement design"
+        },
+        {
+          src: "assets/img/projects/siluxe-wall-flyers.jpg",
+          alt: "Siluxe promotional flyers displayed on a wall"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-business-card.jpg",
+          alt: "Siluxe branded business card"
+        }
+      ]
+    },
+
+    {
+      title: "Brand Applications & Product Mockups",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-brand-mockups.jpg",
+          alt: "Siluxe brand application mockups"
+        },
+        {
+          src: "assets/img/projects/siluxe-product-mockups.jpg",
+          alt: "Siluxe product and packaging mockups"
+        },
+        {
+          src: "assets/img/projects/siluxe-nightwear-packaging.jpg",
+          alt: "Siluxe nightwear packaging design"
+        },
+        {
+          src: "assets/img/projects/siluxe-storefront.jpg",
+          alt: "Siluxe branded storefront"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/siluxe-logo-animation.webp",
+          alt: "Siluxe animated brand logo"
+        }
+      ]
+    }
+  ]
+},
 ]
 };
   
