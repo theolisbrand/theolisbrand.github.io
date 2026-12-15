@@ -2089,6 +2089,10 @@ projects: [
         {
           src: "assets/img/projects/siluxe-logo-animation.webp",
           alt: "Siluxe animated brand logo"
+        },
+        {
+          src: "assets/img/projects/siluxe-logo-colours.webp",
+          alt: "Siluxe animated brand logo colours"
         }
       ]
     }
