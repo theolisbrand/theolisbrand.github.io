@@ -887,3 +887,61 @@ body.lightbox-open {
     gap: 10px;
   }
 }
+
+
+
+/* CREATIVE ADS — SECTION LAYOUT */
+
+#project-gallery.creative-ads-gallery {
+  display: block;
+}
+
+.creative-ads-section {
+  margin-bottom: 75px;
+}
+
+.creative-ads-section-heading {
+  margin-bottom: 24px;
+}
+
+.creative-ads-section-heading h2 {
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 600;
+  margin: 0;
+}
+
+.creative-ads-section-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 1000px) {
+  .creative-ads-section-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 700px) {
+  .creative-ads-section-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .creative-ads-section {
+    margin-bottom: 50px;
+  }
+
+  .creative-ads-section-heading {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .creative-ads-section-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
