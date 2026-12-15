@@ -2098,6 +2098,193 @@ projects: [
     }
   ]
 },
+
+  
+{
+  id: "the-olis-brand",
+  title: "The OLIS Brand",
+  year: "2022",
+
+  description: "The OLIS Brand is a multidisciplinary creative brand that evolved from its former identity, Olis Graphics. Initially focused on graphic design, the brand expanded its services to include photography, videography, animation, motion design, digital art, content creation, content strategy, web design and other creative services. This evolution called for a new identity that could communicate a broader creative vision. The previous tagline, 'Can You Imagine?', reflected the belief that what can be imagined can be designed. As the brand grew beyond graphic design, this evolved into 'Go Beyond' — a statement of limitless creative possibilities. The logo brings this idea to life through a circular spiral symbol. The circle represents the moon and the ambition to keep moving upward and beyond perceived limits. The spiral suggests attraction and the ability to capture attention, while its form also draws from the letter 'O' in OLIS, a name derived from the founder's surname, Olisaemeka. The entire project, from the initial concept and brand strategy to the complete identity and its applications, was developed by the founder.",
+
+  role: "Brand Strategy, Naming Direction, Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/the-olis-brand-creative-logo-1.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Brand Foundation & Strategy",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-overview.jpg",
+          alt: "The OLIS Brand overview and brand information"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-mission-vision.jpg",
+          alt: "The OLIS Brand mission and vision"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-go-beyond.jpg",
+          alt: "The OLIS Brand Go Beyond tagline presentation"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-primary-logo.jpg",
+          alt: "The OLIS Brand primary logo"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-creative-logo-1.jpg",
+          alt: "The OLIS Brand creative logo presentation"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-creative-logo-2.jpg",
+          alt: "An alternative creative presentation of The OLIS Brand logo"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-logo-concept.jpg",
+          alt: "The OLIS Brand logo concept and symbolism"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-logo-measurements.jpg",
+          alt: "The OLIS Brand logo construction and measurements"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-logo-mark-measurements.jpg",
+          alt: "The OLIS Brand logo mark construction and measurements"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-logo-variations.jpg",
+          alt: "The OLIS Brand logo variations"
+        }
+      ]
+    },
+
+    {
+      title: "Typography & Colour",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-typography.jpg",
+          alt: "The OLIS Brand typography and font styles"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-colour-palette.jpg",
+          alt: "The OLIS Brand colour palette"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Reveal & Motion",
+      layout: "two",
+      items: [
+        {
+  type: "youtube",
+  videoId: "https://youtu.be/WpxMPfObDo0",
+  title: "The OLIS Brand Logo Reveal"
+},
+        {
+          src: "assets/img/projects/the-olis-brand-logo-animation.webp",
+          alt: "The OLIS Brand animated logo"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-instagram.jpg",
+          alt: "The OLIS Brand Instagram visual presentation"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery & Print Collateral",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-business-card.jpg",
+          alt: "The OLIS Brand business card design"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-letterhead.jpg",
+          alt: "The OLIS Brand letterhead mockup"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-stationery.jpg",
+          alt: "The OLIS Brand stationery design"
+        },
+        {
+          src: "assets/img/projects/Jotter Design 1.jpg",
+          alt: "The OLIS Brand spiral branded jotter"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-leather-book.jpg",
+          alt: "The OLIS Brand branded leather book"
+        }
+      ]
+    },
+
+    {
+      title: "Advertising & Environmental Branding",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-horizontal-billboard.jpg",
+          alt: "The OLIS Brand horizontal billboard design"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-vertical-billboard.jpg",
+          alt: "The OLIS Brand vertical billboard design"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-wall-poster-mockups.jpg",
+          alt: "The OLIS Brand wall poster mockups"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-office-poster.jpg",
+          alt: "The OLIS Brand Go Beyond office wall poster"
+        }
+      ]
+    },
+
+    {
+      title: "Branded Wear & Merchandise",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/the-olis-brand-face-cap.jpg",
+          alt: "The OLIS Brand branded face cap"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-hoodie.jpg",
+          alt: "The OLIS Brand branded hoodie"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-male-tshirt.jpg",
+          alt: "Model wearing The OLIS Brand branded T-shirt"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-female-tshirt.jpg",
+          alt: "Model wearing The OLIS Brand branded T-shirt"
+        }
+      ]
+    }
+  ]
+},
+
 ]
 };
   
