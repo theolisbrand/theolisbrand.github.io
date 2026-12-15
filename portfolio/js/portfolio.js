@@ -53,8 +53,11 @@ function shuffleProjectsForSession(projects, category) {
   
 /* CREATIVE ADS GALLERY HELPERS */
 
-function shuffleCreativeAdsForSession(items) {
-  const storageKey = "olis-creative-ads-order-v1";
+
+/* CREATIVE ADS GALLERY HELPERS */
+
+function shuffleCreativeAdsForSession(items, sectionIndex) {
+  const storageKey = `olis-creative-ads-order-${sectionIndex}-v1`;
   const currentIds = items.map(item => item.id);
 
   if (currentIds.length < 2) return items;
@@ -84,7 +87,7 @@ function shuffleCreativeAdsForSession(items) {
     try {
       sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
     } catch (error) {
-      // Gallery still works if session storage is unavailable.
+      // Continue without saved ordering if storage is unavailable.
     }
   }
 
@@ -96,27 +99,33 @@ function shuffleCreativeAdsForSession(items) {
 }
 
 
-function getCreativeAdsItems(project) {
-  const items = [];
-  const groups = new Map();
+function getCreativeAdsSections(project) {
+  const sections = [];
   const seenImages = new Set();
+  const seenVideos = new Set();
+  const groups = new Map();
 
-  (project.sections || []).forEach(section => {
+  (project.sections || []).forEach((section, sectionIndex) => {
+    const sectionData = {
+      title: section.title,
+      items: []
+    };
+
     (section.items || []).forEach(item => {
 
       if (item.type === "youtube") {
         const id = `youtube-${item.videoId}`;
 
-        if (!seenImages.has(id)) {
-          seenImages.add(id);
+        if (seenVideos.has(id)) return;
 
-          items.push({
-            id,
-            type: "youtube",
-            videoId: item.videoId,
-            title: item.title || section.title
-          });
-        }
+        seenVideos.add(id);
+
+        sectionData.items.push({
+          id,
+          type: "youtube",
+          videoId: item.videoId,
+          title: item.title || section.title
+        });
 
         return;
       }
@@ -127,18 +136,27 @@ function getCreativeAdsItems(project) {
         const groupId = item.lightboxGroup;
 
         if (!groups.has(groupId)) {
-          groups.set(groupId, {
+          const group = {
             id: `group-${groupId}`,
             type: "group",
             group: groupId,
             images: []
+          };
+
+          groups.set(groupId, {
+            group,
+            sectionIndex
           });
+
+          sectionData.items.push(group);
         }
 
-        const group = groups.get(groupId);
+        const existingGroup = groups.get(groupId).group;
 
-        if (!group.images.some(image => image.src === item.src)) {
-          group.images.push({
+        if (!seenImages.has(item.src)) {
+          seenImages.add(item.src);
+
+          existingGroup.images.push({
             src: item.src,
             alt: item.alt || section.title
           });
@@ -151,93 +169,116 @@ function getCreativeAdsItems(project) {
 
       seenImages.add(item.src);
 
-      items.push({
+      sectionData.items.push({
         id: `image-${item.src}`,
         type: "image",
         src: item.src,
         alt: item.alt || section.title
       });
     });
+
+    sections.push(sectionData);
   });
 
-  groups.forEach(group => {
-    items.push(group);
-  });
-
-  return shuffleCreativeAdsForSession(items);
+  return sections
+    .map((section, index) => ({
+      ...section,
+      items: shuffleCreativeAdsForSession(
+        section.items.filter(item =>
+          item.type !== "group" || item.images.length > 0
+        ),
+        index
+      )
+    }))
+    .filter(section => section.items.length > 0);
 }
 
 
 function renderCreativeAdsGallery(project) {
-  const items = getCreativeAdsItems(project);
+  const sections = getCreativeAdsSections(project);
 
-  return items.map(item => {
+  return sections.map(section => `
+    <section class="creative-ads-section">
 
-    if (item.type === "youtube") {
-      const thumbnail =
-        `https://img.youtube.com/vi/${encodeURIComponent(item.videoId)}/hqdefault.jpg`;
+      <div class="creative-ads-section-heading">
+        <h2>${escapeHTML(section.title)}</h2>
+      </div>
 
-      return `
-        <a class="creative-ad-tile creative-ad-video"
-           href="https://www.youtube.com/watch?v=${encodeURIComponent(item.videoId)}"
-           target="_blank"
-           rel="noopener noreferrer">
+      <div class="creative-ads-section-grid">
 
-          <div class="creative-ad-image-wrap">
-            <img
-              class="creative-ad-youtube-thumb"
-              src="${thumbnail}"
-              alt="${escapeHTML(item.title)}"
-              loading="lazy">
+        ${section.items.map(item => {
 
-            <span class="creative-ad-play" aria-hidden="true">▶</span>
-          </div>
+          if (item.type === "youtube") {
+            const thumbnail =
+              `https://img.youtube.com/vi/${encodeURIComponent(item.videoId)}/hqdefault.jpg`;
 
-        </a>
-      `;
-    }
+            return `
+              <a class="creative-ad-tile creative-ad-video"
+                 href="https://www.youtube.com/watch?v=${encodeURIComponent(item.videoId)}"
+                 target="_blank"
+                 rel="noopener noreferrer">
 
-    const isGroup = item.type === "group";
-    const cover = isGroup ? item.images[0] : item;
-    const groupAttribute = isGroup
-      ? `data-lightbox-group="${escapeHTML(item.group)}"`
-      : "";
+                <div class="creative-ad-image-wrap">
+                  <img
+                    class="creative-ad-youtube-thumb"
+                    src="${thumbnail}"
+                    alt="${escapeHTML(item.title)}"
+                    loading="lazy">
 
-    const hiddenImages = isGroup
-      ? item.images.slice(1).map(image => `
-          <img
-            class="creative-ad-hidden-image"
-            src="${escapeHTML(image.src)}"
-            alt="${escapeHTML(image.alt)}"
-            data-lightbox-group="${escapeHTML(item.group)}"
-            loading="lazy">
-        `).join("")
-      : "";
+                  <span class="creative-ad-play" aria-hidden="true">▶</span>
+                </div>
 
-    return `
-      <div class="creative-ad-tile">
+              </a>
+            `;
+          }
 
-        <div class="creative-ad-image-wrap">
-          <img
-            class="creative-ad-image"
-            src="${escapeHTML(cover.src)}"
-            alt="${escapeHTML(cover.alt)}"
-            ${groupAttribute}
-            loading="lazy">
+          const isGroup = item.type === "group";
+          const cover = isGroup ? item.images[0] : item;
 
-          ${isGroup && item.images.length > 1 ? `
-            <span class="creative-ad-count">
-              View all ${item.images.length}
-            </span>
-          ` : ""}
-        </div>
+          const groupAttribute = isGroup
+            ? `data-lightbox-group="${escapeHTML(item.group)}"`
+            : "";
 
-        ${hiddenImages}
+          const hiddenImages = isGroup
+            ? item.images.slice(1).map(image => `
+                <img
+                  class="creative-ad-hidden-image"
+                  src="${escapeHTML(image.src)}"
+                  alt="${escapeHTML(image.alt)}"
+                  data-lightbox-group="${escapeHTML(item.group)}"
+                  loading="lazy">
+              `).join("")
+            : "";
+
+          return `
+            <div class="creative-ad-tile">
+
+              <div class="creative-ad-image-wrap">
+                <img
+                  class="creative-ad-image"
+                  src="${escapeHTML(cover.src)}"
+                  alt="${escapeHTML(cover.alt)}"
+                  ${groupAttribute}
+                  loading="lazy">
+
+                ${isGroup && item.images.length > 1 ? `
+                  <span class="creative-ad-count">
+                    View all ${item.images.length}
+                  </span>
+                ` : ""}
+              </div>
+
+              ${hiddenImages}
+
+            </div>
+          `;
+        }).join("")}
 
       </div>
-    `;
-  }).join("");
+    </section>
+  `).join("");
 }
+
 
   
 
@@ -381,7 +422,7 @@ if (selectedCategory === "creative-ads" && creativeAdsProject) {
   gallery.innerHTML = renderCreativeAdsGallery(creativeAdsProject);
 
 } else {
-
+  
   const projects = shuffleProjectsForSession(
     data.projects.filter(project =>
       project.categories.includes(selectedCategory) &&
