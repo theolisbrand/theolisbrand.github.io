@@ -688,3 +688,84 @@ body.lightbox-open {
     gap: 16px;
   }
 }
+
+
+
+/* LIGHTBOX IMAGE NAVIGATION */
+
+.portfolio-lightbox {
+  gap: 20px;
+}
+
+.portfolio-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(255,255,255,0.65);
+  border-radius: 50%;
+  background: rgba(1,45,90,0.9);
+  color: #FFFFFF;
+  font-size: 32px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.portfolio-lightbox-nav:hover {
+  background: #648DE5;
+  color: #000000;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.portfolio-lightbox-prev {
+  left: 28px;
+}
+
+.portfolio-lightbox-next {
+  right: 28px;
+}
+
+.portfolio-lightbox-counter {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #FFFFFF;
+  font-size: 13px;
+  letter-spacing: 1px;
+  background: rgba(1,45,90,0.85);
+  padding: 8px 15px;
+  border-radius: 30px;
+}
+
+@media (max-width: 600px) {
+  .portfolio-lightbox-nav {
+    width: 46px;
+    height: 46px;
+    font-size: 27px;
+  }
+
+  .portfolio-lightbox-prev {
+    left: 10px;
+  }
+
+  .portfolio-lightbox-next {
+    right: 10px;
+  }
+
+  .portfolio-lightbox-counter {
+    bottom: 12px;
+    font-size: 11px;
+  }
+
+  .portfolio-lightbox img {
+    max-width: 88vw;
+    max-height: 76vh;
+  }
+}
