@@ -2119,10 +2119,6 @@ projects: [
       layout: "two",
       items: [
         {
-          src: "assets/img/projects/the-olis-brand-overview.jpg",
-          alt: "The OLIS Brand overview and brand information"
-        },
-        {
           src: "assets/img/projects/the-olis-brand-mission-vision.jpg",
           alt: "The OLIS Brand mission and vision"
         },
