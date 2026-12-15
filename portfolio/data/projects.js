@@ -1383,7 +1383,7 @@ projects: [
   image: "assets/img/projects/fauna-scents-creative-logo.jpg",
   description: "Fauna Scents is a fragrance retail brand offering perfumes, body sprays, diffusers, body mists, roll-ons and other fragrance products. The brand name was coined from the initials of the owner's name, Folorunsho Augustina Naomi. Beyond its personal origin, the name inspired a creative direction built around the idea of unleashing one's animal instincts through scent. The brand's tagline, 'Unleash', became the foundation for a visual concept exploring the different animal identities people may associate with themselves, from the strength of a lion to the elegance of a swan. The resulting identity gives the brand a distinctive personality while celebrating individuality and self-expression.",
   role: "Brand Naming, Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
-  categories: ["branding", "graphic-designs"],
+  categories: ["branding"],
   sections: [
     {
       title: "Logo Identity",
