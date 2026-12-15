@@ -370,21 +370,18 @@ detail.innerHTML = `
 })();
 
 
-/* PORTFOLIO IMAGE LIGHTBOX */
 
-document.addEventListener("click", function(event) {
-  const image = event.target.closest(
-    ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image"
-  );
+/* PORTFOLIO IMAGE LIGHTBOX WITH GALLERY NAVIGATION */
 
-  if (!image) return;
+(() => {
+  let lightbox = null;
+  let galleryImages = [];
+  let currentIndex = 0;
+  let touchStartX = 0;
 
-  event.preventDefault();
-  event.stopPropagation();
+  function createLightbox() {
+    if (lightbox) return;
 
-  let lightbox = document.querySelector(".portfolio-lightbox");
-
-  if (!lightbox) {
     lightbox = document.createElement("div");
     lightbox.className = "portfolio-lightbox";
 
@@ -392,38 +389,156 @@ document.addEventListener("click", function(event) {
       <button class="portfolio-lightbox-close" aria-label="Close image viewer">
         &times;
       </button>
+
+      <button class="portfolio-lightbox-nav portfolio-lightbox-prev"
+        aria-label="Previous image">
+        &#8249;
+      </button>
+
       <img src="" alt="">
+
+      <button class="portfolio-lightbox-nav portfolio-lightbox-next"
+        aria-label="Next image">
+        &#8250;
+      </button>
+
+      <div class="portfolio-lightbox-counter"></div>
     `;
 
     document.body.appendChild(lightbox);
 
-    lightbox.addEventListener("click", function(e) {
-      if (
-        e.target === lightbox ||
-        e.target.closest(".portfolio-lightbox-close")
-      ) {
-        lightbox.classList.remove("is-open");
-        document.body.classList.remove("lightbox-open");
+    lightbox.querySelector(".portfolio-lightbox-close")
+      .addEventListener("click", closeLightbox);
+
+    lightbox.querySelector(".portfolio-lightbox-prev")
+      .addEventListener("click", showPreviousImage);
+
+    lightbox.querySelector(".portfolio-lightbox-next")
+      .addEventListener("click", showNextImage);
+
+    lightbox.addEventListener("click", function(event) {
+      if (event.target === lightbox) {
+        closeLightbox();
       }
     });
+
+    lightbox.addEventListener("touchstart", function(event) {
+      touchStartX = event.changedTouches[0].screenX;
+    }, { passive: true });
+
+    lightbox.addEventListener("touchend", function(event) {
+      const touchEndX = event.changedTouches[0].screenX;
+      const difference = touchEndX - touchStartX;
+
+      if (Math.abs(difference) < 50) return;
+
+      if (difference < 0) {
+        showNextImage();
+      } else {
+        showPreviousImage();
+      }
+    }, { passive: true });
   }
 
-  const lightboxImage = lightbox.querySelector("img");
+  function openLightbox(image) {
+    createLightbox();
 
-  lightboxImage.src = image.currentSrc || image.src;
-  lightboxImage.alt = image.alt || "Portfolio project image";
+    const group = image.dataset.lightboxGroup;
 
-  lightbox.classList.add("is-open");
-  document.body.classList.add("lightbox-open");
-});
-
-document.addEventListener("keydown", function(event) {
-  if (event.key === "Escape") {
-    const lightbox = document.querySelector(".portfolio-lightbox");
-
-    if (lightbox) {
-      lightbox.classList.remove("is-open");
-      document.body.classList.remove("lightbox-open");
+    if (group) {
+      galleryImages = Array.from(
+        document.querySelectorAll("[data-lightbox-group]")
+      ).filter(item => item.dataset.lightboxGroup === group);
+    } else {
+      galleryImages = [image];
     }
+
+    currentIndex = galleryImages.indexOf(image);
+
+    if (currentIndex < 0) currentIndex = 0;
+
+    updateLightbox();
+
+    lightbox.classList.add("is-open");
+    document.body.classList.add("lightbox-open");
   }
-});
+
+  function updateLightbox() {
+    const image = galleryImages[currentIndex];
+    if (!image) return;
+
+    const lightboxImage = lightbox.querySelector("img");
+
+    lightboxImage.src = image.currentSrc || image.src;
+    lightboxImage.alt = image.alt || "Portfolio project image";
+
+    const hasMultipleImages = galleryImages.length > 1;
+
+    lightbox.querySelector(".portfolio-lightbox-prev")
+      .style.display = hasMultipleImages ? "flex" : "none";
+
+    lightbox.querySelector(".portfolio-lightbox-next")
+      .style.display = hasMultipleImages ? "flex" : "none";
+
+    const counter = lightbox.querySelector(".portfolio-lightbox-counter");
+
+    counter.textContent = hasMultipleImages
+      ? `${currentIndex + 1} of ${galleryImages.length}`
+      : "";
+
+    counter.style.display = hasMultipleImages ? "block" : "none";
+  }
+
+  function showNextImage() {
+    if (galleryImages.length < 2) return;
+
+    currentIndex = (currentIndex + 1) % galleryImages.length;
+    updateLightbox();
+  }
+
+  function showPreviousImage() {
+    if (galleryImages.length < 2) return;
+
+    currentIndex =
+      (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+
+    updateLightbox();
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+
+    lightbox.classList.remove("is-open");
+    document.body.classList.remove("lightbox-open");
+  }
+
+  document.addEventListener("click", function(event) {
+    const image = event.target.closest(
+      ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image"
+    );
+
+    if (!image) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+
+    openLightbox(image);
+  });
+
+  document.addEventListener("keydown", function(event) {
+    if (!lightbox || !lightbox.classList.contains("is-open")) return;
+
+    if (event.key === "Escape") {
+      closeLightbox();
+    }
+
+    if (event.key === "ArrowRight") {
+      showNextImage();
+    }
+
+    if (event.key === "ArrowLeft") {
+      showPreviousImage();
+    }
+  });
+})();
+
