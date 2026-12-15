@@ -2708,6 +2708,74 @@ projects: [
     }
   ]
 },
+
+  
+
+{
+  id: "hustle-bustle-issue-one",
+  title: "Issue One",
+  categories: ["hustle-and-bustle-comics"],
+  image: "assets/img/projects/hustle-bustle-issue-one-3.jpg",
+  gallery: [
+    "assets/img/projects/hustle-bustle-issue-one-1.jpg",
+    "assets/img/projects/hustle-bustle-issue-one-2.jpg",
+    "assets/img/projects/hustle-bustle-issue-one-3.jpg",
+    "assets/img/projects/hustle-bustle-submit-your-story.jpg"
+  ]
+},
+{
+  id: "hustle-bustle-issue-two",
+  title: "Issue Two",
+  categories: ["hustle-and-bustle-comics"],
+  image: "assets/img/projects/hustle-bustle-issue-two-3.jpg",
+  gallery: [
+    "assets/img/projects/hustle-bustle-issue-two-1.jpg",
+    "assets/img/projects/hustle-bustle-issue-two-2.jpg",
+    "assets/img/projects/hustle-bustle-issue-two-3.jpg",
+    "assets/img/projects/hustle-bustle-submit-your-story.jpg"
+  ]
+},
+{
+  id: "hustle-bustle-issue-three",
+  title: "Issue Three",
+  categories: ["hustle-and-bustle-comics"],
+  image: "assets/img/projects/hustle-bustle-issue-three-3.jpg",
+  gallery: [
+    "assets/img/projects/hustle-bustle-issue-three-1.jpg",
+    "assets/img/projects/hustle-bustle-issue-three-2.jpg",
+    "assets/img/projects/hustle-bustle-issue-three-3.jpg",
+    "assets/img/projects/hustle-bustle-submit-your-story.jpg"
+  ]
+},
+{
+  id: "hustle-bustle-issue-four",
+  title: "Issue Four",
+  categories: ["hustle-and-bustle-comics"],
+  image: "assets/img/projects/hustle-bustle-issue-four-5.jpg",
+  gallery: [
+    "assets/img/projects/hustle-bustle-issue-four-1.jpg",
+    "assets/img/projects/hustle-bustle-issue-four-2.jpg",
+    "assets/img/projects/hustle-bustle-issue-four-3.jpg",
+    "assets/img/projects/hustle-bustle-issue-four-4.jpg",
+    "assets/img/projects/hustle-bustle-issue-four-5.jpg",
+    "assets/img/projects/hustle-bustle-submit-your-story.jpg"
+  ]
+},
+{
+  id: "hustle-bustle-issue-five",
+  title: "Issue Five",
+  categories: ["hustle-and-bustle-comics"],
+  image: "assets/img/projects/hustle-bustle-issue-five-4.jpg",
+  gallery: [
+    "assets/img/projects/hustle-bustle-issue-five-1.jpg",
+    "assets/img/projects/hustle-bustle-issue-five-2.jpg",
+    "assets/img/projects/hustle-bustle-issue-five-3.jpg",
+    "assets/img/projects/hustle-bustle-issue-five-4.jpg",
+    "assets/img/projects/hustle-bustle-submit-your-story.jpg"
+  ]
+},
+
+
 ]
 };
   
