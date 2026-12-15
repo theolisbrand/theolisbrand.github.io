@@ -2185,7 +2185,7 @@ projects: [
       items: [
         {
   type: "youtube",
-  videoId: "https://youtu.be/WpxMPfObDo0",
+  videoId: "WpxMPfObDo0",
   title: "The OLIS Brand Logo Reveal"
 },
         {
