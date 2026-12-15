@@ -2281,6 +2281,60 @@ projects: [
   ]
 },
 
+  
+{
+  id: "business-card-designs",
+  title: "Business Card Designs",
+  description: "A collection of business card designs developed for different brands and organisations. Each design explores how visual identity, layout, typography and presentation come together to create distinctive and functional business cards.",
+  role: "Graphic Design, Layout Design and Mockup Presentation",
+
+  image: "assets/img/projects/the-olis-brand-business-card.jpg",
+
+  categories: ["graphic-designs"],
+
+  sections: [
+    {
+      title: "Business Card Gallery",
+      layout: "three",
+      items: [
+        {
+          src: "assets/img/projects/9-mileon-business-cards.jpg",
+          alt: "9 Mileon business card designs"
+        },
+        {
+          src: "assets/img/projects/afam-anyika-business-cards.jpg",
+          alt: "Afam Anyika branded business cards"
+        },
+        {
+          src: "assets/img/projects/benand-university-business-cards.jpg",
+          alt: "Benand University business card mockup"
+        },
+        {
+          src: "assets/img/projects/co-ignite-business-card.jpg",
+          alt: "Co-ignite branded business card"
+        },
+        {
+          src: "assets/img/projects/fauna-scents-business-card.jpg",
+          alt: "Fauna Scents branded business card"
+        },
+        {
+          src: "assets/img/projects/pelora-business-card.jpg",
+          alt: "Pelora branded business card design"
+        },
+        {
+          src: "assets/img/projects/siluxe-business-card.jpg",
+          alt: "Siluxe branded business card"
+        },
+        {
+          src: "assets/img/projects/the-olis-brand-business-card.jpg",
+          alt: "The OLIS Brand business card design"
+        }
+      ]
+    }
+  ]
+},
+
+
 ]
 };
   
