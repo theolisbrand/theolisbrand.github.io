@@ -553,13 +553,15 @@ detail.innerHTML = `
     ${renderProjectSections(project.sections)}
   `
   : `
-    ${project.image ? `
-      <img
-        class="project-hero-image"
-        src="${escapeHTML(project.image)}"
-        alt="${escapeHTML(project.title)}"
-      >
-    ` : ""}
+    ${project.id.startsWith("hustle-bustle-issue-") ? "" : `
+  ${project.image ? `
+    <img
+      class="project-hero-image"
+      src="${escapeHTML(project.image)}"
+      alt="${escapeHTML(project.title)}"
+    >
+  ` : ""}
+`}
 
     ${project.gallery && project.gallery.length ? `
       <section class="project-gallery">
