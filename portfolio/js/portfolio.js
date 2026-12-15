@@ -5,45 +5,196 @@
 
   /* SESSION-BASED PROJECT SHUFFLING */
 
-  function shuffleProjectsForSession(projects, category) {
-    const storageKey = `olis-project-order-${category}-v1`;
-    const currentIds = projects.map(project => project.id);
+  
+/* CREATIVE ADS GALLERY HELPERS */
 
-    if (currentIds.length < 2) return projects;
+function shuffleCreativeAdsForSession(items) {
+  const storageKey = "olis-creative-ads-order-v1";
+  const currentIds = items.map(item => item.id);
 
-    let savedOrder = null;
+  if (currentIds.length < 2) return items;
+
+  let savedOrder = null;
+
+  try {
+    savedOrder = JSON.parse(sessionStorage.getItem(storageKey));
+  } catch (error) {
+    savedOrder = null;
+  }
+
+  const isValidOrder =
+    Array.isArray(savedOrder) &&
+    savedOrder.length === currentIds.length &&
+    currentIds.every(id => savedOrder.includes(id));
+
+  if (!isValidOrder) {
+    savedOrder = [...currentIds];
+
+    for (let i = savedOrder.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [savedOrder[i], savedOrder[j]] =
+        [savedOrder[j], savedOrder[i]];
+    }
 
     try {
-      savedOrder = JSON.parse(sessionStorage.getItem(storageKey));
+      sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
     } catch (error) {
-      savedOrder = null;
+      // Gallery still works if session storage is unavailable.
     }
+  }
 
-    const isValidOrder =
-      Array.isArray(savedOrder) &&
-      savedOrder.length === currentIds.length &&
-      currentIds.every(id => savedOrder.includes(id));
+  const itemMap = new Map(items.map(item => [item.id, item]));
 
-    if (!isValidOrder) {
-      savedOrder = [...currentIds];
+  return savedOrder
+    .map(id => itemMap.get(id))
+    .filter(Boolean);
+}
 
-      for (let i = savedOrder.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [savedOrder[i], savedOrder[j]] =
-          [savedOrder[j], savedOrder[i]];
+
+function getCreativeAdsItems(project) {
+  const items = [];
+  const groups = new Map();
+  const seenImages = new Set();
+
+  (project.sections || []).forEach(section => {
+    (section.items || []).forEach(item => {
+
+      if (item.type === "youtube") {
+        const id = `youtube-${item.videoId}`;
+
+        if (!seenImages.has(id)) {
+          seenImages.add(id);
+
+          items.push({
+            id,
+            type: "youtube",
+            videoId: item.videoId,
+            title: item.title || section.title
+          });
+        }
+
+        return;
       }
 
-      sessionStorage.setItem(storageKey, JSON.stringify(savedOrder));
+      if (!item.src) return;
+
+      if (item.lightboxGroup) {
+        const groupId = item.lightboxGroup;
+
+        if (!groups.has(groupId)) {
+          groups.set(groupId, {
+            id: `group-${groupId}`,
+            type: "group",
+            group: groupId,
+            images: []
+          });
+        }
+
+        const group = groups.get(groupId);
+
+        if (!group.images.some(image => image.src === item.src)) {
+          group.images.push({
+            src: item.src,
+            alt: item.alt || section.title
+          });
+        }
+
+        return;
+      }
+
+      if (seenImages.has(item.src)) return;
+
+      seenImages.add(item.src);
+
+      items.push({
+        id: `image-${item.src}`,
+        type: "image",
+        src: item.src,
+        alt: item.alt || section.title
+      });
+    });
+  });
+
+  groups.forEach(group => {
+    items.push(group);
+  });
+
+  return shuffleCreativeAdsForSession(items);
+}
+
+
+function renderCreativeAdsGallery(project) {
+  const items = getCreativeAdsItems(project);
+
+  return items.map(item => {
+
+    if (item.type === "youtube") {
+      const thumbnail =
+        `https://img.youtube.com/vi/${encodeURIComponent(item.videoId)}/hqdefault.jpg`;
+
+      return `
+        <a class="creative-ad-tile creative-ad-video"
+           href="https://www.youtube.com/watch?v=${encodeURIComponent(item.videoId)}"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <div class="creative-ad-image-wrap">
+            <img
+              class="creative-ad-youtube-thumb"
+              src="${thumbnail}"
+              alt="${escapeHTML(item.title)}"
+              loading="lazy">
+
+            <span class="creative-ad-play" aria-hidden="true">▶</span>
+          </div>
+
+        </a>
+      `;
     }
 
-    const projectMap = new Map(
-      projects.map(project => [project.id, project])
-    );
+    const isGroup = item.type === "group";
+    const cover = isGroup ? item.images[0] : item;
+    const groupAttribute = isGroup
+      ? `data-lightbox-group="${escapeHTML(item.group)}"`
+      : "";
 
-    return savedOrder
-      .map(id => projectMap.get(id))
-      .filter(Boolean);
-  }
+    const hiddenImages = isGroup
+      ? item.images.slice(1).map(image => `
+          <img
+            class="creative-ad-hidden-image"
+            src="${escapeHTML(image.src)}"
+            alt="${escapeHTML(image.alt)}"
+            data-lightbox-group="${escapeHTML(item.group)}"
+            loading="lazy">
+        `).join("")
+      : "";
+
+    return `
+      <div class="creative-ad-tile">
+
+        <div class="creative-ad-image-wrap">
+          <img
+            class="creative-ad-image"
+            src="${escapeHTML(cover.src)}"
+            alt="${escapeHTML(cover.alt)}"
+            ${groupAttribute}
+            loading="lazy">
+
+          ${isGroup && item.images.length > 1 ? `
+            <span class="creative-ad-count">
+              View all ${item.images.length}
+            </span>
+          ` : ""}
+        </div>
+
+        ${hiddenImages}
+
+      </div>
+    `;
+  }).join("");
+}
+
+  
 
   const params = new URLSearchParams(window.location.search);
   const selectedCategory = params.get("category");
@@ -173,49 +324,63 @@ function renderProjectSections(sections) {
     description.textContent = "Selected projects by The OLIS Brand.";
 
     
-const projects = shuffleProjectsForSession(
-  data.projects.filter(project =>
-    project.categories.includes(selectedCategory)
-  ),
-  selectedCategory
+
+const creativeAdsProject = data.projects.find(
+  project => project.id === "creative-advertising-designs"
 );
 
-const layouts = [
-  "project-card--large",
-  "project-card--small",
-  "project-card--small",
-  "project-card--wide",
-  "project-card--small",
-  "project-card--large",
-  "project-card--small",
-  "project-card--wide"
-];
+if (selectedCategory === "creative-ads" && creativeAdsProject) {
 
-gallery.innerHTML = projects.length
-  ? projects.map((project, index) => `
-      <a class="project-card ${layouts[index % layouts.length]}"
-         href="project.html?id=${encodeURIComponent(project.id)}">
+  gallery.classList.add("creative-ads-gallery");
 
-        <div class="project-image">
-          <img src="${escapeHTML(project.image)}"
-               alt="${escapeHTML(project.title)}"
-               loading="lazy">
+  gallery.innerHTML = renderCreativeAdsGallery(creativeAdsProject);
+
+} else {
+
+  const projects = shuffleProjectsForSession(
+    data.projects.filter(project =>
+      project.categories.includes(selectedCategory) &&
+      project.id !== "creative-advertising-designs"
+    ),
+    selectedCategory
+  );
+
+  const layouts = [
+    "project-card--large",
+    "project-card--small",
+    "project-card--small",
+    "project-card--wide",
+    "project-card--small",
+    "project-card--large",
+    "project-card--small",
+    "project-card--wide"
+  ];
+
+  gallery.innerHTML = projects.length
+    ? projects.map((project, index) => `
+        <a class="project-card ${layouts[index % layouts.length]}"
+           href="project.html?id=${encodeURIComponent(project.id)}">
+
+          <div class="project-image">
+            <img src="${escapeHTML(project.image)}"
+                 alt="${escapeHTML(project.title)}"
+                 loading="lazy">
+          </div>
+
+          <div class="project-card-info">
+            <h3>${escapeHTML(project.title)}</h3>
+            <span>${project.categories.map(categoryName).join(" / ")}</span>
+          </div>
+
+        </a>
+      `).join("")
+    : `
+        <div class="empty-state">
+          <h2>Projects coming soon.</h2>
+          <p>We're preparing this collection. Check back shortly.</p>
         </div>
-
-        <div class="project-card-info">
-          <h3>${escapeHTML(project.title)}</h3>
-          <span>${project.categories.map(categoryName).join(" / ")}</span>
-        </div>
-
-      </a>
-    `).join("")
-  : `
-      <div class="empty-state">
-        <h2>Projects coming soon.</h2>
-        <p>We're preparing this collection. Check back shortly.</p>
-      </div>
-    `;
-  }
+      `;
+}
 
   const detail = document.getElementById("project-detail");
 
@@ -515,7 +680,7 @@ detail.innerHTML = `
 
   document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image"
+      ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
     );
 
     if (!image) return;
