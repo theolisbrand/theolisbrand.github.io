@@ -1772,6 +1772,199 @@ projects: [
 },
 
 
+{
+  id: "pelora",
+  title: "Pelora Branding",
+  client: "Pelumi Stephens",
+  year: "2024",
+
+  description: "A complete brand transformation for Pelora, a beauty brand formerly known as Abby's Hairporium. The project began with a rethinking of the brand's name and identity, moving away from a descriptive business name towards a more distinctive and memorable brand name. Pelora was coined from 'Pel', drawn from the client's name, Pelumi, and 'Ora', inspired by the idea of aura. The name reflects the personality and presence the brand aims to communicate. From naming and strategic direction to the complete visual identity and its applications, the project was developed from concept to final execution.",
+
+  role: "Brand Naming, Brand Strategy, Concept Development, Creative Direction and Complete Brand Identity Design",
+
+  image: "assets/img/projects/pelora-creative-logo-1.jpg",
+
+  categories: ["branding"],
+
+  sections: [
+    {
+      title: "Logo Identity",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-primary-logo.jpg",
+          alt: "Pelora primary brand logo"
+        },
+        {
+          src: "assets/img/projects/pelora-creative-logo-1.jpg",
+          alt: "Pelora creative logo presentation"
+        },
+        {
+          src: "assets/img/projects/pelora-creative-logo-2.jpg",
+          alt: "Second creative visual presentation of the Pelora logo"
+        },
+        {
+          src: "assets/img/projects/pelora-creative-logo-3.jpg",
+          alt: "Third creative visual presentation of the Pelora logo"
+        }
+      ]
+    },
+
+    {
+      title: "Brand Overview & Strategy",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-brand-overview.jpg",
+          alt: "Pelora brand overview and typography presentation"
+        },
+        {
+          src: "assets/img/projects/pelora-brand-offerings.jpg",
+          alt: "Pelora beauty brand products and service offerings"
+        },
+        {
+          src: "assets/img/projects/pelora-customer-profile.jpg",
+          alt: "Pelora target customer profile and audience characteristics"
+        },
+        {
+          src: "assets/img/projects/pelora-promise-1.jpg",
+          alt: "First Pelora Promise brand communication design"
+        },
+        {
+          src: "assets/img/projects/pelora-promise-2.jpg",
+          alt: "Second Pelora Promise brand communication design"
+        },
+        {
+          src: "assets/img/projects/pelora-promise-3.jpg",
+          alt: "Third Pelora Promise brand communication design"
+        },
+        {
+          src: "assets/img/projects/pelora-promise-4.jpg",
+          alt: "Fourth Pelora Promise brand communication design"
+        },
+        {
+          src: "assets/img/projects/pelora-promise-5.jpg",
+          alt: "Fifth Pelora Promise brand communication design"
+        }
+      ]
+    },
+
+    {
+      title: "Digital Presence",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-website-laptop.jpg",
+          alt: "Pelora website displayed on a laptop"
+        },
+        {
+          src: "assets/img/projects/pelora-instagram-grid.jpg",
+          alt: "Pelora Instagram grid and social media visual direction"
+        },
+        {
+          src: "assets/img/projects/pelora-instagram-stories.jpg",
+          alt: "Pelora Instagram Stories designs"
+        }
+      ]
+    },
+
+    {
+      title: "Advertising & Promotion",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-train-station-flyers.jpg",
+          alt: "Pelora promotional flyers displayed at a train station"
+        },
+        {
+          src: "assets/img/projects/pelora-wall-banner.jpg",
+          alt: "Pelora branded wall banner"
+        }
+      ]
+    },
+
+    {
+      title: "Stationery & Print Collateral",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-stationery-1.jpg",
+          alt: "First Pelora branded stationery design"
+        },
+        {
+          src: "assets/img/projects/pelora-business-card.jpg",
+          alt: "Pelora branded business card design"
+        }
+      ]
+    },
+
+    {
+      title: "Brand Applications & Merchandise",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-tshirt.jpg",
+          alt: "Pelora branded T-shirt"
+        },
+        {
+          src: "assets/img/projects/pelora-storefront.jpg",
+          alt: "Pelora branded storefront"
+        },
+        {
+          src: "assets/img/projects/pelora-shopping-bag.jpg",
+          alt: "Pelora branded shopping bag"
+        },
+        {
+          src: "assets/img/projects/pelora-paper-bag.jpg",
+          alt: "Pelora branded paper bag"
+        }
+      ]
+    },
+
+    {
+      title: "Product Visuals",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/pelora-cream-product.jpg",
+          alt: "Pelora beauty cream product presentation"
+        },
+        {
+          src: "assets/img/projects/pelora-cream-whatsapp.jpg",
+          alt: "Pelora beauty cream promotional design featuring a WhatsApp conversation"
+        },
+        {
+          src: "assets/img/projects/pelora-cream-held.jpg",
+          alt: "Pelora beauty cream held in a lifestyle product photograph"
+        },
+        {
+          src: "assets/img/projects/pelora-wig.jpg",
+          alt: "Pelora wig product presentation"
+        },
+        {
+          src: "assets/img/projects/pelora-wig-set.jpg",
+          alt: "Pelora wig set product presentation"
+        },
+        {
+          src: "assets/img/projects/pelora-jewellery.jpg",
+          alt: "Pelora jewellery product presentation"
+        }
+      ]
+    },
+
+    {
+      title: "Logo Animation",
+      layout: "single",
+      items: [
+        {
+          src: "assets/img/projects/pelora-logo-animation.webp",
+          alt: "Pelora animated brand logo"
+        }
+      ]
+    }
+  ]
+},
+
 
 ]
 };
