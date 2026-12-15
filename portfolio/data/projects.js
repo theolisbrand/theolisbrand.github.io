@@ -2334,6 +2334,382 @@ projects: [
   ]
 },
 
+  
+{
+  id: "creative-advertising-designs",
+  title: "Creative Advertising Designs",
+
+  description: "A collection of conceptual advertising designs developed to explore how strong ideas, visual storytelling and creative execution can communicate messages in memorable ways. Spanning commercial promotions, brand campaigns, public awareness, social commentary and seasonal communication, the collection demonstrates different approaches to turning an idea into an engaging visual advertisement.",
+
+  role: "Concept Development, Creative Direction, Art Direction and Advertising Design",
+
+  image: "assets/img/projects/creative-ads-main.jpg",
+
+  categories: ["creative-ads"],
+
+  sections: [
+
+    /* 01 — COMMERCIAL & PROMOTIONAL CAMPAIGNS */
+
+    {
+      title: "Commercial & Promotional Campaigns",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/creative-ad-orimo.jpg",
+          alt: "Araimo promotional campaign"
+        },
+        {
+          src: "assets/img/projects/creative-ad-spa-black-friday.jpg",
+          alt: "Spa Black Friday promotional campaign"
+        },
+        {
+          src: "assets/img/projects/creative-ad-simba-premium.jpg",
+          alt: "Timber Premium dating app Black Friday campaign"
+        },
+        {
+          src: "assets/img/projects/creative-ad-online-store-black-friday.jpg",
+          alt: "Online store Black Friday campaign"
+        },
+        {
+          src: "assets/img/projects/creative-ad-boutique-black-friday.jpg",
+          alt: "Boutique Black Friday fashion campaign"
+        }
+      ]
+    },
+
+    /* 02 — BRAND & BUSINESS CONCEPT CAMPAIGNS */
+
+    {
+  title: "Brand & Business Concept Campaigns",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/creative-ad-boutique-black-friday.jpg",
+      alt: "Boutique Black Friday fashion campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-glo-stop-ready-glow.jpg",
+      alt: "Glo Stop Ready Glow conceptual telecom advertisement"
+    },
+    {
+      src: "assets/img/projects/creative-ad-olis-missing-ads.jpg",
+      alt: "The OLIS Brand conceptual advertising design"
+    },
+    {
+      src: "assets/img/projects/creative-ad-online-store-black-friday.jpg",
+      alt: "Online store Black Friday campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-orimo.jpg",
+      alt: "Orimo promotional campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-simba-premium.jpg",
+      alt: "Simba Premium dating app Black Friday campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-spa-black-friday.jpg",
+      alt: "Spa Black Friday promotional campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-king-born-to-save.jpg",
+      alt: "Savings platform advertising concept"
+    },
+    {
+      src: "assets/img/projects/creative-ad-school-it-started-child.jpg",
+      alt: "School advertising campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-say-no-to-rape-wrestling.jpg",
+      alt: "Anti-rape awareness campaign using Vaseline"
+    }
+  ]
+},
+    /* 03 — AWARENESS & SOCIAL IMPACT CAMPAIGNS */
+
+    {
+  title: "Awareness & Social Impact Campaigns",
+  layout: "two",
+  items: [
+    {
+      src: "assets/img/projects/creative-ad-black-is-beautiful.jpg",
+      alt: "Black is Beautiful – Say No to Racism campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-xbox-one-world.jpg",
+      alt: "Xbox One World – Say No to Racism campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-nike-say-no-to-rape.jpg",
+      alt: "Nike – The urge might be strong, but don't do it. Say No to Rape"
+    },
+    {
+      src: "assets/img/projects/creative-ad-2010-20.jpg",
+      alt: "2010–20 – The OLIS Brand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-iwd-x-women.jpg",
+      alt: "X Women – International Women's Day campaign by The OLIS Brand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-say-no-to-rape-wrestling.jpg",
+      alt: "We know it's hard, that's why we are here for you – Say No to Rape campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-iwd-queen-in-progress.jpg",
+      alt: "Cancel damsel in distress. It's Queen in Progress – The Guardian Women's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-childrens-day-future.jpg",
+      alt: "The children building the future of tomorrow – The Guardian Children's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-fathers-day-2021.jpg",
+      alt: "Father's Day 2021 – The Guardian"
+    },
+    {
+      src: "assets/img/projects/creative-ad-new-year.jpg",
+      alt: "Happy New Year – The OLIS Brand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-independence-day.jpg",
+      alt: "Nigeria Independence Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-democracy-day.jpg",
+      alt: "Democracy Day – The OLIS Brand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-childrens-day-enjoy-childhood.jpg",
+      alt: "Let Children Enjoy Childhood – The OLIS Brand Children's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-world-heart-day.jpg",
+      alt: "A healthy heart keeps you strong – World Health Day, Pershing Hills Elementary"
+    }
+  ]
+},
+
+    /* 04 — SEASONAL & HOLIDAY CAMPAIGNS */
+
+    {
+  title: "Seasonal & Holiday Campaigns",
+  layout: "two",
+  items: [
+    // 12 Days of Christmas – 9 designs
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-1.jpg",
+      alt: "12 Days of Christmas campaign – Design 1",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-2.jpg",
+      alt: "12 Days of Christmas campaign – Design 2",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-3.jpg",
+      alt: "12 Days of Christmas campaign – Design 3",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-4.jpg",
+      alt: "12 Days of Christmas campaign – Design 4",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-5.jpg",
+      alt: "12 Days of Christmas campaign – Design 5",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-6.jpg",
+      alt: "12 Days of Christmas campaign – Design 6",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-7.jpg",
+      alt: "12 Days of Christmas campaign – Design 7",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-8.jpg",
+      alt: "12 Days of Christmas campaign – Design 8",
+      lightboxGroup: "12-days-christmas"
+    },
+    {
+      src: "assets/img/projects/creative-ad-12-days-christmas-9.jpg",
+      alt: "12 Days of Christmas campaign – Design 9",
+      lightboxGroup: "12-days-christmas"
+    },
+
+    // The Gathering – Workers' Day: Music, Dancing, Writing and Art
+    {
+      src: "assets/img/projects/creative-ad-workers-day-hobby-1.jpg",
+      alt: "The Gathering Workers' Day campaign – Music",
+      lightboxGroup: "workers-day-hobbies"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-hobby-2.jpg",
+      alt: "The Gathering Workers' Day campaign – Dancing",
+      lightboxGroup: "workers-day-hobbies"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-hobby-3.jpg",
+      alt: "The Gathering Workers' Day campaign – Writing",
+      lightboxGroup: "workers-day-hobbies"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-hobby-4.jpg",
+      alt: "The Gathering Workers' Day campaign – Art",
+      lightboxGroup: "workers-day-hobbies"
+    },
+
+    // Workers' Day – Today I'm still on my laptop
+    {
+      src: "assets/img/projects/creative-ad-workers-day-laptop-1.jpg",
+      alt: "Workers' Day laptop campaign – Design 1",
+      lightboxGroup: "workers-day-laptop"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-laptop-2.jpg",
+      alt: "Workers' Day laptop campaign – Design 2",
+      lightboxGroup: "workers-day-laptop"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-laptop-3.jpg",
+      alt: "Workers' Day laptop campaign – Design 3",
+      lightboxGroup: "workers-day-laptop"
+    },
+
+    // Easter – Savings campaign
+    {
+      src: "assets/img/projects/creative-ad-savings-its-finished.jpg",
+      alt: "Easter savings campaign – It's finished",
+      lightboxGroup: "easter-savings"
+    },
+    {
+      src: "assets/img/projects/creative-ad-savings-do-you-believe.jpg",
+      alt: "Easter savings campaign – Do you believe?",
+      lightboxGroup: "easter-savings"
+    },
+
+    // Other seasonal and holiday campaigns
+    {
+      src: "assets/img/projects/creative-ad-art-brand-new-year.jpg",
+      alt: "Paint a new story – New Year campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-childrens-day-enjoy-childhood.jpg",
+      alt: "Let Children Enjoy Childhood – Children's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-childrens-day-future.jpg",
+      alt: "Children painting the future – Children's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-democracy-day.jpg",
+      alt: "Democracy Day – The OLIS Brand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-fathers-day-2021.jpg",
+      alt: "Father's Day – A father working behind the scenes"
+    },
+    {
+      src: "assets/img/projects/creative-ad-independence-day.jpg",
+      alt: "Nigeria Independence Day – A hand holding a child's hand"
+    },
+    {
+      src: "assets/img/projects/creative-ad-iwd-queen-in-progress.jpg",
+      alt: "Queen in Progress – Women's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-iwd-x-women.jpg",
+      alt: "X Women – International Women's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-king-born-to-save.jpg",
+      alt: "A King Was Born to Save – Christmas campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-online-store-black-friday.jpg",
+      alt: "Our Black Friday prices may cause a sudden urge to shop"
+    },
+    {
+      src: "assets/img/projects/creative-ad-orimo.jpg",
+      alt: "Orimo – Prices dropped, our standards didn't"
+    },
+    {
+      src: "assets/img/projects/creative-ad-school-it-started-child.jpg",
+      alt: "It all started from a child – School campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-simba-premium.jpg",
+      alt: "Save the date – 50% off Simba Premium"
+    },
+    {
+      src: "assets/img/projects/creative-ad-spa-black-friday.jpg",
+      alt: "Relax, it's almost free – Spa Black Friday campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-world-heart-day.jpg",
+      alt: "A healthy heart keeps you strong – Pershing Hills Elementary"
+    },
+    {
+      src: "assets/img/projects/creative-ad-easter-who-will-pay.jpg",
+      alt: "Who Will Pay? – Easter campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-girl-child-day.jpg",
+      alt: "Happy Girl Child Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-happy-fathers-day.jpg",
+      alt: "Happy Father's Day campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-workers-day-email.jpg",
+      alt: "Happy Workers' Day – Email campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-good-friday-tgif.jpg",
+      alt: "Thank God It's Good Friday campaign"
+    },
+    {
+      src: "assets/img/projects/creative-ad-easter-journey.jpg",
+      alt: "The journey might be difficult, but victory is within reach – Easter campaign"
+    },
+    {
+  type: "youtube",
+  videoId: "Qd9VnHW75kk",
+  title: "The Resurrection Conversation – Microvest Easter Campaign"
+}
+  ]
+},
+
+    /* 05 — SPECIAL OCCASION & INSTITUTIONAL CAMPAIGNS */
+
+    {
+      title: "Special Occasion & Institutional Campaigns",
+      layout: "two",
+      items: [
+        {
+          src: "assets/img/projects/creative-ad-school-it-started-child.jpg",
+          alt: "School advertising campaign showing how it all started from a child",
+          caption: "School Campaign — It all started from a child."
+        },
+        {
+          src: "assets/img/projects/creative-ad-workers-day-email.jpg",
+          alt: "Workers Day conceptual email campaign addressed to a manager",
+          caption: "Workers' Day — An email to the manager."
+        }
+      ]
+    }
+
+  ]
+},
+
 
 ]
 };
