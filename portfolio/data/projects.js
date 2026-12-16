@@ -2709,8 +2709,6 @@ projects: [
   ]
 },
 
-  
-
 {
   id: "hustle-bustle-issue-one",
   title: "Issue One",
@@ -2774,6 +2772,114 @@ projects: [
     "assets/img/projects/hustle-bustle-submit-your-story.jpg"
   ]
 },
+
+  
+{
+  id: "i-have-a-dream",
+  title: "I Have a Dream",
+  description: "A linear art illustration celebrating unity among Nigeria's diverse ethnic groups. The artwork depicts people from different tribes eating and drinking together, sharing a moment of peace and togetherness. Inspired by the growing tribal divisions and tensions in Nigeria, the piece expresses a hope for a nation where differences no longer separate us, but bring us together.",
+  image: "assets/img/projects/i-have-a-dream.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "be-still",
+  title: "Be Still",
+  description: "A geometric illustration exploring the importance of intentional living, reading and spiritual nourishment in an increasingly distracted world. A man sits beneath a healthy tree, reading a book, while the surrounding trees appear lifeless, their roots replaced by symbols of social media engagement and digital distractions. The healthy tree draws its strength from Bible verses, communicating the idea that daily bread is greater than daily thread.",
+  image: "assets/img/projects/be-still.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "wolverine-and-deadpool",
+  title: "Wolverine & Deadpool",
+  description: "A playful merchandise illustration featuring Wolverine and Deadpool reimagined as baby-like caricatures. Created around the release of their movie, the design uses exaggerated proportions and a playful visual style to give the iconic characters a fun new personality.",
+  image: "assets/img/projects/wolverine-and-deadpool.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "superman",
+  title: "Superman",
+  description: "A playful baby-style caricature of Superman, created as a merchandise design around the character's movie release. The illustration reimagines the iconic superhero with exaggerated proportions while retaining his recognisable identity.",
+  image: "assets/img/projects/superman.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "doctor-strange",
+  title: "Doctor Strange",
+  description: "A baby-style caricature of Doctor Strange, developed as a merchandise illustration around the release of his movie. The design gives the character an expressive, playful appearance through exaggerated proportions.",
+  image: "assets/img/projects/doctor-strange.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "the-future-we-shape",
+  title: "The Future We Shape",
+  description: "An awareness illustration about parental presence and its influence on a child's future. A child stands before a mirror, imagining the person he could become, while the faded figures of his parents appear on either side. The fading figures represent emotional absence and the consequences of parents being unavailable in their children's lives. The artwork encourages parents to be actively present in shaping their children's future.",
+  image: "assets/img/projects/the-future-we-shape.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "pieces-of-progress",
+  title: "Pieces of Progress",
+  description: "A conceptual illustration about unity, collaboration and the power of collective effort. Viewed from above, four hands representing different races each hold a piece of a jigsaw puzzle. In the background, a city is gradually taking shape through the assembled pieces. The composition places emphasis on the hands and their individual pieces, communicating that meaningful progress is built when people work together.",
+  image: "assets/img/projects/pieces-of-progress.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "fantastic-four",
+  title: "Fantastic Four",
+  description: "A playful, Ghibli-inspired reinterpretation of the Fantastic Four as baby-like characters. Created around the release of the movie, the illustration combines a youthful character style with the recognisable identities of the superhero team.",
+  image: "assets/img/projects/fantastic-four.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "broken-ties",
+  title: "Broken Ties",
+  description: "A conceptual digital artwork exploring broken relationships and the emotional distance that can develop between parents and children. A broken mirror lies on a grassy field, reflecting the idea of fractured relationships. Within the composition, an adult's hand holds a child's hand, creating a visual connection between the two and highlighting the importance of care, presence and meaningful relationships.",
+  image: "assets/img/projects/broken-ties.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "last-stand",
+  title: "Last Stand",
+  description: "A pixel-art game screen concept created for a game development project that did not proceed. The scene depicts a character fighting monsters against a city backdrop, complete with health bars and familiar gameplay interface elements. The artwork explores the visual language of retro-inspired video games.",
+  image: "assets/img/projects/last-stand.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "boss-punk",
+  title: "Boss Punk",
+  description: "A pixel-art character concept developed for a game project. The artwork depicts a punk-inspired boss character sitting in his room, surrounded by drinks and personal belongings, with a cigarette in hand. The project was not completed, as circumstances required the team to continue with another artist.",
+  image: "assets/img/projects/boss-punk.jpg",
+  categories: ["digital-art-illustration"]
+},
+
+{
+  id: "wando",
+  title: "Wandoo",
+  description: "A personalised chibi-style digital portrait created to capture a client's personality and interests. The illustration features her signature hairstyle, headphones, books and a peace sign, translating elements of her real-life appearance and personality into a playful character design.",
+  image: "assets/img/projects/wando.jpg",
+  categories: ["digital-art-illustration"],
+  gallery: [
+    "assets/img/projects/wando-reference.jpg"
+  ]
+},
+
+{
+  id: "doctor-doom",
+  title: "Doctor Doom",
+  description: "A custom character illustration developed for a merchandise concept. The design features Doctor Doom in a hoodie and mask, with the clothing and character deliberately blending into a black background. The lighting and composition create the impression of the character emerging from the shadows, giving the artwork a bold, mysterious finish. The design also features the words 'Zoom is Day'.",
+  image: "assets/img/projects/doctor-doom.jpg",
+  categories: ["digital-art-illustration"]
+}
 
 
 ]
