@@ -548,14 +548,19 @@ const creativeAdsProject = data.projects.find(
   project => project.id === "creative-advertising-designs"
 );
 
-if (selectedCategory === "creative-ads" && creativeAdsProject) {
+
+if (selectedCategory === "logo-designs") {
+
+  gallery.classList.add("logo-design-gallery");
+  gallery.innerHTML = renderLogoDesignGallery();
+
+} else if (selectedCategory === "creative-ads" && creativeAdsProject) {
 
   gallery.classList.add("creative-ads-gallery");
-
   gallery.innerHTML = renderCreativeAdsGallery(creativeAdsProject);
 
 } else {
-  
+
   const projects = shuffleProjectsForSession(
     data.projects.filter(project =>
       project.categories.includes(selectedCategory) &&
@@ -600,6 +605,7 @@ if (selectedCategory === "creative-ads" && creativeAdsProject) {
         </div>
       `;
 }
+
 }
 
   const detail = document.getElementById("project-detail");
