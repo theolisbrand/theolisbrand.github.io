@@ -948,75 +948,50 @@ body.lightbox-open {
 
 
 
-/* LOGO DESIGN GALLERY */
+
+/* ========================================
+   INDEPENDENT LOGO DESIGN GALLERY
+======================================== */
 
 #project-gallery.logo-design-gallery {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 34px 20px;
+  gap: 36px 20px;
   align-items: start;
   padding-bottom: 100px;
 }
 
-.logo-tile {
+.logo-card {
   grid-column: span 4;
   min-width: 0;
   margin: 0;
 }
 
-.logo-tile--large {
-  grid-column: span 6;
-}
-
-.logo-tile--small {
-  grid-column: span 3;
-}
-
-.logo-tile--wide {
-  grid-column: span 8;
-}
-
-.logo-tile-image {
+.logo-card-image-wrap {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   background: #080808;
 }
 
-.logo-tile--large .logo-tile-image {
-  aspect-ratio: 1.15 / 1;
-}
-
-.logo-tile--wide .logo-tile-image {
-  aspect-ratio: 1.6 / 1;
-}
-
-.logo-tile--small .logo-tile-image {
-  aspect-ratio: 0.9 / 1;
-}
-
-.logo-tile-image img {
+.logo-presentation-image {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 12px;
+  object-fit: cover;
   cursor: zoom-in;
   transition: transform 0.5s ease;
 }
 
-.logo-tile:hover .logo-tile-image img {
-  transform: scale(1.04);
+.logo-card:hover .logo-presentation-image {
+  transform: scale(1.035);
 }
 
-.logo-tile-caption {
+.logo-card-caption {
   padding-top: 12px;
 }
 
-.logo-tile-caption h3 {
+.logo-card-caption h3 {
   margin: 0 0 3px;
   color: #fff;
   font-size: 14px;
@@ -1024,46 +999,50 @@ body.lightbox-open {
   line-height: 1.4;
 }
 
-.logo-tile-caption span {
+.logo-card-caption span {
+  display: block;
   color: #648DE5;
   font-size: 11px;
-  line-height: 1.4;
 }
 
+/* Keep the bird logos together during randomisation */
+.logo-bird-group {
+  display: contents;
+}
+
+/* TABLET */
+
 @media (max-width: 900px) {
-  .logo-tile,
-  .logo-tile--large,
-  .logo-tile--small,
-  .logo-tile--wide {
+  .logo-card {
     grid-column: span 6;
   }
 }
 
+/* MOBILE */
+
 @media (max-width: 600px) {
   #project-gallery.logo-design-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px 12px;
+    gap: 25px 12px;
   }
 
-  .logo-tile,
-  .logo-tile--large,
-  .logo-tile--small,
-  .logo-tile--wide {
+  .logo-card {
     grid-column: span 1;
   }
 
-  .logo-tile-image,
-  .logo-tile--large .logo-tile-image,
-  .logo-tile--small .logo-tile-image,
-  .logo-tile--wide .logo-tile-image {
-    aspect-ratio: 1 / 1.1;
+  .logo-card-image-wrap {
+    aspect-ratio: 1 / 1.05;
   }
 
-  .logo-tile-caption h3 {
+  .logo-card-caption {
+    padding-top: 8px;
+  }
+
+  .logo-card-caption h3 {
     font-size: 12px;
   }
 
-  .logo-tile-caption span {
+  .logo-card-caption span {
     font-size: 10px;
   }
 }
