@@ -301,37 +301,36 @@ const logoDesignUnits = [
 
   // EXISTING BRAND IDENTITY WORK — NEW PRESENTATION IMAGES
 
-  { id: "logo-9-mileon", name: "9 Mileon", industry: "Brand Identity", image: "assets/img/projects/logo-presentations/9-mileon-presentation.jpg" },
-  { id: "logo-afam-anyika", name: "Afam Anyika", industry: "Personal Branding", image: "assets/img/projects/logo-presentations/afam-anyika-presentation.jpg" },
-  { id: "logo-d-light-ed", name: "D'Light Ed", industry: "Education", image: "assets/img/projects/logo-presentations/d-light-ed-presentation.jpg" },
-  { id: "logo-benand-university", name: "Benand University", industry: "Education", image: "assets/img/projects/logo-presentations/benand-university-presentation.jpg" },
-  { id: "logo-canaan-valley", name: "Canaan Valley Empowerment Foundation", industry: "Nonprofit", image: "assets/img/projects/logo-presentations/canaan-valley-presentation.jpg" },
-  { id: "logo-chisco", name: "Chisco", industry: "Business", image: "assets/img/projects/logo-presentations/chisco-presentation.jpg" },
-  { id: "logo-coignite", name: "Coignite", industry: "Business", image: "assets/img/projects/logo-presentations/coignite-presentation.jpg" },
-  { id: "logo-fauna-scents", name: "Fauna Scents", industry: "Fragrance", image: "assets/img/projects/logo-presentations/fauna-scents-presentation.jpg" },
-  { id: "logo-maison-tenuto", name: "Maison Tenuto", industry: "Luxury Fragrance", image: "assets/img/projects/logo-presentations/maison-tenuto-presentation.jpg" },
-  { id: "logo-pelora", name: "Pelora", industry: "Beauty", image: "assets/img/projects/logo-presentations/pelora-presentation.jpg" },
-  { id: "logo-siluxe", name: "Siluxe", industry: "Fashion & Beauty", image: "assets/img/projects/logo-presentations/siluxe-presentation.jpg" },
-  { id: "logo-the-olis-brand", name: "The OLIS Brand", industry: "Creative Agency", image: "assets/img/projects/logo-presentations/the-olis-brand-presentation.jpg" },
+  { id: "logo-9-mileon", name: "9 Mileon", industry: "Brand Identity", image: "assets/img/projects/logo-presentations/9-mileon-presentation.jpeg" },
+  { id: "logo-afam-anyika", name: "Afam Anyika", industry: "Personal Branding", image: "assets/img/projects/logo-presentations/afam-anyika-presentation.jpeg" },
+  { id: "logo-d-light-ed", name: "D'Light Ed", industry: "Education", image: "assets/img/projects/logo-presentations/d-light-ed-presentation.jpeg" },
+  { id: "logo-benand-university", name: "Benand University", industry: "Education", image: "assets/img/projects/logo-presentations/benand-university-presentation.jpeg" },
+  { id: "logo-canaan-valley", name: "Canaan Valley Empowerment Foundation", industry: "Nonprofit", image: "assets/img/projects/logo-presentations/canaan-valley-presentation.jpeg" },
+  { id: "logo-chisco", name: "Chisco", industry: "Business", image: "assets/img/projects/logo-presentations/chisco-presentation.jpeg" },
+  { id: "logo-coignite", name: "Coignite", industry: "Business", image: "assets/img/projects/logo-presentations/coignite-presentation.jpeg" },
+  { id: "logo-fauna-scents", name: "Fauna Scents", industry: "Fragrance", image: "assets/img/projects/logo-presentations/fauna-scents-presentation.jpeg" },
+  { id: "logo-maison-tenuto", name: "Maison Tenuto", industry: "Luxury Fragrance", image: "assets/img/projects/logo-presentations/maison-tenuto-presentation.jpeg" },
+  { id: "logo-pelora", name: "Pelora", industry: "Beauty", image: "assets/img/projects/logo-presentations/pelora-presentation.jpeg" },
+  { id: "logo-siluxe", name: "Siluxe", industry: "Fashion & Beauty", image: "assets/img/projects/logo-presentations/siluxe-presentation.jpeg" },
+  { id: "logo-the-olis-brand", name: "The OLIS Brand", industry: "Creative Agency", image: "assets/img/projects/logo-presentations/the-olis-brand-presentation.jpeg" },
 
   // ADDITIONAL LOGO DESIGNS
 
-  { id: "logo-abimbola-abayomi", name: "Abimbola Abayomi and Co.", industry: "Law", image: "assets/img/projects/logo-presentations/abimbola-abayomi-and-co-presentation.jpg" },
-  { id: "logo-d-creative-contest", name: "D'Creative Contest", industry: "Creative Competition", image: "assets/img/projects/logo-presentations/d-creative-contest-presentation.jpg" },
-  { id: "logo-dezonel", name: "Dezonel", industry: "Oil & Gas", image: "assets/img/projects/logo-presentations/dezonel-presentation.jpg" },
-  { id: "logo-beyond-the-norm", name: "Beyond the Norm", industry: "Creative Event", image: "assets/img/projects/logo-presentations/beyond-the-norm-presentation.jpg" },
-  { id: "logo-eb-fashion-hub", name: "EB Fashion Hub", industry: "Fashion", image: "assets/img/projects/logo-presentations/eb-fashion-hub-presentation.jpg" },
-  { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpg" },
-  { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpg" },
-  { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpg" },
-  { id: "logo-ocr-dallas", name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpg" },
-  { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpg" },
-  { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpg" },
-  { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpg" },
-  { id: "logo-unlock-niger", name: "Unlock Niger", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpg" },
-  { id: "logo-elora-effects", name: "Elora Effects", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpg" },
-  { id: "logo-boss-punk", name: "Boss Punk", industry: "Web3 Coin", image: "assets/img/projects/logo-presentations/boss-punk-presentation.jpg" },
-  { id: "logo-bed-concept", name: "Bed Logo Concept", industry: "Logo Concept", image: "assets/img/projects/logo-presentations/bed-logo-presentation.jpg" },
+  { id: "logo-abimbola-abayomi", name: "Abimbola Abayomi and Co.", industry: "Law", image: "assets/img/projects/logo-presentations/abimbola-abayomi-and-co-presentation.jpeg" },
+  { id: "logo-d-creative-contest", name: "D'Creative Contest", industry: "Creative Competition", image: "assets/img/projects/logo-presentations/d-creative-contest-presentation.jpeg" },
+  { id: "logo-dezonel", name: "Dezonel", industry: "Oil & Gas", image: "assets/img/projects/logo-presentations/dezonel-presentation.jpeg" },
+  { id: "logo-beyond-the-norm", name: "Beyond the Norm", industry: "Creative Event", image: "assets/img/projects/logo-presentations/beyond-the-norm-presentation.jpeg" },
+  { id: "logo-eb-fashion-hub", name: "EB Fashion Hub", industry: "Fashion", image: "assets/img/projects/logo-presentations/eb-fashion-hub-presentation.jpeg" },
+  { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpeg" },
+  { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpeg" },
+  { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpeg" },
+  { id: "logo-ocr-dallas", name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpeg" },
+  { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpeg" },
+  { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpeg" },
+  { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpeg" },
+  { id: "logo-unlock-niger", name: "Unlock Niger", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpeg" },
+  { id: "logo-elora-effects", name: "Elora Effects", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpeg" },
+  { id: "logo-boss-punk", name: "Boss Punk", industry: "Web3 Coin", image: "assets/img/projects/logo-presentations/boss-punk-presentation.jpeg" },
 
   // BIRD LOGO SERIES — KEPT TOGETHER WHEN RANDOMISING
 
@@ -339,15 +338,16 @@ const logoDesignUnits = [
     id: "bird-logo-series",
     isGroup: true,
     items: [
-      { id: "bird-blue-crane", name: "Blue Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-crane-presentation.jpg" },
-      { id: "bird-blue-magpie", name: "Blue Magpie", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-magpie-presentation.jpg" },
-      { id: "bird-caloenas", name: "Caloenas", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-caloenas-presentation.jpg" },
-      { id: "bird-grey-crowned-crane", name: "Grey Crowned Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-grey-crowned-crane-presentation.jpg" },
-      { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpg" },
-      { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpg" },
-      { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpg" },
-      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpg" },
-      { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpg" }
+      { id: "bird-blue-crane", name: "Blue Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-crane-presentation.jpeg" },
+      { id: "bird-blue-magpie", name: "Blue Magpie", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-magpie-presentation.jpeg" },
+      { id: "bird-caloenas", name: "Caloenas", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-caloenas-presentation.jpeg" },
+      { id: "bird-grey-crowned-crane", name: "Grey Crowned Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-grey-crowned-crane-presentation.jpeg" },
+      { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpeg" },
+      { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpeg" },
+      { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpeg" },
+      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
+      { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" }
+      { id: "bird-tit", name: "Tit", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-tit-presentation.jpeg" }
     ]
   }
 ];
