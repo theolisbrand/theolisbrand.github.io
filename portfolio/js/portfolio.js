@@ -295,140 +295,107 @@ function renderCreativeAdsGallery(project) {
 
   const categoryName = slug =>
     data.categories.find(category => category[1] === slug)?.[0] || slug;
+/* INDEPENDENT LOGO DESIGN GALLERY */
 
-  
-/* LOGO DESIGN GALLERY */
+const logoDesignUnits = [
 
-const additionalLogoDesigns = [
-  { name: "Abimbola Abayomi and Co.", industry: "Law", image: "assets/img/projects/abimbola-abayomi-and-co-logo.jpg" },
-  { name: "D'Creative Contest", industry: "Creative Competition", image: "assets/img/projects/d-creative-contest-logo.jpg" },
-  { name: "Dezonel", industry: "Oil & Gas", image: "assets/img/projects/dezonel-logo.jpg" },
-  { name: "Beyond the Norm", industry: "Creative Event", image: "assets/img/projects/beyond-the-norm-logo.jpg" },
-  { name: "EB Fashion Hub", industry: "Fashion", image: "assets/img/projects/eb-fashion-hub-logo.jpg" },
-  { name: "ElanX", industry: "Creative Community", image: "assets/img/projects/elan-x-logo.jpg" },
-  { name: "FitPlus", industry: "Fitness", image: "assets/img/projects/fit-plus-logo.jpg" },
-  { name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/imperial-accent-international-logo.jpg" },
-  { name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/ocr-dallas-academy-logo.jpg" },
-  { name: "Sewa", industry: "Fashion", image: "assets/img/projects/shewa-logo.jpg" },
-  { name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/spirit-of-david-logo.jpg" },
-  { name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/the-diaspora-consortium-logo.jpg" },
-  { name: "Unlock Naija", industry: "Brand Identity", image: "assets/img/projects/unlock-niger-logo.jpg" },
-  { name: "Elora Effects", industry: "Brand Identity", image: "assets/img/projects/elora-effects-logo.jpg" },
-  { name: "Boss Punk", industry: "Web3 / Cryptocurrency", image: "assets/img/projects/boss-punk-logo.jpg" }
+  // EXISTING BRAND IDENTITY WORK — NEW PRESENTATION IMAGES
+
+  { id: "logo-9-mileon", name: "9 Mileon", industry: "Brand Identity", image: "assets/img/projects/logo-presentations/9-mileon-presentation.jpg" },
+  { id: "logo-afam-anyika", name: "Afam Anyika", industry: "Personal Branding", image: "assets/img/projects/logo-presentations/afam-anyika-presentation.jpg" },
+  { id: "logo-d-light-ed", name: "D'Light Ed", industry: "Education", image: "assets/img/projects/logo-presentations/d-light-ed-presentation.jpg" },
+  { id: "logo-benand-university", name: "Benand University", industry: "Education", image: "assets/img/projects/logo-presentations/benand-university-presentation.jpg" },
+  { id: "logo-canaan-valley", name: "Canaan Valley Empowerment Foundation", industry: "Nonprofit", image: "assets/img/projects/logo-presentations/canaan-valley-presentation.jpg" },
+  { id: "logo-chisco", name: "Chisco", industry: "Business", image: "assets/img/projects/logo-presentations/chisco-presentation.jpg" },
+  { id: "logo-coignite", name: "Coignite", industry: "Business", image: "assets/img/projects/logo-presentations/coignite-presentation.jpg" },
+  { id: "logo-fauna-scents", name: "Fauna Scents", industry: "Fragrance", image: "assets/img/projects/logo-presentations/fauna-scents-presentation.jpg" },
+  { id: "logo-maison-tenuto", name: "Maison Tenuto", industry: "Luxury Fragrance", image: "assets/img/projects/logo-presentations/maison-tenuto-presentation.jpg" },
+  { id: "logo-pelora", name: "Pelora", industry: "Beauty", image: "assets/img/projects/logo-presentations/pelora-presentation.jpg" },
+  { id: "logo-siluxe", name: "Siluxe", industry: "Fashion & Beauty", image: "assets/img/projects/logo-presentations/siluxe-presentation.jpg" },
+  { id: "logo-the-olis-brand", name: "The OLIS Brand", industry: "Creative Agency", image: "assets/img/projects/logo-presentations/the-olis-brand-presentation.jpg" },
+
+  // ADDITIONAL LOGO DESIGNS
+
+  { id: "logo-abimbola-abayomi", name: "Abimbola Abayomi and Co.", industry: "Law", image: "assets/img/projects/logo-presentations/abimbola-abayomi-and-co-presentation.jpg" },
+  { id: "logo-d-creative-contest", name: "D'Creative Contest", industry: "Creative Competition", image: "assets/img/projects/logo-presentations/d-creative-contest-presentation.jpg" },
+  { id: "logo-dezonel", name: "Dezonel", industry: "Oil & Gas", image: "assets/img/projects/logo-presentations/dezonel-presentation.jpg" },
+  { id: "logo-beyond-the-norm", name: "Beyond the Norm", industry: "Creative Event", image: "assets/img/projects/logo-presentations/beyond-the-norm-presentation.jpg" },
+  { id: "logo-eb-fashion-hub", name: "EB Fashion Hub", industry: "Fashion", image: "assets/img/projects/logo-presentations/eb-fashion-hub-presentation.jpg" },
+  { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpg" },
+  { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpg" },
+  { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpg" },
+  { id: "logo-ocr-dallas", name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpg" },
+  { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpg" },
+  { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpg" },
+  { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpg" },
+  { id: "logo-unlock-niger", name: "Unlock Niger", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpg" },
+  { id: "logo-elora-effects", name: "Elora Effects", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpg" },
+  { id: "logo-boss-punk", name: "Boss Punk", industry: "Web3 Coin", image: "assets/img/projects/logo-presentations/boss-punk-presentation.jpg" },
+  { id: "logo-bed-concept", name: "Bed Logo Concept", industry: "Logo Concept", image: "assets/img/projects/logo-presentations/bed-logo-presentation.jpg" },
+
+  // BIRD LOGO SERIES — KEPT TOGETHER WHEN RANDOMISING
+
+  {
+    id: "bird-logo-series",
+    isGroup: true,
+    items: [
+      { id: "bird-blue-crane", name: "Blue Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-crane-presentation.jpg" },
+      { id: "bird-blue-magpie", name: "Blue Magpie", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-blue-magpie-presentation.jpg" },
+      { id: "bird-caloenas", name: "Caloenas", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-caloenas-presentation.jpg" },
+      { id: "bird-grey-crowned-crane", name: "Grey Crowned Crane", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-grey-crowned-crane-presentation.jpg" },
+      { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpg" },
+      { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpg" },
+      { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpg" },
+      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpg" },
+      { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpg" }
+    ]
+  }
 ];
 
-const birdLogoDesigns = [
-  { name: "Blue Crane", image: "assets/img/projects/blue-crane-logo.jpg" },
-  { name: "Blue Magpie", image: "assets/img/projects/blue-magpie-logo.jpg" },
-  { name: "Caloenas", image: "assets/img/projects/caloenas-logo.jpg" },
-  { name: "Grey Crowned Crane", image: "assets/img/projects/grey-crowned-crane-logo.jpg" },
-  { name: "Heron", image: "assets/img/projects/heron-logo.jpg" },
-  { name: "Nicobar", image: "assets/img/projects/nicobar-logo.jpg" },
-  { name: "Razorbill", image: "assets/img/projects/razorbill-logo.jpg" },
-  { name: "Victoria Crown", image: "assets/img/projects/seat-victoria-crown-logo.jpg" },
-  { name: "Warbler", image: "assets/img/projects/warbler-logo.jpg" }
-];
-
-function getExistingLogoDesigns() {
-  const industryMap = {
-    "9 Mileon": "Brand Identity",
-    "Afam Anyika": "Personal Branding",
-    "Benand University": "Education",
-    "Canaan Valley Empowerment Foundation": "Nonprofit",
-    "Chisco": "Business",
-    "Coignite": "Business",
-    "D’Light Ed": "Education",
-    "Fauna Scents": "Fragrance",
-    "Maison Tenuto": "Fragrance",
-    "Pelora": "Beauty",
-    "Siluxe": "Beauty",
-    "The OLIS Brand": "Creative Agency"
-  };
-
-  return data.projects
-    .filter(project => project.categories.includes("branding"))
-    .map(project => {
-      const logoSection = (project.sections || []).find(section =>
-        /primary logo|logo identity/i.test(section.title || "")
-      );
-
-      const logoItem = logoSection?.items?.find(item =>
-        item.src && item.type !== "video" && item.type !== "youtube"
-      );
-
-      if (!logoItem) return null;
-
-      return {
-        name: project.title
-          .replace(/\s+Branding$/i, "")
-          .replace(/\s+Personal Branding$/i, ""),
-        industry: industryMap[project.title.replace(/\s+Branding$/i, "")] ||
-                  industryMap[project.title] ||
-                  "Brand Identity",
-        image: logoItem.src
-      };
-    })
-    .filter(Boolean);
-}
 
 function renderLogoDesignGallery() {
-  const existing = getExistingLogoDesigns();
 
-  const existingNames = new Set(
-    existing.map(item => item.name.toLowerCase().trim())
-  );
-
-  const additional = additionalLogoDesigns.filter(item =>
-    !existingNames.has(item.name.toLowerCase().trim())
-  );
-
-  const allLogos = [
-    ...existing,
-    ...additional,
-    ...birdLogoDesigns.map(bird => ({
-      ...bird,
-      industry: "Bird Logo Series"
-    }))
-  ];
-
-  const shuffled = shuffleProjectsForSession(
-    allLogos.map((item, index) => ({
-      ...item,
-      id: `logo-design-${index}-${item.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`
-    })),
+  const units = shuffleProjectsForSession(
+    logoDesignUnits,
     "logo-designs"
   );
 
-  const layouts = [
-    "logo-tile--large",
-    "logo-tile--small",
-    "logo-tile--small",
-    "logo-tile--wide",
-    "logo-tile--small",
-    "logo-tile--large",
-    "logo-tile--small"
-  ];
+  function renderCard(logo) {
+    return `
+      <article class="logo-card">
 
-  return shuffled.map((logo, index) => `
-    <figure class="logo-tile ${layouts[index % layouts.length]}">
-      <div class="logo-tile-image">
-        <img
-          class="project-card-image"
-          src="${escapeHTML(logo.image)}"
-          alt="${escapeHTML(logo.name)}"
-          loading="lazy"
-        >
-      </div>
+        <div class="logo-card-image-wrap">
+          <img
+            class="logo-presentation-image"
+            src="${escapeHTML(logo.image)}"
+            alt="${escapeHTML(logo.name)} logo presentation"
+            loading="lazy"
+          >
+        </div>
 
-      <figcaption class="logo-tile-caption">
-        <h3>${escapeHTML(logo.name)}</h3>
-        <span>${escapeHTML(logo.industry)}</span>
-      </figcaption>
-    </figure>
-  `).join("");
+        <div class="logo-card-caption">
+          <h3>${escapeHTML(logo.name)}</h3>
+          <span>${escapeHTML(logo.industry)}</span>
+        </div>
+
+      </article>
+    `;
+  }
+
+  return units.map(unit => {
+
+    if (unit.isGroup) {
+      return `
+        <div class="logo-bird-group">
+          ${unit.items.map(renderCard).join("")}
+        </div>
+      `;
+    }
+
+    return renderCard(unit);
+
+  }).join("");
 }
-
-
   
 /* BRANDING PROJECT SECTION RENDERER */
 
@@ -525,87 +492,11 @@ function renderProjectSections(sections) {
 
   const gallery = document.getElementById("project-gallery");
 
-  if (gallery) {
-    const category = data.categories.find(item => item[1] === selectedCategory);
+  /* LOGO DESIGN CATEGORY PAGE */
 
-    const title = document.getElementById("gallery-title");
-    const description = document.getElementById("gallery-description");
-
-    if (!category) {
-      title.textContent = "Category not found";
-      description.textContent = "This category does not exist.";
-      gallery.innerHTML = '<a href="index.html">Back to portfolio</a>';
-      return;
-    }
-
-    document.title = `${category[0]} | The OLIS Brand`;
-    title.textContent = category[0];
-    description.textContent = "Selected projects by The OLIS Brand.";
-
-    
-
-const creativeAdsProject = data.projects.find(
-  project => project.id === "creative-advertising-designs"
-);
-
-
-if (selectedCategory === "logo-designs") {
-
+if (gallery && selectedCategory === "logo-designs") {
   gallery.classList.add("logo-design-gallery");
   gallery.innerHTML = renderLogoDesignGallery();
-
-} else if (selectedCategory === "creative-ads" && creativeAdsProject) {
-
-  gallery.classList.add("creative-ads-gallery");
-  gallery.innerHTML = renderCreativeAdsGallery(creativeAdsProject);
-
-} else {
-
-  const projects = shuffleProjectsForSession(
-    data.projects.filter(project =>
-      project.categories.includes(selectedCategory) &&
-      project.id !== "creative-advertising-designs"
-    ),
-    selectedCategory
-  );
-
-  const layouts = [
-    "project-card--large",
-    "project-card--small",
-    "project-card--small",
-    "project-card--wide",
-    "project-card--small",
-    "project-card--large",
-    "project-card--small",
-    "project-card--wide"
-  ];
-
-  gallery.innerHTML = projects.length
-    ? projects.map((project, index) => `
-        <a class="project-card ${layouts[index % layouts.length]}"
-           href="project.html?id=${encodeURIComponent(project.id)}">
-
-          <div class="project-image">
-            <img src="${escapeHTML(project.image)}"
-                 alt="${escapeHTML(project.title)}"
-                 loading="lazy">
-          </div>
-
-          <div class="project-card-info">
-            <h3>${escapeHTML(project.title)}</h3>
-            <span>${project.categories.map(categoryName).join(" / ")}</span>
-          </div>
-
-        </a>
-      `).join("")
-    : `
-        <div class="empty-state">
-          <h2>Projects coming soon.</h2>
-          <p>We're preparing this collection. Check back shortly.</p>
-        </div>
-      `;
-}
-
 }
 
   const detail = document.getElementById("project-detail");
@@ -908,7 +799,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
+      ".project-card img, .project-card-image, .logo-presentation-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
     );
 
     if (!image) return;
