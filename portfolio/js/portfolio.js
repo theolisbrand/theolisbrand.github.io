@@ -906,9 +906,9 @@ detail.innerHTML = `
     document.body.classList.remove("lightbox-open");
   }
 
-  document.addEventListener("click", function(event) {
+ document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
+      ".project-card img, .project-card-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
     );
 
     if (!image) return;
@@ -917,8 +917,8 @@ detail.innerHTML = `
     event.stopPropagation();
 
     openLightbox(image);
-  });
-
+});
+  
   document.addEventListener("keydown", function(event) {
     if (!lightbox || !lightbox.classList.contains("is-open")) return;
 
