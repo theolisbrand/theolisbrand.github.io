@@ -297,6 +297,139 @@ function renderCreativeAdsGallery(project) {
     data.categories.find(category => category[1] === slug)?.[0] || slug;
 
   
+/* LOGO DESIGN GALLERY */
+
+const additionalLogoDesigns = [
+  { name: "Abimbola Abayomi and Co.", industry: "Law", image: "assets/img/projects/abimbola-abayomi-and-co-logo.jpg" },
+  { name: "D'Creative Contest", industry: "Creative Competition", image: "assets/img/projects/d-creative-contest-logo.jpg" },
+  { name: "Dezonel", industry: "Oil & Gas", image: "assets/img/projects/dezonel-logo.jpg" },
+  { name: "Beyond the Norm", industry: "Creative Event", image: "assets/img/projects/beyond-the-norm-logo.jpg" },
+  { name: "EB Fashion Hub", industry: "Fashion", image: "assets/img/projects/eb-fashion-hub-logo.jpg" },
+  { name: "ElanX", industry: "Creative Community", image: "assets/img/projects/elan-x-logo.jpg" },
+  { name: "FitPlus", industry: "Fitness", image: "assets/img/projects/fit-plus-logo.jpg" },
+  { name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/imperial-accent-international-logo.jpg" },
+  { name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/ocr-dallas-academy-logo.jpg" },
+  { name: "Sewa", industry: "Fashion", image: "assets/img/projects/shewa-logo.jpg" },
+  { name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/spirit-of-david-logo.jpg" },
+  { name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/the-diaspora-consortium-logo.jpg" },
+  { name: "Unlock Naija", industry: "Brand Identity", image: "assets/img/projects/unlock-niger-logo.jpg" },
+  { name: "Elora Effects", industry: "Brand Identity", image: "assets/img/projects/elora-effects-logo.jpg" },
+  { name: "Boss Punk", industry: "Web3 / Cryptocurrency", image: "assets/img/projects/boss-punk-logo.jpg" }
+];
+
+const birdLogoDesigns = [
+  { name: "Blue Crane", image: "assets/img/projects/blue-crane-logo.jpg" },
+  { name: "Blue Magpie", image: "assets/img/projects/blue-magpie-logo.jpg" },
+  { name: "Caloenas", image: "assets/img/projects/caloenas-logo.jpg" },
+  { name: "Grey Crowned Crane", image: "assets/img/projects/grey-crowned-crane-logo.jpg" },
+  { name: "Heron", image: "assets/img/projects/heron-logo.jpg" },
+  { name: "Nicobar", image: "assets/img/projects/nicobar-logo.jpg" },
+  { name: "Razorbill", image: "assets/img/projects/razorbill-logo.jpg" },
+  { name: "Victoria Crown", image: "assets/img/projects/seat-victoria-crown-logo.jpg" },
+  { name: "Warbler", image: "assets/img/projects/warbler-logo.jpg" }
+];
+
+function getExistingLogoDesigns() {
+  const industryMap = {
+    "9 Mileon": "Brand Identity",
+    "Afam Anyika": "Personal Branding",
+    "Benand University": "Education",
+    "Canaan Valley Empowerment Foundation": "Nonprofit",
+    "Chisco": "Business",
+    "Coignite": "Business",
+    "D’Light Ed": "Education",
+    "Fauna Scents": "Fragrance",
+    "Maison Tenuto": "Fragrance",
+    "Pelora": "Beauty",
+    "Siluxe": "Beauty",
+    "The OLIS Brand": "Creative Agency"
+  };
+
+  return data.projects
+    .filter(project => project.categories.includes("branding"))
+    .map(project => {
+      const logoSection = (project.sections || []).find(section =>
+        /primary logo|logo identity/i.test(section.title || "")
+      );
+
+      const logoItem = logoSection?.items?.find(item =>
+        item.src && item.type !== "video" && item.type !== "youtube"
+      );
+
+      if (!logoItem) return null;
+
+      return {
+        name: project.title
+          .replace(/\s+Branding$/i, "")
+          .replace(/\s+Personal Branding$/i, ""),
+        industry: industryMap[project.title.replace(/\s+Branding$/i, "")] ||
+                  industryMap[project.title] ||
+                  "Brand Identity",
+        image: logoItem.src
+      };
+    })
+    .filter(Boolean);
+}
+
+function renderLogoDesignGallery() {
+  const existing = getExistingLogoDesigns();
+
+  const existingNames = new Set(
+    existing.map(item => item.name.toLowerCase().trim())
+  );
+
+  const additional = additionalLogoDesigns.filter(item =>
+    !existingNames.has(item.name.toLowerCase().trim())
+  );
+
+  const allLogos = [
+    ...existing,
+    ...additional,
+    ...birdLogoDesigns.map(bird => ({
+      ...bird,
+      industry: "Bird Logo Series"
+    }))
+  ];
+
+  const shuffled = shuffleProjectsForSession(
+    allLogos.map((item, index) => ({
+      ...item,
+      id: `logo-design-${index}-${item.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`
+    })),
+    "logo-designs"
+  );
+
+  const layouts = [
+    "logo-tile--large",
+    "logo-tile--small",
+    "logo-tile--small",
+    "logo-tile--wide",
+    "logo-tile--small",
+    "logo-tile--large",
+    "logo-tile--small"
+  ];
+
+  return shuffled.map((logo, index) => `
+    <figure class="logo-tile ${layouts[index % layouts.length]}">
+      <div class="logo-tile-image">
+        <img
+          class="project-card-image"
+          src="${escapeHTML(logo.image)}"
+          alt="${escapeHTML(logo.name)}"
+          loading="lazy"
+        >
+      </div>
+
+      <figcaption class="logo-tile-caption">
+        <h3>${escapeHTML(logo.name)}</h3>
+        <span>${escapeHTML(logo.industry)}</span>
+      </figcaption>
+    </figure>
+  `).join("");
+}
+
+
+  
 /* BRANDING PROJECT SECTION RENDERER */
 
 function renderProjectSections(sections) {
