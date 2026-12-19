@@ -346,7 +346,7 @@ const logoDesignUnits = [
       { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpeg" },
       { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpeg" },
       { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
-      { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" }
+      { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" },
       { id: "bird-tit", name: "Tit", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-tit-presentation.jpeg" }
     ]
   }
