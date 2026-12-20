@@ -396,6 +396,87 @@ function renderLogoDesignGallery() {
 
   }).join("");
 }
+
+  
+/* PHOTO MANIPULATION DETAILS */
+
+function renderPhotoManipulationDetails(project) {
+  const comparison = project.beforeImage
+    ? `
+      <section class="photo-comparison-section">
+        <div class="photo-manipulation-heading">
+          <span class="eyebrow">THE TRANSFORMATION</span>
+          <h2>Before & After</h2>
+          <p>Drag the divider to compare the original photograph with the final artwork.</p>
+        </div>
+
+        <div class="photo-before-after" data-before-after>
+          <img
+            class="photo-before-image"
+            src="${escapeHTML(project.beforeImage)}"
+            alt="${escapeHTML(project.title)} original photograph"
+          >
+
+          <div class="photo-after-layer">
+            <img
+              class="photo-after-image"
+              src="${escapeHTML(project.image)}"
+              alt="${escapeHTML(project.title)} final manipulation"
+            >
+          </div>
+
+          <div class="photo-comparison-line"></div>
+
+          <div class="photo-comparison-label photo-label-before">
+            BEFORE
+          </div>
+
+          <div class="photo-comparison-label photo-label-after">
+            AFTER
+          </div>
+
+          <input
+            class="photo-comparison-range"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="Compare original photograph and final manipulation"
+          >
+        </div>
+      </section>
+    `
+    : "";
+
+  return `
+    ${comparison}
+
+    <section class="photo-final-artwork">
+      <div class="photo-manipulation-heading">
+        <span class="eyebrow">FINAL ARTWORK</span>
+        <h2>The Finished Image</h2>
+      </div>
+
+      <img
+        src="${escapeHTML(project.image)}"
+        alt="${escapeHTML(project.title)} final artwork"
+        loading="lazy"
+      >
+    </section>
+
+    <section class="photo-concept-section">
+      <div class="photo-manipulation-heading">
+        <span class="eyebrow">BEHIND THE ARTWORK</span>
+        <h2>The Concept</h2>
+      </div>
+
+      <div class="photo-concept-text">
+        <p>${escapeHTML(project.photoManipulation.concept)}</p>
+      </div>
+    </section>
+  `;
+}
+
   
 /* BRANDING PROJECT SECTION RENDERER */
 
@@ -550,6 +631,10 @@ detail.innerHTML = `
       </div>
     ` : ""}
 
+${project.photoManipulation
+  ? renderPhotoManipulationDetails(project)
+  : ""}
+  
     <div class="project-meta-item">
       <span class="meta-label">CATEGORIES</span>
       <span class="meta-value meta-categories">
@@ -584,7 +669,7 @@ detail.innerHTML = `
   `
   : `
     ${project.id.startsWith("hustle-bustle-issue-") ? "" : `
-  ${project.image ? `
+  ${project.image && !project.photoManipulation ? `
     <img
       class="project-hero-image"
       src="${escapeHTML(project.image)}"
@@ -654,6 +739,27 @@ detail.innerHTML = `
   }
 })();
 
+
+/* PHOTO MANIPULATION BEFORE / AFTER SLIDER */
+
+(() => {
+  document.addEventListener("input", function(event) {
+    const range = event.target.closest(".photo-comparison-range");
+
+    if (!range) return;
+
+    const comparison = range.closest("[data-before-after]");
+    if (!comparison) return;
+
+    const value = `${range.value}%`;
+
+    const afterLayer = comparison.querySelector(".photo-after-layer");
+    const comparisonLine = comparison.querySelector(".photo-comparison-line");
+
+    afterLayer.style.width = value;
+    comparisonLine.style.left = value;
+  });
+})();
 
 
 /* PORTFOLIO IMAGE LIGHTBOX WITH GALLERY NAVIGATION */
