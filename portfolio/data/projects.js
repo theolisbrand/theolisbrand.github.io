@@ -2879,8 +2879,115 @@ projects: [
   description: "A custom character illustration developed for a merchandise concept. The design features Doctor Doom in a hoodie and mask, with the clothing and character deliberately blending into a black background. The lighting and composition create the impression of the character emerging from the shadows, giving the artwork a bold, mysterious finish. The design also features the words 'Zoom is Day'.",
   image: "assets/img/projects/doctor-doom.jpg",
   categories: ["digital-art-illustration"]
-}
+},
 
+
+{
+  id: "photo-belle-noir",
+  title: "Belle Noir",
+  description: "A portrait reimagined through the dramatic visual language of classic film noir.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/belle-noir-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/belle-noir-before.jpg",
+  photoManipulation: {
+    concept: "Inspired by the atmosphere of classic film noir, this manipulation transforms an ordinary portrait into a dramatic cinematic frame. Window blinds cast strong shadows across the subject's face, creating contrast, mystery and a sense of intrigue. The treatment explores how lighting and shadow can completely change the mood and character of a photograph."
+  }
+},
+
+{
+  id: "photo-velocity",
+  title: "Velocity",
+  description: "A portrait transformed into a playful, high-energy visual with cartoon-inspired styling.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/velocity-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/velocity-before.jpg",
+  photoManipulation: {
+    concept: "This experiment takes a regular portrait and pushes it into a more expressive visual world. Cartoon-inspired treatment and exaggerated speed effects give the image a sense of movement, energy and personality. The goal was to move beyond a conventional portrait and create something that feels animated even as a still image."
+  }
+},
+
+{
+  id: "photo-goddess-of-chaos",
+  title: "Goddess of Chaos",
+  description: "A portrait reimagined as a powerful elemental being caught between fire and storm.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/goddess-of-chaos-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/goddess-of-chaos-before.jpg",
+  photoManipulation: {
+    concept: "The idea was to portray a goddess who embodies two opposing forces. One side of her is intensely hot, with fiery skin, molten lava textures and an eye burning with fire. The other side represents a colder, storm-driven force, with lightning and a glowing white eye. The contrast between the two sides creates a visual representation of chaos, power and opposing elements existing within one being."
+  }
+},
+
+{
+  id: "photo-interface",
+  title: "Interface",
+  description: "A portrait integrated into a futuristic digital interface.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/interface-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/interface-before.jpg",
+  photoManipulation: {
+    concept: "A simple creative experiment exploring the relationship between portrait photography and digital interface design. The subject is presented within a technology-inspired visual environment, turning an ordinary photograph into something that feels like a screen, interface or digital experience."
+  }
+},
+
+{
+  id: "photo-a-nation-in-flames",
+  title: "A Nation in Flames",
+  description: "A surreal editorial composition exploring the state of Nigeria through the eyes of a newspaper reader.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/a-nation-in-flames-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/a-nation-in-flames-before.jpg",
+  photoManipulation: {
+    concept: "This artwork uses a newspaper reader as the entry point into a surreal interpretation of Nigeria's national situation. Around her, the environment becomes chaotic: the Nigerian flag burns, an eagle spreads wings of fire, buildings are engulfed in flames, dark clouds gather and a horse with a burning tail moves through the scene. The words 'Renewed Hope' appear on a wall, adding another layer of meaning. The glowing newspaper connects the subject to the unfolding chaos, as though she is reading about a reality that has come alive around her."
+  }
+},
+
+{
+  id: "photo-wings-of-grace",
+  title: "Wings of Grace",
+  description: "A portrait transformed through the addition of angelic wings.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/wings-of-grace-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/wings-of-grace-before.jpg",
+  photoManipulation: {
+    concept: "This manipulation explores the visual symbolism of angels, grace and transcendence. The original portrait is transformed by introducing angel wings, giving the subject a more ethereal presence. The wings become the central supporting visual element while the portrait remains the foundation of the composition."
+  }
+},
+
+{
+  id: "photo-human-2-0",
+  title: "Human 2.0",
+  description: "A human portrait reimagined as a futuristic cybernetic being.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/human-2-0-after.jpg",
+  photoManipulation: {
+    concept: "This project explores the boundary between human identity and technology. The subject is transformed into a cyborg through the integration of mechanical details and a redesigned environment. The result imagines a future in which the human body and advanced technology become increasingly interconnected."
+  }
+},
+
+{
+  id: "photo-the-likes-we-chase",
+  title: "The Likes We Chase",
+  description: "A visual commentary on the internet's fascination with romantic moments and social media engagement.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/the-likes-we-chase-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/the-likes-we-chase-before.jpg",
+  photoManipulation: {
+    concept: "A couple dancing becomes the centre of a composition filled with floating Instagram likes. The artwork uses the familiar language of social media engagement to make a point about the kind of moments the internet celebrates and rewards. It explores the relationship between real-life affection, public attention and the pursuit of online validation."
+  }
+},
+
+{
+  id: "photo-wakandan-legacy",
+  title: "Wakandan Legacy",
+  description: "A futuristic African-inspired portrait with tribal-inspired detailing and glowing blue eyes.",
+  categories: ["photo-manipulation"],
+  image: "assets/img/projects/photo-manipulation/wakandan-legacy-after.jpg",
+  beforeImage: "assets/img/projects/photo-manipulation/wakandan-legacy-before.jpg",
+  photoManipulation: {
+    concept: "Inspired by the visual world of futuristic African science fiction, this portrait combines traditional African-inspired patterns with a technologically advanced aesthetic. The subject is enhanced with dotted ornamental markings, distinctive facial detailing and glowing blue eyes. The composition explores a meeting point between cultural visual references and futuristic imagination."
+  }
+}
 
 ]
 };
