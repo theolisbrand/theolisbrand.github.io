@@ -1,4 +1,3 @@
-
 (() => {
   const data = window.OLIS_PORTFOLIO;
   if (!data) return;
@@ -324,7 +323,7 @@ const logoDesignUnits = [
   { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpeg" },
   { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpeg" },
   { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpeg" },
-  { id: "logo-ocr-dallas", name: "OTR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpeg" },
+  { id: "logo-ocr-dallas", name: "OTR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-presentation.jpeg" },
   { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpeg" },
   { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpeg" },
   { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpeg" },
@@ -345,7 +344,7 @@ const logoDesignUnits = [
       { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpeg" },
       { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpeg" },
       { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpeg" },
-      { id: "bird-victorian-crown", name: "Victoria Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
+      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
       { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" },
       { id: "bird-tit", name: "Tit", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-tit-presentation.jpeg" }
     ]
@@ -573,11 +572,65 @@ function renderProjectSections(sections) {
 
   const gallery = document.getElementById("project-gallery");
 
-  /* LOGO DESIGN CATEGORY PAGE */
+  if (gallery) {
+    const category = data.categories.find(item => item[1] === selectedCategory);
+    const title = document.getElementById("gallery-title");
+    const description = document.getElementById("gallery-description");
 
-if (gallery && selectedCategory === "logo-designs") {
-  gallery.classList.add("logo-design-gallery");
-  gallery.innerHTML = renderLogoDesignGallery();
+    if (!category) {
+      title.textContent = "Category not found";
+      description.textContent = "This category does not exist.";
+      gallery.innerHTML = '<a href="index.html">Back to portfolio</a>';
+    } else {
+      document.title = `${category[0]} | The OLIS Brand`;
+      title.textContent = category[0];
+      description.textContent = "Selected projects by The OLIS Brand.";
+
+      if (selectedCategory === "logo-designs") {
+        gallery.classList.add("logo-design-gallery");
+        gallery.innerHTML = renderLogoDesignGallery();
+      } else {
+        const projects = shuffleProjectsForSession(
+          data.projects.filter(project =>
+            project.categories.includes(selectedCategory)
+          ),
+          selectedCategory
+        );
+
+        const layouts = [
+          "project-card--large",
+          "project-card--small",
+          "project-card--small",
+          "project-card--wide",
+          "project-card--small",
+          "project-card--large",
+          "project-card--small",
+          "project-card--wide"
+        ];
+
+        gallery.innerHTML = projects.length
+          ? projects.map((project, index) => `
+              <a class="project-card ${layouts[index % layouts.length]}"
+                 href="project.html?id=${encodeURIComponent(project.id)}">
+                <div class="project-image">
+                  <img src="${escapeHTML(project.image)}"
+                       alt="${escapeHTML(project.title)}"
+                       loading="lazy">
+                </div>
+                <div class="project-card-info">
+                  <h3>${escapeHTML(project.title)}</h3>
+                  <span>${project.categories.map(categoryName).join(" / ")}</span>
+                </div>
+              </a>
+            `).join("")
+          : `
+              <div class="empty-state">
+                <h2>Projects coming soon.</h2>
+                <p>We're preparing this collection. Check back shortly.</p>
+              </div>
+            `;
+      }
+    }
 }
 
   const detail = document.getElementById("project-detail");
@@ -631,10 +684,6 @@ detail.innerHTML = `
       </div>
     ` : ""}
 
-${project.photoManipulation
-  ? renderPhotoManipulationDetails(project)
-  : ""}
-  
     <div class="project-meta-item">
       <span class="meta-label">CATEGORIES</span>
       <span class="meta-value meta-categories">
@@ -647,6 +696,10 @@ ${project.photoManipulation
     </div>
 
   </div>
+
+  ${project.photoManipulation
+    ? renderPhotoManipulationDetails(project)
+    : ""}
 
   ${project.sections && project.sections.length
   ? `
@@ -932,4 +985,3 @@ ${project.photoManipulation
     }
   });
 })();
-
