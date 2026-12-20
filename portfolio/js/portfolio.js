@@ -440,7 +440,7 @@ function renderPhotoManipulationDetails(project) {
             min="0"
             max="100"
             value="50"
-            aria-label="Compare original photograph and final manipulation"
+            aria-label="Compare original photograph and final artwork"
           >
         </div>
       </section>
@@ -456,11 +456,14 @@ function renderPhotoManipulationDetails(project) {
         <h2>The Finished Image</h2>
       </div>
 
-      <img
-        src="${escapeHTML(project.image)}"
-        alt="${escapeHTML(project.title)} final artwork"
-        loading="lazy"
-      >
+      <a class="photo-final-artwork-link" href="${escapeHTML(project.image)}">
+        <img
+          class="photo-final-image"
+          src="${escapeHTML(project.image)}"
+          alt="${escapeHTML(project.title)} final artwork"
+          loading="lazy"
+        >
+      </a>
     </section>
 
     <section class="photo-concept-section">
@@ -490,7 +493,6 @@ function renderProjectSections(sections) {
         return `
           <figure class="project-section-item">
             <video
-              class="project-section-video"
               controls
               playsinline
               preload="metadata"
@@ -804,13 +806,13 @@ detail.innerHTML = `
     const comparison = range.closest("[data-before-after]");
     if (!comparison) return;
 
-    const value = `${range.value}%`;
+    const value = Number(range.value);
 
     const afterLayer = comparison.querySelector(".photo-after-layer");
     const comparisonLine = comparison.querySelector(".photo-comparison-line");
 
-    afterLayer.style.width = value;
-    comparisonLine.style.left = value;
+    afterLayer.style.clipPath = `inset(0 ${100 - value}% 0 0)`;
+    comparisonLine.style.left = `${value}%`;
   });
 })();
 
@@ -958,7 +960,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
+      ".project-card img, .project-card-image, .logo-presentation-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
     );
 
     if (!image) return;
