@@ -301,13 +301,13 @@ const logoDesignUnits = [
 
   // EXISTING BRAND IDENTITY WORK — NEW PRESENTATION IMAGES
 
-  { id: "logo-9-mileon", name: "9 Mileon", industry: "Brand Identity", image: "assets/img/projects/logo-presentations/9-mileon-presentation.jpeg" },
+  { id: "logo-9-mileon", name: "9Mileon", industry: "Business", image: "assets/img/projects/logo-presentations/9-mileon-presentation.jpeg" },
   { id: "logo-afam-anyika", name: "Afam Anyika", industry: "Personal Branding", image: "assets/img/projects/logo-presentations/afam-anyika-presentation.jpeg" },
   { id: "logo-d-light-ed", name: "D'Light Ed", industry: "Education", image: "assets/img/projects/logo-presentations/d-light-ed-presentation.jpeg" },
   { id: "logo-benand-university", name: "Benand University", industry: "Education", image: "assets/img/projects/logo-presentations/benand-university-presentation.jpeg" },
   { id: "logo-canaan-valley", name: "Canaan Valley Empowerment Foundation", industry: "Nonprofit", image: "assets/img/projects/logo-presentations/canaan-valley-presentation.jpeg" },
-  { id: "logo-chisco", name: "Chisco", industry: "Business", image: "assets/img/projects/logo-presentations/chisco-presentation.jpeg" },
-  { id: "logo-coignite", name: "Coignite", industry: "Business", image: "assets/img/projects/logo-presentations/coignite-presentation.jpeg" },
+  { id: "logo-chisco", name: "Chisco", industry: "Manufacturing", image: "assets/img/projects/logo-presentations/chisco-presentation.jpeg" },
+  { id: "logo-coignite", name: "Co-ignite", industry: "Creative Community", image: "assets/img/projects/logo-presentations/coignite-presentation.jpeg" },
   { id: "logo-fauna-scents", name: "Fauna Scents", industry: "Fragrance", image: "assets/img/projects/logo-presentations/fauna-scents-presentation.jpeg" },
   { id: "logo-maison-tenuto", name: "Maison Tenuto", industry: "Luxury Fragrance", image: "assets/img/projects/logo-presentations/maison-tenuto-presentation.jpeg" },
   { id: "logo-pelora", name: "Pelora", industry: "Beauty", image: "assets/img/projects/logo-presentations/pelora-presentation.jpeg" },
@@ -324,12 +324,12 @@ const logoDesignUnits = [
   { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpeg" },
   { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpeg" },
   { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpeg" },
-  { id: "logo-ocr-dallas", name: "OCR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpeg" },
+  { id: "logo-ocr-dallas", name: "OTR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpeg" },
   { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpeg" },
   { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpeg" },
   { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpeg" },
-  { id: "logo-unlock-niger", name: "Unlock Niger", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpeg" },
-  { id: "logo-elora-effects", name: "Elora Effects", industry: "Industry to be confirmed", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpeg" },
+  { id: "logo-unlock-niger", name: "Unlock Naija", industry: "Politics", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpeg" },
+  { id: "logo-elora-effects", name: "Elora Effects", industry: "Beauty", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpeg" },
   { id: "logo-boss-punk", name: "Boss Punk", industry: "Web3 Coin", image: "assets/img/projects/logo-presentations/boss-punk-presentation.jpeg" },
 
   // BIRD LOGO SERIES — KEPT TOGETHER WHEN RANDOMISING
@@ -345,7 +345,7 @@ const logoDesignUnits = [
       { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpeg" },
       { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpeg" },
       { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpeg" },
-      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
+      { id: "bird-victorian-crown", name: "Victoria Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
       { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" },
       { id: "bird-tit", name: "Tit", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-tit-presentation.jpeg" }
     ]
