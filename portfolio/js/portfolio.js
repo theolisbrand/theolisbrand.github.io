@@ -323,7 +323,7 @@ const logoDesignUnits = [
   { id: "logo-elanx", name: "ElanX", industry: "Creative Community", image: "assets/img/projects/logo-presentations/elanx-presentation.jpeg" },
   { id: "logo-fitplus", name: "FitPlus", industry: "Fitness", image: "assets/img/projects/logo-presentations/fitplus-presentation.jpeg" },
   { id: "logo-imperial-accent", name: "Imperial Accent International", industry: "Education", image: "assets/img/projects/logo-presentations/imperial-accent-international-presentation.jpeg" },
-  { id: "logo-ocr-dallas", name: "OTR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-presentation.jpeg" },
+  { id: "logo-ocr-dallas", name: "OTR Dallas Academy", industry: "Education", image: "assets/img/projects/logo-presentations/ocr-dallas-academy-presentation.jpeg.jpeg" },
   { id: "logo-sewa", name: "Sewa", industry: "Fashion", image: "assets/img/projects/logo-presentations/sewa-presentation.jpeg" },
   { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpeg" },
   { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpeg" },
