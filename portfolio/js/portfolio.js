@@ -329,7 +329,7 @@ const logoDesignUnits = [
   { id: "logo-spirit-of-david", name: "Spirit of David", industry: "Dance Academy", image: "assets/img/projects/logo-presentations/spirit-of-david-presentation.jpeg" },
   { id: "logo-diaspora-consortium", name: "The Diaspora Consortium", industry: "Diaspora & Community", image: "assets/img/projects/logo-presentations/diaspora-consortium-presentation.jpeg" },
   { id: "logo-unlock-niger", name: "Unlock Naija", industry: "Politics", image: "assets/img/projects/logo-presentations/unlock-niger-presentation.jpeg" },
-  { id: "logo-elora-effects", name: "Elora Effects", industry: "Beauty", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpeg" },
+  { id: "logo-elora-effects", name: "Elora Effect", industry: "Beauty", image: "assets/img/projects/logo-presentations/elora-effects-presentation.jpeg" },
   { id: "logo-boss-punk", name: "Boss Punk", industry: "Web3 Coin", image: "assets/img/projects/logo-presentations/boss-punk-presentation.jpeg" },
 
   // BIRD LOGO SERIES — KEPT TOGETHER WHEN RANDOMISING
