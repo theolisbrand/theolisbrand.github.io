@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 /* GLOBAL TYPOGRAPHY */
@@ -1086,7 +1085,9 @@ body.lightbox-open {
 
 .photo-before-after {
   position: relative;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
   overflow: hidden;
   background: #080808;
   line-height: 0;
@@ -1094,25 +1095,27 @@ body.lightbox-open {
 
 .photo-before-image {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: min(100%, 1000px);
+  max-height: min(72vh, 900px);
+  object-fit: contain;
 }
 
 .photo-after-layer {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 50%;
-  height: 100%;
+  inset: 0;
+  clip-path: inset(0 50% 0 0);
   overflow: hidden;
   border-right: 0;
+  pointer-events: none;
 }
 
 .photo-after-image {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: fill;
+  object-fit: contain;
 }
 
 .photo-comparison-line {
@@ -1183,10 +1186,22 @@ body.lightbox-open {
   margin: 80px 0;
 }
 
-.photo-final-artwork > img {
+.photo-final-artwork-link {
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
+
+.photo-final-artwork > .photo-final-artwork-link > img {
+  display: block;
+  width: auto;
   height: auto;
+  max-width: min(100%, 1000px);
+  max-height: min(80vh, 1000px);
+  object-fit: contain;
+  cursor: zoom-in;
 }
 
 /* CONCEPT */
@@ -1238,5 +1253,11 @@ body.lightbox-open {
 
   .photo-concept-text p {
     font-size: 14px;
+  }
+
+  .photo-before-image,
+  .photo-final-artwork > .photo-final-artwork-link > img {
+    max-width: 100%;
+    max-height: 72vh;
   }
 }
