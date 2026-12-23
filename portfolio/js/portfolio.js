@@ -344,7 +344,7 @@ const logoDesignUnits = [
       { id: "bird-heron", name: "Heron", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-heron-presentation.jpeg" },
       { id: "bird-nicobar", name: "Nicobar", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-nicobar-presentation.jpeg" },
       { id: "bird-razorbill", name: "Razorbill", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-razorbill-presentation.jpeg" },
-      { id: "bird-victorian-crown", name: "Victorian Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
+      { id: "bird-victorian-crown", name: "Victoria Crown", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-victorian-crown-presentation.jpeg" },
       { id: "bird-warbler", name: "Warbler", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-warbler-presentation.jpeg" },
       { id: "bird-tit", name: "Tit", industry: "Bird Logo Series", image: "assets/img/projects/logo-presentations/bird-tit-presentation.jpeg" }
     ]
@@ -396,6 +396,123 @@ function renderLogoDesignGallery() {
   }).join("");
 }
 
+
+/* PRODUCT PHOTOGRAPHY GALLERY */
+
+const productPhotographyCollections = [
+  {
+    id: "ekwy-okafor-fashion",
+    title: "Ekwy Okafor Fashion Photography",
+    images: [
+      "assets/img/projects/ekwy-okafor-1.jpg",
+      "assets/img/projects/ekwy-okafor-2.jpg",
+      "assets/img/projects/ekwy-okafor-3.jpg",
+      "assets/img/projects/ekwy-okafor-4.jpg",
+      "assets/img/projects/ekwy-okafor-5.jpg",
+      "assets/img/projects/ekwy-okafor-6.jpg"
+    ]
+  },
+  {
+    id: "cake-photography",
+    title: "Cake Photography",
+    images: [
+      "assets/img/projects/cake-photography-1.jpg",
+      "assets/img/projects/cake-photography-2.jpg",
+      "assets/img/projects/cake-photography-3.jpg",
+      "assets/img/projects/cake-photography-4.jpg"
+    ]
+  },
+  {
+    id: "trophy-beer",
+    title: "Trophy Beer",
+    images: [
+      "assets/img/projects/trophy-beer-1.jpg",
+      "assets/img/projects/trophy-beer-2.jpg",
+      "assets/img/projects/trophy-beer-3.jpg"
+    ]
+  },
+  {
+    id: "oraimo-wristwatch",
+    title: "Oraimo Wristwatch",
+    images: ["assets/img/projects/oraimo-wristwatch.jpg"]
+  },
+  {
+    id: "calabash",
+    title: "Calabash",
+    images: ["assets/img/projects/calabash.jpg"]
+  },
+  {
+    id: "nike-air-shoes",
+    title: "Nike Air Shoes",
+    images: ["assets/img/projects/nike-air-shoes.jpg"]
+  },
+  {
+    id: "retro-radio",
+    title: "Retro Radio",
+    images: ["assets/img/projects/retro-radio.jpg"]
+  },
+  {
+    id: "nigeria-globe",
+    title: "Nigeria Globe",
+    images: ["assets/img/projects/nigeria-globe.jpg"]
+  },
+  {
+    id: "ucom-gamepad",
+    title: "Ucom Gamepad",
+    images: ["assets/img/projects/ucom-gamepad.jpg"]
+  },
+  {
+    id: "lady-holding-cakes",
+    title: "Lady Holding Cakes",
+    images: ["assets/img/projects/lady-holding-cakes.jpg"]
+  },
+  {
+    id: "game-cards",
+    title: "Game Cards",
+    images: [
+      "assets/img/projects/game-cards-1.jpg",
+      "assets/img/projects/game-cards-2.jpg",
+      "assets/img/projects/game-cards-3.jpg"
+    ]
+  }
+];
+
+function renderProductPhotographyGallery() {
+  return productPhotographyCollections.map(collection => {
+    const lightboxGroup = `product-photography-${collection.id}`;
+    const [representativeImage, ...additionalImages] = collection.images;
+
+    return `
+      <article class="product-photo-card">
+        <div class="product-photo-image-wrap">
+          <img
+            class="product-photo-image"
+            src="${escapeHTML(representativeImage)}"
+            alt="${escapeHTML(collection.title)}"
+            data-lightbox-group="${lightboxGroup}"
+            loading="lazy"
+          >
+          ${additionalImages.map((image, index) => `
+            <img
+              class="product-photo-hidden-image"
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(collection.title)} image ${index + 2}"
+              data-lightbox-group="${lightboxGroup}"
+              loading="lazy"
+            >
+          `).join("")}
+        </div>
+        <div class="product-photo-caption">
+          <h3>${escapeHTML(collection.title)}</h3>
+          ${collection.images.length > 1
+            ? `<span>${collection.images.length} photographs</span>`
+            : ""}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
   
 /* PHOTO MANIPULATION DETAILS */
 
@@ -440,7 +557,7 @@ function renderPhotoManipulationDetails(project) {
             min="0"
             max="100"
             value="50"
-            aria-label="Compare original photograph and final artwork"
+            aria-label="Compare original photograph and final manipulation"
           >
         </div>
       </section>
@@ -493,6 +610,7 @@ function renderProjectSections(sections) {
         return `
           <figure class="project-section-item">
             <video
+              class="project-section-video"
               controls
               playsinline
               preload="metadata"
@@ -591,6 +709,9 @@ function renderProjectSections(sections) {
       if (selectedCategory === "logo-designs") {
         gallery.classList.add("logo-design-gallery");
         gallery.innerHTML = renderLogoDesignGallery();
+      } else if (selectedCategory === "product-photography") {
+        gallery.classList.add("product-photography-gallery");
+        gallery.innerHTML = renderProductPhotographyGallery();
       } else {
         const projects = shuffleProjectsForSession(
           data.projects.filter(project =>
@@ -960,7 +1081,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
+      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
     );
 
     if (!image) return;
