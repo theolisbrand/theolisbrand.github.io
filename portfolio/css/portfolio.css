@@ -1047,6 +1047,101 @@ body.lightbox-open {
 }
 
 
+/* ========================================
+   PRODUCT PHOTOGRAPHY GALLERY
+======================================== */
+
+#project-gallery.product-photography-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 36px 20px;
+  align-items: start;
+  padding-bottom: 100px;
+}
+
+.product-photo-card {
+  grid-column: span 4;
+  min-width: 0;
+  margin: 0;
+}
+
+.product-photo-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #080808;
+}
+
+.product-photo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.5s ease;
+}
+
+.product-photo-card:hover .product-photo-image {
+  transform: scale(1.025);
+}
+
+.product-photo-hidden-image {
+  display: none !important;
+}
+
+.product-photo-caption {
+  padding-top: 12px;
+}
+
+.product-photo-caption h3 {
+  margin: 0 0 3px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.product-photo-caption span {
+  display: block;
+  color: #648DE5;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .product-photo-card {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 600px) {
+  #project-gallery.product-photography-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+
+  .product-photo-card {
+    grid-column: span 1;
+  }
+
+  .product-photo-image-wrap {
+    aspect-ratio: 1 / 1.05;
+  }
+
+  .product-photo-caption {
+    padding-top: 8px;
+  }
+
+  .product-photo-caption h3 {
+    font-size: 12px;
+  }
+
+  .product-photo-caption span {
+    font-size: 10px;
+  }
+}
+
+
 
 /* ========================================
    PHOTO MANIPULATION PROJECTS
