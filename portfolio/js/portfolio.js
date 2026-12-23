@@ -1036,7 +1036,9 @@ detail.innerHTML = `
 
     const lightboxImage = lightbox.querySelector("img");
 
-    lightboxImage.src = image.currentSrc || image.src;
+    lightboxImage.src = image.getAttribute
+      ? (image.getAttribute("src") || image.src)
+      : image.src;
     lightboxImage.alt = image.alt || "Portfolio project image";
 
     const hasMultipleImages = galleryImages.length > 1;
