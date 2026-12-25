@@ -25,6 +25,167 @@ window.OLIS_PORTFOLIO = {
     ["Presentation Design", "presentation-designs"]
   ],
 
+  packagingDesign: [
+    {
+      id: "addmie-spice",
+      title: "Addmie — Spice Packaging",
+      featured: "assets/img/projects/packaging-design/addmie-spice-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/addmie-spice-front-design.jpeg", label: "Front design" }
+      ]
+    },
+    {
+      id: "arik-air-freshener",
+      title: "Arik Air — Air Freshener Concept",
+      featured: "assets/img/projects/packaging-design/arik-air-air-freshener-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/arik-air-air-freshener-front-design.jpg", label: "Front design" }
+      ]
+    },
+    {
+      id: "diet-coffee",
+      title: "Diet Coffee — Box and Sachet Packaging",
+      featured: "assets/img/projects/packaging-design/diet-coffee-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/diet-coffee-box-design.jpg", label: "Box design" },
+        { src: "assets/img/projects/packaging-design/diet-coffee-sachet-design.jpg", label: "Sachet design" }
+      ]
+    },
+    {
+      id: "first-bar",
+      title: "First Bar — Five Energy Bar Flavours",
+      featured: "assets/img/projects/packaging-design/first-bar-five-flavours-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/first-bar-cycling-design.jpg", label: "Cycling design" },
+        { src: "assets/img/projects/packaging-design/first-bar-dancing-design.jpg", label: "Dancing design" },
+        { src: "assets/img/projects/packaging-design/first-bar-mountain-climbing-design.jpg", label: "Mountain climbing design" },
+        { src: "assets/img/projects/packaging-design/first-bar-running-design.jpg", label: "Running design" },
+        { src: "assets/img/projects/packaging-design/first-bar-truck-driving-design.jpg", label: "Truck driving design" }
+      ]
+    },
+    {
+      id: "nai-geria",
+      title: "Nai-geria — Game Packaging",
+      featured: "assets/img/projects/packaging-design/nai-geria-game-packaging-mockup.jpg",
+      images: [
+        { src: "assets/img/projects/packaging-design/nai-geria-game-cover-design.jpg", label: "Cover design" }
+      ]
+    },
+    {
+      id: "gloreo",
+      title: "Gloreo — Cookie Packaging",
+      featured: "assets/img/projects/packaging-design/gloreo-cookie-packaging-mockup.jpg",
+      images: [
+        { src: "assets/img/projects/packaging-design/gloreo-green-cream-cookie-pack-design.jpg", label: "Green cream cookie pack design" }
+      ]
+    },
+    {
+      id: "innosin",
+      title: "Innosin — Condom Packaging",
+      featured: "assets/img/projects/packaging-design/innosin-three-variants-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/innosin-variant-01-design.jpg", label: "Variant 01 design" },
+        { src: "assets/img/projects/packaging-design/innosin-variant-02-design.jpg", label: "Variant 02 design" },
+        { src: "assets/img/projects/packaging-design/innosin-variant-03-design.jpg", label: "Variant 03 design" }
+      ]
+    },
+    {
+      id: "intersweet",
+      title: "Intersweet — Candy Packaging",
+      featured: "assets/img/projects/packaging-design/intersweet-candy-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/intersweet-candy-pack-design.jpg", label: "Pack design" }
+      ]
+    },
+    {
+      id: "mtntos",
+      title: "MTNTOS — Orange Mints",
+      featured: "assets/img/projects/packaging-design/mtntos-orange-mints-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/mtntos-orange-mints-front-design.jpg", label: "Front design" }
+      ]
+    },
+    {
+      id: "popstack",
+      title: "Popstack — Chocolate Ring Cereal",
+      featured: "assets/img/projects/packaging-design/popstack-cereal-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/popstack-chocolate-ring-cereal-front-design.jpg", label: "Front design" }
+      ]
+    },
+    {
+      id: "straddle-luxe-blush-bloom",
+      title: "Straddle Luxe — Blush & Bloom Liquid Soap",
+      featured: "assets/img/projects/packaging-design/straddle-luxe-blush-and-bloom-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/straddle-luxe-blush-and-bloom-front-design.png", label: "Front design" }
+      ]
+    },
+    {
+      id: "straddle-luxe-nature-fresh",
+      title: "Straddle Luxe — Nature Fresh Liquid Soap",
+      featured: "assets/img/projects/packaging-design/straddle-luxe-nature-fresh-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/straddle-luxe-nature-fresh-front-design.jpg", label: "Front design" },
+        { src: "assets/img/projects/packaging-design/straddle-luxe-nature-fresh-back-design.jpg", label: "Back design" }
+      ]
+    },
+    {
+      id: "straddle-luxe-liquid-soap-range",
+      title: "Straddle Luxe — Liquid Soap Range",
+      featured: "assets/img/projects/packaging-design/straddle-luxe-liquid-soap-range-mockup.jpeg",
+      images: []
+    },
+    {
+      id: "straddle-luxe-toilet-cleaner",
+      title: "Straddle Luxe — Toilet Cleaner",
+      featured: "assets/img/projects/packaging-design/straddle-luxe-toilet-cleaner-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/straddle-luxe-toilet-cleaner-front-design.jpg", label: "Front design" },
+        { src: "assets/img/projects/packaging-design/straddle-luxe-toilet-cleaner-back-design.jpg", label: "Back design" }
+      ]
+    },
+    {
+      id: "i-reimagines",
+      title: "I Reimagines — Can Packaging",
+      featured: "assets/img/projects/packaging-design/i-reimagines-can-range-mockup.jpg",
+      images: []
+    },
+    {
+      id: "moonagi",
+      title: "Moonagi — Yogurt Packaging",
+      featured: "assets/img/projects/packaging-design/moonagi-yogurt-packaging-mockup.jpeg",
+      images: [
+        { src: "assets/img/projects/packaging-design/moonagi-yogurt-front-design.jpeg", label: "Front design" }
+      ]
+    },
+    {
+      id: "zara-chocolate",
+      title: "Zara Chocolate — Popsicle Packaging",
+      featured: "assets/img/projects/packaging-design/zara-chocolate-popsicle-packaging-mockup.jpg",
+      images: [
+        { src: "assets/img/projects/packaging-design/zara-chocolate-popsicle-front-design.jpeg", label: "Front design" }
+      ]
+    },
+    {
+      id: "lagos-life",
+      title: "Lagos Life — Game Packaging",
+      featured: "assets/img/projects/packaging-design/lagos-life-game-mockup-01.jpg",
+      images: [
+        { src: "assets/img/projects/packaging-design/LL Image.jpg", label: "Cover artwork" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-front-design.jpg", label: "Front design" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-back-design.jpg", label: "Back design" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-spine-design.jpg", label: "Spine design" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-mockup-02.jpg", label: "Mockup 02" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-mockup-03.jpg", label: "Mockup 03" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-mockup-04.jpg", label: "Mockup 04" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-mockup-05.jpg", label: "Mockup 05" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-cover-concept-01.jpg", label: "Cover concept 01" },
+        { src: "assets/img/projects/packaging-design/lagos-life-game-cover-concept-02.jpg", label: "Cover concept 02" }
+      ]
+    }
+  ],
+
   motionDesign: {
     sections: [
       {

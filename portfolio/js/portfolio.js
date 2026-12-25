@@ -513,6 +513,51 @@ function renderProductPhotographyGallery() {
   }).join("");
 }
 
+/* PACKAGING DESIGN GALLERY */
+
+function renderPackagingDesignGallery() {
+  const projects = shuffleProjectsForSession(
+    data.packagingDesign,
+    "packaging-design"
+  );
+
+  return projects.map(project => {
+    const lightboxGroup = `packaging-design-${project.id}`;
+
+    return `
+      <article class="packaging-project-card">
+        <div class="packaging-project-featured">
+          <img
+            class="packaging-project-image"
+            src="${escapeHTML(project.featured)}"
+            alt="${escapeHTML(project.title)} packaging mockup"
+            data-lightbox-group="${lightboxGroup}"
+            loading="lazy"
+          >
+          <span class="packaging-project-featured-label">Packaging mockup</span>
+        </div>
+        ${project.images.length ? `
+          <div class="packaging-project-supporting">
+            ${project.images.map(image => `
+              <figure class="packaging-project-artwork">
+                <img
+                  class="packaging-project-image"
+                  src="${escapeHTML(image.src)}"
+                  alt="${escapeHTML(`${project.title} — ${image.label}`)}"
+                  data-lightbox-group="${lightboxGroup}"
+                  loading="lazy"
+                >
+                <figcaption>${escapeHTML(image.label)}</figcaption>
+              </figure>
+            `).join("")}
+          </div>
+        ` : ""}
+        <h2 class="packaging-project-title">${escapeHTML(project.title)}</h2>
+      </article>
+    `;
+  }).join("");
+}
+
 
 /* MOTION DESIGN GALLERY */
 
@@ -1024,6 +1069,10 @@ function renderProjectSections(sections) {
       } else if (selectedCategory === "product-photography") {
         gallery.classList.add("product-photography-gallery");
         gallery.innerHTML = renderProductPhotographyGallery();
+      } else if (selectedCategory === "packaging-design") {
+        gallery.classList.add("packaging-design-gallery");
+        description.textContent = "Packaging concepts, artwork and mockups by The OLIS Brand.";
+        gallery.innerHTML = renderPackagingDesignGallery();
       } else if (selectedCategory === "motion-design") {
         gallery.classList.add("motion-design-gallery");
         const selectedMotionSection = params.get("section");
@@ -1461,7 +1510,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img"
+      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img, .packaging-project-image"
     );
 
     if (!image) return;

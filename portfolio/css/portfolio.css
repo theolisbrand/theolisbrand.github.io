@@ -1175,6 +1175,87 @@ body.lightbox-open {
   font-size: 11px;
 }
 
+/* PACKAGING DESIGN GALLERY */
+
+#project-gallery.packaging-design-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(42px, 6vw, 84px) clamp(20px, 4vw, 56px);
+  padding-bottom: 100px;
+}
+
+.packaging-project-card {
+  min-width: 0;
+}
+
+.packaging-project-featured {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(100, 141, 229, 0.2);
+  background: #080808;
+}
+
+.packaging-project-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.4s ease;
+}
+
+.packaging-project-featured:hover .packaging-project-image,
+.packaging-project-artwork:hover .packaging-project-image {
+  transform: scale(1.025);
+}
+
+.packaging-project-featured-label {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 5px 9px;
+  background: rgba(0, 0, 0, 0.78);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 10px;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+.packaging-project-supporting {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 9px;
+}
+
+.packaging-project-artwork {
+  min-width: 0;
+  margin: 0;
+}
+
+.packaging-project-artwork .packaging-project-image {
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #080808;
+}
+
+.packaging-project-artwork figcaption {
+  padding-top: 5px;
+  color: #aaa;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.packaging-project-title {
+  margin: 14px 0 0;
+  color: #fff;
+  font-size: clamp(15px, 1.6vw, 19px);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 @media (max-width: 900px) {
   .product-photo-card {
     grid-column: span 6;
@@ -1185,6 +1266,11 @@ body.lightbox-open {
   #project-gallery.product-photography-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px 12px;
+  }
+
+  #project-gallery.packaging-design-gallery {
+    grid-template-columns: 1fr;
+    gap: 44px;
   }
 
   .product-photo-card {
@@ -1201,6 +1287,14 @@ body.lightbox-open {
 
   .product-photo-caption h3 {
     font-size: 12px;
+  }
+
+  .packaging-project-supporting {
+    gap: 7px;
+  }
+
+  .packaging-project-artwork figcaption {
+    font-size: 9px;
   }
 
   .product-photo-caption span {
