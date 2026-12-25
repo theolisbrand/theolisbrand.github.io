@@ -516,6 +516,63 @@ footer {
   height: auto;
   object-fit: contain;
   cursor: default;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.portfolio-lightbox-media {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(92vw, 1200px);
+  height: min(88vh, 900px);
+}
+
+.portfolio-lightbox-media.is-ready img {
+  opacity: 1;
+}
+
+.portfolio-lightbox-spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 34px;
+  height: 34px;
+  border: 2px solid rgba(255,255,255,0.25);
+  border-top-color: #648DE5;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.portfolio-lightbox-media.is-loading .portfolio-lightbox-spinner {
+  opacity: 1;
+  animation: portfolio-lightbox-spin 0.8s linear infinite;
+}
+
+.portfolio-lightbox-error {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 40px);
+  color: rgba(255,255,255,0.75);
+  font-size: 14px;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.portfolio-lightbox-media.has-error .portfolio-lightbox-error {
+  display: block;
+}
+
+@keyframes portfolio-lightbox-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
 }
 
 .portfolio-lightbox-close {
@@ -557,6 +614,11 @@ body.lightbox-open {
   .portfolio-lightbox img {
     max-width: 95vw;
     max-height: 82vh;
+  }
+
+  .portfolio-lightbox-media {
+    width: 95vw;
+    height: 82vh;
   }
 
   .portfolio-lightbox-close {
@@ -766,6 +828,11 @@ body.lightbox-open {
   .portfolio-lightbox img {
     max-width: 88vw;
     max-height: 76vh;
+  }
+
+  .portfolio-lightbox-media {
+    width: 88vw;
+    height: 76vh;
   }
 }
 
