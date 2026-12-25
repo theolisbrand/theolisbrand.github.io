@@ -1218,6 +1218,75 @@ body.lightbox-open {
   padding-bottom: 90px;
 }
 
+.motion-design-landing-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+.motion-category-card {
+  grid-column: span 4;
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(100, 141, 229, 0.2);
+  background: #080808;
+  color: #fff;
+  text-decoration: none;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.motion-category-card:nth-child(4) {
+  grid-column: 3 / span 4;
+}
+
+.motion-category-card:nth-child(5) {
+  grid-column: 7 / span 4;
+}
+
+.motion-category-card:hover {
+  border-color: #648DE5;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.motion-category-cover {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #080808;
+}
+
+.motion-category-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.motion-category-card:hover .motion-category-cover img {
+  transform: scale(1.035);
+}
+
+.motion-category-title {
+  display: block;
+  padding: 16px 18px 18px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.motion-design-section-page {
+  padding-top: 8px;
+}
+
+.motion-design-section-page .motion-gallery-grid,
+.motion-design-section-page .motion-event-client {
+  padding-bottom: 70px;
+}
+
 .motion-design-section {
   margin-bottom: 86px;
 }
@@ -1528,6 +1597,15 @@ body.motion-viewer-open {
 }
 
 @media (max-width: 900px) {
+  .motion-category-card {
+    grid-column: span 6;
+  }
+
+  .motion-category-card:nth-child(4),
+  .motion-category-card:nth-child(5) {
+    grid-column: auto;
+  }
+
   .motion-entry,
   .motion-logo-entry,
   .motion-event-grid .motion-entry {
@@ -1555,6 +1633,20 @@ body.motion-viewer-open {
 
   .motion-gallery-grid {
     gap: 25px 12px;
+  }
+
+  .motion-design-landing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+
+  .motion-category-card {
+    grid-column: span 1;
+  }
+
+  .motion-category-title {
+    padding: 10px 11px 12px;
+    font-size: 12px;
   }
 
   .motion-entry,
