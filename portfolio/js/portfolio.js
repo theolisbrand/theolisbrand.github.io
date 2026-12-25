@@ -945,6 +945,7 @@ detail.innerHTML = `
   let galleryImages = [];
   let currentIndex = 0;
   let touchStartX = 0;
+  let imageRequestId = 0;
 
   function createLightbox() {
     if (lightbox) return;
@@ -962,7 +963,13 @@ detail.innerHTML = `
         &#8249;
       </button>
 
-      <img src="" alt="">
+      <div class="portfolio-lightbox-media">
+        <div class="portfolio-lightbox-spinner" aria-hidden="true"></div>
+        <div class="portfolio-lightbox-error" role="status">
+          This image could not be loaded.
+        </div>
+        <img src="" alt="">
+      </div>
 
       <button class="portfolio-lightbox-nav portfolio-lightbox-next"
         aria-label="Next image">
@@ -1034,12 +1041,34 @@ detail.innerHTML = `
     const image = galleryImages[currentIndex];
     if (!image) return;
 
-    const lightboxImage = lightbox.querySelector("img");
-
-    lightboxImage.src = image.getAttribute
+    const media = lightbox.querySelector(".portfolio-lightbox-media");
+    const lightboxImage = media.querySelector("img");
+    const requestId = ++imageRequestId;
+    const source = image.getAttribute
       ? (image.getAttribute("src") || image.src)
       : image.src;
+    media.classList.remove("is-ready", "has-error");
+    media.classList.add("is-loading");
     lightboxImage.alt = image.alt || "Portfolio project image";
+
+    const requestedImage = new Image();
+    requestedImage.onload = function() {
+      if (requestId !== imageRequestId) return;
+
+      lightboxImage.src = source;
+      requestAnimationFrame(() => {
+        if (requestId !== imageRequestId) return;
+        media.classList.remove("is-loading");
+        media.classList.add("is-ready");
+      });
+    };
+    requestedImage.onerror = function() {
+      if (requestId !== imageRequestId) return;
+
+      media.classList.remove("is-loading");
+      media.classList.add("has-error");
+    };
+    requestedImage.src = source;
 
     const hasMultipleImages = galleryImages.length > 1;
 
@@ -1077,6 +1106,9 @@ detail.innerHTML = `
   function closeLightbox() {
     if (!lightbox) return;
 
+    imageRequestId++;
+    lightbox.querySelector(".portfolio-lightbox-media")
+      .classList.remove("is-loading");
     lightbox.classList.remove("is-open");
     document.body.classList.remove("lightbox-open");
   }
