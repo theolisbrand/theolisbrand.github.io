@@ -25,6 +25,234 @@ window.OLIS_PORTFOLIO = {
     ["Presentation Design", "presentation-designs"]
   ],
 
+  motionDesign: {
+    sections: [
+      {
+        id: "motion-ads",
+        title: "Motion Ads",
+        entries: [
+          {
+            id: "food-delivery-advertisement",
+            title: "Food Delivery Brand Advertisement",
+            note: "Script written by The OLIS Brand",
+            type: "youtube",
+            videoId: "TQxlPADCqx4"
+          },
+          {
+            id: "microvest-davido-advertisement",
+            title: "Microvest x Davido Concert Advertisement",
+            type: "youtube",
+            videoId: "mCxsjgAejzY"
+          },
+          {
+            id: "microvest-app-explainer",
+            title: "Microvest App Explainer",
+            type: "youtube",
+            videoId: "75xT1zHqoks"
+          }
+        ]
+      },
+      {
+        id: "animated-logos",
+        title: "Animated Logos",
+        entries: [
+          {
+            id: "logo-9mileon",
+            title: "9Mileon",
+            type: "image",
+            src: "assets/img/projects/9-mileon-logo-animation.webp"
+          },
+          {
+            id: "logo-afam-anyika",
+            title: "Afam Anyika",
+            type: "image",
+            src: "assets/img/projects/afam-anyika-logo-animation.webp"
+          },
+          {
+            id: "logo-canaan-valley",
+            title: "Canaan Valley",
+            type: "image",
+            src: "assets/img/projects/canaan-valley-logo-animation.webp"
+          },
+          {
+            id: "logo-chisco",
+            title: "Chisco",
+            type: "image",
+            src: "assets/img/projects/chisco-logo-animation.webp"
+          },
+          {
+            id: "logo-co-ignite",
+            title: "Co-ignite",
+            type: "image",
+            src: "assets/img/projects/co-ignite-logo-animation.webp"
+          },
+          {
+            id: "logo-d-light-ed",
+            title: "D'Light Ed",
+            type: "image-variants",
+            images: [
+              "assets/img/projects/d-light-ed-logo-animation-blue.webp",
+              "assets/img/projects/d-light-ed-logo-animation-white.webp"
+            ]
+          },
+          {
+            id: "logo-elora-effect",
+            title: "Elora Effect",
+            type: "image",
+            src: "assets/img/projects/motion-design/animated-logos/elora-effect-logo-animation.webp"
+          },
+          {
+            id: "logo-illuminate",
+            title: "Illuminate",
+            type: "image",
+            src: "assets/img/projects/motion-design/animated-logos/illuminate-logo-animation.webp"
+          },
+          {
+            id: "logo-microvest",
+            title: "Microvest",
+            type: "image",
+            src: "assets/img/projects/motion-design/animated-logos/microvest-logo-animation.webp"
+          },
+          {
+            id: "logo-pelora",
+            title: "Pelora",
+            type: "image",
+            src: "assets/img/projects/pelora-logo-animation.webp"
+          },
+          {
+            id: "logo-siluxe",
+            title: "Siluxe",
+            type: "image-variants",
+            images: [
+              "assets/img/projects/siluxe-logo-animation.webp",
+              "assets/img/projects/siluxe-logo-colours.webp"
+            ]
+          },
+          {
+            id: "logo-the-olis-brand",
+            title: "The OLIS Brand",
+            type: "image",
+            src: "assets/img/projects/the-olis-brand-logo-animation.webp"
+          },
+          {
+            id: "logo-unlock-naija",
+            title: "Unlock Naija",
+            type: "image",
+            src: "assets/img/projects/motion-design/animated-logos/unlock-naija-logo-animation.webp"
+          }
+        ]
+      },
+      {
+        id: "brand-reveals",
+        title: "Brand Reveals",
+        entries: [
+          {
+            id: "record-breakers-brand-reveal",
+            title: "Record Breakers",
+            type: "image",
+            src: "assets/img/projects/motion-design/brand-reveals/record-breakers-brand-reveal.webp"
+          },
+          {
+            id: "raise-a-glass-brand-reveal",
+            title: "Raise A Glass",
+            type: "youtube",
+            videoId: "jWQnqoX-qKE"
+          },
+          {
+            id: "the-olis-brand-reveal",
+            title: "The OLIS Brand",
+            type: "youtube",
+            videoId: "WpxMPfObDo0"
+          }
+        ]
+      },
+      {
+        id: "social-broadcast",
+        title: "Social & Broadcast Intros/Outros",
+        entries: [
+          {
+            id: "personal-content-outro",
+            title: "Personal Content Outro",
+            type: "image",
+            src: "assets/img/projects/motion-design/social-broadcast/personal-content-outro.webp"
+          },
+          {
+            id: "news-announcement-intro",
+            title: "News & Announcement Intro",
+            type: "image",
+            src: "assets/img/projects/motion-design/social-broadcast/news-announcement-intro.webp"
+          },
+          {
+            id: "raise-a-glass-podcast-intro",
+            title: "Raise A Glass Podcast Intro",
+            type: "image",
+            src: "assets/img/projects/motion-design/social-broadcast/raise-a-glass-podcast-intro.webp"
+          },
+          {
+            id: "raise-a-glass-social-shorts-outro",
+            title: "Raise A Glass Social Content Outro",
+            type: "image",
+            src: "assets/img/projects/motion-design/social-broadcast/raise-a-glass-social-shorts-outro.webp"
+          }
+        ]
+      }
+    ],
+    eventScreenGraphics: {
+      id: "event-screen-motion-graphics",
+      title: "Event Screen Motion Graphics",
+      clients: [
+        {
+          id: "dgathering",
+          title: "D'Gathering",
+          collections: [
+            {
+              id: "dgathering-now-performing",
+              title: "Now Performing",
+              media: [
+                { type: "youtube", videoId: "MakT8G2K21c", title: "Now Performing 1" },
+                { type: "youtube", videoId: "oB31A-KsNf8", title: "Now Performing 2" },
+                { type: "youtube", videoId: "0So9Ogb8in4", title: "Now Performing 3" },
+                { type: "youtube", videoId: "xbAwTjDjvSs", title: "Now Performing 4" },
+                { type: "youtube", videoId: "e2PGs1KbXHE", title: "Now Performing 5" }
+              ]
+            },
+            {
+              id: "dgathering-performing-live",
+              title: "Performing Live",
+              media: [
+                {
+                  type: "image",
+                  src: "assets/img/projects/event-screen-graphics/dgathering/performing-live-01.webp",
+                  title: "Performing Live 01"
+                },
+                {
+                  type: "image",
+                  src: "assets/img/projects/event-screen-graphics/dgathering/performing-live-02.webp",
+                  title: "Performing Live 02"
+                },
+                {
+                  type: "image",
+                  src: "assets/img/projects/event-screen-graphics/dgathering/performing-live-03.webp",
+                  title: "Performing Live 03"
+                },
+                {
+                  type: "image",
+                  src: "assets/img/projects/event-screen-graphics/dgathering/performing-live-04.webp",
+                  title: "Performing Live 04"
+                },
+                {
+                  type: "image",
+                  src: "assets/img/projects/event-screen-graphics/dgathering/performing-live-05.webp",
+                  title: "Performing Live 05"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+
 projects: [
   
 {

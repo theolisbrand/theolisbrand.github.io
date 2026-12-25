@@ -1209,6 +1209,426 @@ body.lightbox-open {
 }
 
 
+/* ========================================
+   MOTION DESIGN GALLERY
+======================================== */
+
+#project-gallery.motion-design-gallery {
+  display: block;
+  padding-bottom: 90px;
+}
+
+.motion-design-section {
+  margin-bottom: 86px;
+}
+
+.motion-section-heading {
+  margin-bottom: 27px;
+}
+
+.motion-section-heading .eyebrow {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+
+.motion-section-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(24px, 3.2vw, 36px);
+  font-weight: 500;
+}
+
+.motion-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 34px 20px;
+  align-items: start;
+}
+
+.motion-entry {
+  grid-column: span 4;
+  display: block;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  text-align: left;
+}
+
+button.motion-entry {
+  width: 100%;
+  cursor: pointer;
+}
+
+.motion-viewer-card:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.motion-viewer-card:focus-visible {
+  outline: 2px solid #648DE5;
+  outline-offset: 4px;
+}
+
+.motion-entry-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #080808;
+}
+
+.motion-entry-visual > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.motion-logo-entry {
+  grid-column: span 3;
+}
+
+.motion-logo-visual {
+  aspect-ratio: 1.45 / 1;
+  overflow: visible;
+  background: transparent;
+}
+
+.motion-logo-visual > img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.motion-logo-variants {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
+  justify-items: center;
+  min-height: 180px;
+}
+
+.motion-logo-variants img {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.motion-entry-title {
+  display: block;
+  margin: 12px 0 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.motion-entry-type {
+  display: block;
+  margin-top: 3px;
+  color: #648DE5;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.motion-entry-note {
+  display: block;
+  margin-top: 3px;
+  color: #999;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.motion-viewer-card .motion-entry-visual > img {
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.motion-viewer-card:hover .motion-entry-visual > img {
+  transform: scale(1.025);
+}
+
+.motion-play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255,255,255,0.75);
+  border-radius: 50%;
+  background: rgba(1,45,90,0.88);
+  color: #fff;
+  font-size: 15px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.motion-media-count {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  padding: 5px 9px;
+  border: 1px solid rgba(100,141,229,0.65);
+  background: rgba(1,45,90,0.92);
+  color: #fff;
+  font-size: 10px;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+.motion-event-client {
+  margin-top: 40px;
+}
+
+.motion-event-client > h3 {
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.motion-event-grid .motion-entry {
+  grid-column: span 6;
+}
+
+.motion-viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 85px;
+  background: rgba(0,0,0,0.96);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.motion-viewer.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.motion-viewer-open {
+  overflow: hidden;
+}
+
+.motion-viewer-main {
+  width: min(100%, 1280px);
+  min-width: 0;
+}
+
+.motion-viewer-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 76vh;
+  background: #080808;
+}
+
+.motion-viewer-media > img,
+.motion-viewer-media > iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 76vh;
+  border: 0;
+  object-fit: contain;
+}
+
+.motion-viewer-media > iframe {
+  aspect-ratio: 16 / 9;
+}
+
+.motion-viewer-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding-top: 15px;
+}
+
+.motion-viewer-title {
+  margin: 0;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.motion-viewer-counter {
+  color: #648DE5;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.motion-viewer-close,
+.motion-viewer-nav {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,0.55);
+  border-radius: 50%;
+  background: rgba(1,45,90,0.92);
+  color: #fff;
+  cursor: pointer;
+}
+
+.motion-viewer-close {
+  top: 22px;
+  right: 25px;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  font-size: 27px;
+}
+
+.motion-viewer-nav {
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 30px;
+  transform: translateY(-50%);
+}
+
+.motion-viewer-nav:hover,
+.motion-viewer-close:hover {
+  background: #648DE5;
+  color: #000;
+}
+
+.motion-viewer-prev {
+  left: 24px;
+}
+
+.motion-viewer-next {
+  right: 24px;
+}
+
+.motion-viewer-nav[hidden],
+.motion-viewer-counter[hidden] {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .motion-entry,
+  .motion-logo-entry,
+  .motion-event-grid .motion-entry {
+    grid-column: span 6;
+  }
+
+  .motion-viewer {
+    padding-right: 68px;
+    padding-left: 68px;
+  }
+}
+
+@media (max-width: 600px) {
+  #project-gallery.motion-design-gallery {
+    padding-bottom: 55px;
+  }
+
+  .motion-design-section {
+    margin-bottom: 58px;
+  }
+
+  .motion-section-heading {
+    margin-bottom: 19px;
+  }
+
+  .motion-gallery-grid {
+    gap: 25px 12px;
+  }
+
+  .motion-entry,
+  .motion-logo-entry,
+  .motion-event-grid .motion-entry {
+    grid-column: span 6;
+  }
+
+  .motion-logo-variants {
+    min-height: 130px;
+    gap: 6px;
+  }
+
+  .motion-logo-variants img {
+    max-height: 130px;
+  }
+
+  .motion-entry-title {
+    margin-top: 8px;
+    font-size: 12px;
+  }
+
+  .motion-event-client {
+    margin-top: 28px;
+  }
+
+  .motion-viewer {
+    padding: 60px 12px 74px;
+  }
+
+  .motion-viewer-main {
+    width: 100%;
+  }
+
+  .motion-viewer-media {
+    max-height: 70vh;
+  }
+
+  .motion-viewer-media > img,
+  .motion-viewer-media > iframe {
+    max-height: 70vh;
+  }
+
+  .motion-viewer-close {
+    top: 10px;
+    right: 12px;
+  }
+
+  .motion-viewer-nav {
+    top: auto;
+    bottom: 12px;
+    width: 42px;
+    height: 42px;
+    transform: none;
+  }
+
+  .motion-viewer-prev {
+    left: calc(50% - 52px);
+  }
+
+  .motion-viewer-next {
+    right: calc(50% - 52px);
+  }
+
+  .motion-viewer-caption {
+    padding-top: 10px;
+  }
+
+  .motion-viewer-title {
+    font-size: 13px;
+  }
+}
+
+
 
 /* ========================================
    PHOTO MANIPULATION PROJECTS

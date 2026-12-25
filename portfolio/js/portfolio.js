@@ -513,6 +513,287 @@ function renderProductPhotographyGallery() {
   }).join("");
 }
 
+
+/* MOTION DESIGN GALLERY */
+
+const motionViewerCollections = new Map();
+let motionViewer = null;
+let motionViewerMedia = [];
+let motionViewerIndex = 0;
+let motionViewerTouchStartX = 0;
+
+function renderMotionViewerCard(id, title, media, note = "") {
+  motionViewerCollections.set(id, { title, media });
+
+  const firstItem = media[0];
+  const previewSrc = firstItem.type === "youtube"
+    ? `https://img.youtube.com/vi/${encodeURIComponent(firstItem.videoId)}/hqdefault.jpg`
+    : firstItem.src;
+  const count = media.length > 1
+    ? `<span class="motion-media-count">${media.length} items</span>`
+    : "";
+
+  return `
+    <button
+      class="motion-entry motion-viewer-card"
+      type="button"
+      data-motion-viewer="${escapeHTML(id)}"
+      aria-label="Open ${escapeHTML(title)} collection"
+    >
+      <span class="motion-entry-visual">
+        <img
+          src="${escapeHTML(previewSrc)}"
+          alt=""
+          loading="lazy"
+        >
+        ${firstItem.type === "youtube"
+          ? '<span class="motion-play-icon" aria-hidden="true">▶</span>'
+          : ""}
+        ${count}
+      </span>
+      <span class="motion-entry-title">${escapeHTML(title)}</span>
+      ${note ? `<span class="motion-entry-note">${escapeHTML(note)}</span>` : ""}
+    </button>
+  `;
+}
+
+function renderMotionEntry(entry, sectionId) {
+  if (entry.type === "youtube") {
+    return renderMotionViewerCard(entry.id, entry.title, [{
+      type: "youtube",
+      videoId: entry.videoId,
+      title: entry.title
+    }], entry.note);
+  }
+
+  if (entry.type === "image-variants") {
+    return `
+      <article class="motion-entry motion-logo-entry">
+        <div class="motion-logo-variants">
+          ${entry.images.map((src, index) => `
+            <img
+              src="${escapeHTML(src)}"
+              alt="${escapeHTML(entry.title)} animation ${index + 1}"
+              loading="lazy"
+            >
+          `).join("")}
+        </div>
+        <h3 class="motion-entry-title">${escapeHTML(entry.title)}</h3>
+      </article>
+    `;
+  }
+
+  const isLogo = sectionId === "animated-logos";
+  const isBrandReveal = sectionId === "brand-reveals";
+
+  return `
+    <article class="motion-entry ${isLogo ? "motion-logo-entry" : ""}">
+      <div class="motion-entry-visual ${isLogo ? "motion-logo-visual" : ""}">
+        <img
+          src="${escapeHTML(entry.src)}"
+          alt="${escapeHTML(entry.title)}"
+          loading="lazy"
+        >
+      </div>
+      <h3 class="motion-entry-title">
+        ${escapeHTML(entry.title)}
+        ${isBrandReveal ? '<span class="motion-entry-type">Animated reveal</span>' : ""}
+      </h3>
+    </article>
+  `;
+}
+
+function renderMotionDesignGallery() {
+  const sections = data.motionDesign.sections.map(section => {
+    const entries = shuffleProjectsForSession(
+      section.entries,
+      `motion-design-${section.id}`
+    );
+
+    return `
+      <section class="motion-design-section" aria-labelledby="motion-${escapeHTML(section.id)}-heading">
+        <div class="motion-section-heading">
+          <span class="eyebrow">MOTION DESIGN</span>
+          <h2 id="motion-${escapeHTML(section.id)}-heading">${escapeHTML(section.title)}</h2>
+        </div>
+        <div class="motion-gallery-grid ${section.id === "animated-logos" ? "motion-logo-grid" : ""}">
+          ${entries.map(entry => renderMotionEntry(entry, section.id)).join("")}
+        </div>
+      </section>
+    `;
+  }).join("");
+
+  const eventSection = data.motionDesign.eventScreenGraphics;
+  const clients = shuffleProjectsForSession(
+    eventSection.clients,
+    `motion-design-${eventSection.id}-clients`
+  );
+
+  const eventClients = clients.map(client => {
+    const collections = shuffleProjectsForSession(
+      client.collections,
+      `motion-design-${eventSection.id}-${client.id}-collections`
+    );
+
+    return `
+      <section class="motion-event-client" aria-labelledby="motion-client-${escapeHTML(client.id)}">
+        <h3 id="motion-client-${escapeHTML(client.id)}">${escapeHTML(client.title)}</h3>
+        <div class="motion-gallery-grid motion-event-grid">
+          ${collections.map(collection =>
+            renderMotionViewerCard(
+              collection.id,
+              collection.title,
+              collection.media
+            )
+          ).join("")}
+        </div>
+      </section>
+    `;
+  }).join("");
+
+  return `
+    <div class="motion-design-content">
+      ${sections}
+      <section class="motion-design-section" aria-labelledby="motion-event-screen-heading">
+        <div class="motion-section-heading">
+          <span class="eyebrow">MOTION DESIGN</span>
+          <h2 id="motion-event-screen-heading">${escapeHTML(eventSection.title)}</h2>
+        </div>
+        ${eventClients}
+      </section>
+    </div>
+  `;
+}
+
+function createMotionViewer() {
+  if (motionViewer) return;
+
+  motionViewer = document.createElement("div");
+  motionViewer.className = "motion-viewer";
+  motionViewer.setAttribute("role", "dialog");
+  motionViewer.setAttribute("aria-modal", "true");
+  motionViewer.setAttribute("aria-label", "Motion Design media viewer");
+  motionViewer.innerHTML = `
+    <button class="motion-viewer-close" type="button" aria-label="Close media viewer">&times;</button>
+    <button class="motion-viewer-nav motion-viewer-prev" type="button" aria-label="Previous item">&#8249;</button>
+    <div class="motion-viewer-main">
+      <div class="motion-viewer-media"></div>
+      <div class="motion-viewer-caption">
+        <h2 class="motion-viewer-title"></h2>
+        <span class="motion-viewer-counter"></span>
+      </div>
+    </div>
+    <button class="motion-viewer-nav motion-viewer-next" type="button" aria-label="Next item">&#8250;</button>
+  `;
+
+  document.body.appendChild(motionViewer);
+  motionViewer.querySelector(".motion-viewer-close")
+    .addEventListener("click", closeMotionViewer);
+  motionViewer.querySelector(".motion-viewer-prev")
+    .addEventListener("click", showPreviousMotionItem);
+  motionViewer.querySelector(".motion-viewer-next")
+    .addEventListener("click", showNextMotionItem);
+  motionViewer.addEventListener("click", event => {
+    if (event.target === motionViewer) closeMotionViewer();
+  });
+  motionViewer.addEventListener("touchstart", event => {
+    motionViewerTouchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+  motionViewer.addEventListener("touchend", event => {
+    const difference = event.changedTouches[0].screenX - motionViewerTouchStartX;
+    if (Math.abs(difference) < 50 || motionViewerMedia.length < 2) return;
+
+    if (difference < 0) {
+      showNextMotionItem();
+    } else {
+      showPreviousMotionItem();
+    }
+  }, { passive: true });
+}
+
+function renderMotionViewerItem() {
+  const item = motionViewerMedia[motionViewerIndex];
+  if (!item) return;
+
+  const mediaContainer = motionViewer.querySelector(".motion-viewer-media");
+  if (item.type === "youtube") {
+    mediaContainer.innerHTML = `
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.videoId)}"
+        title="${escapeHTML(item.title || "Motion Design video")}"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    `;
+  } else {
+    mediaContainer.innerHTML = `
+      <img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.title || "Animated motion graphic")}">
+    `;
+  }
+
+  const hasMultiple = motionViewerMedia.length > 1;
+  motionViewer.querySelector(".motion-viewer-title").textContent =
+    item.title || motionViewer.dataset.collectionTitle;
+  const counter = motionViewer.querySelector(".motion-viewer-counter");
+  counter.textContent = hasMultiple
+    ? `${motionViewerIndex + 1} of ${motionViewerMedia.length}`
+    : "";
+  counter.hidden = !hasMultiple;
+  motionViewer.querySelector(".motion-viewer-prev").hidden = !hasMultiple;
+  motionViewer.querySelector(".motion-viewer-next").hidden = !hasMultiple;
+}
+
+function openMotionViewer(id) {
+  const collection = motionViewerCollections.get(id);
+  if (!collection || !collection.media.length) return;
+
+  createMotionViewer();
+  motionViewerMedia = collection.media;
+  motionViewerIndex = 0;
+  motionViewer.dataset.collectionTitle = collection.title;
+  renderMotionViewerItem();
+  motionViewer.classList.add("is-open");
+  document.body.classList.add("motion-viewer-open");
+  motionViewer.querySelector(".motion-viewer-close").focus();
+}
+
+function moveMotionViewer(direction) {
+  if (motionViewerMedia.length < 2) return;
+
+  motionViewerIndex =
+    (motionViewerIndex + direction + motionViewerMedia.length) % motionViewerMedia.length;
+  renderMotionViewerItem();
+}
+
+function showNextMotionItem() {
+  moveMotionViewer(1);
+}
+
+function showPreviousMotionItem() {
+  moveMotionViewer(-1);
+}
+
+function closeMotionViewer() {
+  if (!motionViewer) return;
+
+  motionViewer.classList.remove("is-open");
+  motionViewer.querySelector(".motion-viewer-media").replaceChildren();
+  document.body.classList.remove("motion-viewer-open");
+}
+
+document.addEventListener("click", event => {
+  const trigger = event.target.closest("[data-motion-viewer]");
+  if (trigger) openMotionViewer(trigger.dataset.motionViewer);
+});
+
+document.addEventListener("keydown", event => {
+  if (!motionViewer || !motionViewer.classList.contains("is-open")) return;
+  if (event.key === "Escape") closeMotionViewer();
+  if (event.key === "ArrowRight") showNextMotionItem();
+  if (event.key === "ArrowLeft") showPreviousMotionItem();
+});
+
   
 /* PHOTO MANIPULATION DETAILS */
 
@@ -712,6 +993,9 @@ function renderProjectSections(sections) {
       } else if (selectedCategory === "product-photography") {
         gallery.classList.add("product-photography-gallery");
         gallery.innerHTML = renderProductPhotographyGallery();
+      } else if (selectedCategory === "motion-design") {
+        gallery.classList.add("motion-design-gallery");
+        gallery.innerHTML = renderMotionDesignGallery();
       } else {
         const projects = shuffleProjectsForSession(
           data.projects.filter(project =>
