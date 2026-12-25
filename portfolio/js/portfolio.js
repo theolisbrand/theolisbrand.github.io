@@ -1461,7 +1461,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image"
+      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img"
     );
 
     if (!image) return;
