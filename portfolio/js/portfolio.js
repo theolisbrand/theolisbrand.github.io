@@ -516,6 +516,34 @@ function renderProductPhotographyGallery() {
 
 /* MOTION DESIGN GALLERY */
 
+const motionDesignCategories = [
+  {
+    id: "motion-ads",
+    title: "Motion Ads",
+    cover: "assets/img/projects/motion-design/category-covers/motion-ads-cover.jpeg"
+  },
+  {
+    id: "animated-logos",
+    title: "Animated Logos",
+    cover: "assets/img/projects/motion-design/category-covers/animated-logos-cover.jpeg"
+  },
+  {
+    id: "brand-reveals",
+    title: "Brand Reveals",
+    cover: "assets/img/projects/motion-design/category-covers/brand-reveals-cover.jpeg"
+  },
+  {
+    id: "social-broadcast",
+    title: "Social & Broadcast Intros/Outros",
+    cover: "assets/img/projects/motion-design/category-covers/social-broadcast-cover.jpeg"
+  },
+  {
+    id: "event-screen-graphics",
+    title: "Event Screen Motion Graphics",
+    cover: "assets/img/projects/motion-design/category-covers/event-screen-graphics-cover.jpeg"
+  }
+];
+
 const motionViewerCollections = new Map();
 let motionViewer = null;
 let motionViewerMedia = [];
@@ -603,64 +631,66 @@ function renderMotionEntry(entry, sectionId) {
   `;
 }
 
-function renderMotionDesignGallery() {
-  const sections = data.motionDesign.sections.map(section => {
-    const entries = shuffleProjectsForSession(
-      section.entries,
-      `motion-design-${section.id}`
+function renderMotionDesignGallery(sectionId) {
+  if (!sectionId) {
+    return `
+      <div class="motion-design-landing-grid">
+        ${motionDesignCategories.map(category => `
+          <a
+            class="motion-category-card"
+            href="projects.html?category=motion-design&section=${encodeURIComponent(category.id)}"
+          >
+            <span class="motion-category-cover">
+              <img src="${escapeHTML(category.cover)}" alt="" loading="lazy">
+            </span>
+            <span class="motion-category-title">${escapeHTML(category.title)}</span>
+          </a>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  if (sectionId === "event-screen-graphics") {
+    const eventSection = data.motionDesign.eventScreenGraphics;
+    const clients = shuffleProjectsForSession(
+      eventSection.clients,
+      `motion-design-${eventSection.id}-clients`
     );
 
-    return `
-      <section class="motion-design-section" aria-labelledby="motion-${escapeHTML(section.id)}-heading">
-        <div class="motion-section-heading">
-          <span class="eyebrow">MOTION DESIGN</span>
-          <h2 id="motion-${escapeHTML(section.id)}-heading">${escapeHTML(section.title)}</h2>
-        </div>
-        <div class="motion-gallery-grid ${section.id === "animated-logos" ? "motion-logo-grid" : ""}">
-          ${entries.map(entry => renderMotionEntry(entry, section.id)).join("")}
-        </div>
-      </section>
-    `;
-  }).join("");
+    return clients.map(client => {
+      const collections = shuffleProjectsForSession(
+        client.collections,
+        `motion-design-${eventSection.id}-${client.id}-collections`
+      );
 
-  const eventSection = data.motionDesign.eventScreenGraphics;
-  const clients = shuffleProjectsForSession(
-    eventSection.clients,
-    `motion-design-${eventSection.id}-clients`
+      return `
+        <section class="motion-event-client" aria-labelledby="motion-client-${escapeHTML(client.id)}">
+          <h2 id="motion-client-${escapeHTML(client.id)}">${escapeHTML(client.title)}</h2>
+          <div class="motion-gallery-grid motion-event-grid">
+            ${collections.map(collection =>
+              renderMotionViewerCard(
+                collection.id,
+                `${client.title} — ${collection.title}`,
+                collection.media
+              )
+            ).join("")}
+          </div>
+        </section>
+      `;
+    }).join("");
+  }
+
+  const section = data.motionDesign.sections.find(item => item.id === sectionId);
+  if (!section) return "";
+
+  const entries = shuffleProjectsForSession(
+    section.entries,
+    `motion-design-${section.id}`
   );
 
-  const eventClients = clients.map(client => {
-    const collections = shuffleProjectsForSession(
-      client.collections,
-      `motion-design-${eventSection.id}-${client.id}-collections`
-    );
-
-    return `
-      <section class="motion-event-client" aria-labelledby="motion-client-${escapeHTML(client.id)}">
-        <h3 id="motion-client-${escapeHTML(client.id)}">${escapeHTML(client.title)}</h3>
-        <div class="motion-gallery-grid motion-event-grid">
-          ${collections.map(collection =>
-            renderMotionViewerCard(
-              collection.id,
-              collection.title,
-              collection.media
-            )
-          ).join("")}
-        </div>
-      </section>
-    `;
-  }).join("");
-
   return `
-    <div class="motion-design-content">
-      ${sections}
-      <section class="motion-design-section" aria-labelledby="motion-event-screen-heading">
-        <div class="motion-section-heading">
-          <span class="eyebrow">MOTION DESIGN</span>
-          <h2 id="motion-event-screen-heading">${escapeHTML(eventSection.title)}</h2>
-        </div>
-        ${eventClients}
-      </section>
+    <div class="motion-gallery-grid ${section.id === "animated-logos" ? "motion-logo-grid" : ""}">
+      ${entries.map(entry => renderMotionEntry(entry, section.id)).join("")}
     </div>
   `;
 }
@@ -977,6 +1007,7 @@ function renderProjectSections(sections) {
     const category = data.categories.find(item => item[1] === selectedCategory);
     const title = document.getElementById("gallery-title");
     const description = document.getElementById("gallery-description");
+    const categoryLink = document.querySelector(".page-heading .text-link");
 
     if (!category) {
       title.textContent = "Category not found";
@@ -995,7 +1026,38 @@ function renderProjectSections(sections) {
         gallery.innerHTML = renderProductPhotographyGallery();
       } else if (selectedCategory === "motion-design") {
         gallery.classList.add("motion-design-gallery");
-        gallery.innerHTML = renderMotionDesignGallery();
+        const selectedMotionSection = params.get("section");
+        const motionCategory = motionDesignCategories.find(
+          item => item.id === selectedMotionSection
+        );
+
+        if (selectedMotionSection && !motionCategory) {
+          title.textContent = "Category not found";
+          description.textContent = "This Motion Design category does not exist.";
+          categoryLink.href = "projects.html?category=motion-design";
+          categoryLink.textContent = "← Back to Motion Design";
+          gallery.innerHTML = `
+            <div class="empty-state">
+              <p>This Motion Design category does not exist.</p>
+              <a href="projects.html?category=motion-design">Back to Motion Design</a>
+            </div>
+          `;
+        } else {
+          const pageTitle = motionCategory?.title || category[0];
+          document.title = `${pageTitle} | The OLIS Brand`;
+          title.textContent = pageTitle;
+          description.textContent = motionCategory
+            ? ""
+            : "Explore the Motion Design work of The OLIS Brand.";
+
+          if (motionCategory) {
+            categoryLink.href = "projects.html?category=motion-design";
+            categoryLink.textContent = "← Back to Motion Design";
+            gallery.classList.add("motion-design-section-page");
+          }
+
+          gallery.innerHTML = renderMotionDesignGallery(selectedMotionSection);
+        }
       } else {
         const projects = shuffleProjectsForSession(
           data.projects.filter(project =>
