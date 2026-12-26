@@ -12,7 +12,7 @@ window.OLIS_PORTFOLIO = {
     ["Creative Ads", "creative-ads"],
     ["Graphic Design", "graphic-designs"],
     ["Copywriting", "copywriting"],
-    ["Merch Design", "merch-designs"],
+    ["Merch Designs", "merch-designs"],
     ["Packaging Design", "packaging-design"],
     ["Prints & Environmental Design", "prints-environmental-designs"],
     ["Product Photography", "product-photography"],
@@ -183,6 +183,69 @@ window.OLIS_PORTFOLIO = {
         { src: "assets/img/projects/packaging-design/lagos-life-game-cover-concept-01.jpg", label: "Cover concept 01" },
         { src: "assets/img/projects/packaging-design/lagos-life-game-cover-concept-02.jpg", label: "Cover concept 02" }
       ]
+    }
+  ],
+
+  merchDesign: [
+    {
+      id: "fierce-fabulous-fortified",
+      title: "Fierce, Fabulous, Fortified",
+      design: "assets/img/projects/merch-design/fierce-fabulous-fortified-design.jpg",
+      mockup: "assets/img/projects/merch-design/fierce-fabulous-fortified-mockup.jpeg"
+    },
+    {
+      id: "co-creator-mode-on",
+      title: "Co-Creator Mode On",
+      design: "assets/img/projects/merch-design/co-creator-mode-on-design.jpg",
+      mockup: "assets/img/projects/merch-design/co-creator-mode-on-mockup.jpeg"
+    },
+    {
+      id: "artist-with-anointed-hands",
+      title: "Artist with Anointed Hands",
+      design: "assets/img/projects/merch-design/artist-anointed-hands-co-creator-design.jpg",
+      mockup: "assets/img/projects/merch-design/artist-with-anointed-hands-mockup.jpeg"
+    },
+    {
+      id: "co-creator-with-god",
+      title: "Co-Creator with God",
+      design: "assets/img/projects/merch-design/co-creator-with-god-design.jpg",
+      mockup: "assets/img/projects/merch-design/co-creator-with-god-mockup.jpeg"
+    },
+    {
+      id: "dance-create-repeat",
+      title: "Dance, Create, Repeat",
+      design: "assets/img/projects/merch-design/dance-create-repeat-design.jpg",
+      mockup: "assets/img/projects/merch-design/dance-create-repeat-mockup.jpeg"
+    },
+    {
+      id: "send-aza-to-consistency",
+      title: "Send Aza to Consistency, It Pays",
+      design: "assets/img/projects/merch-design/send-aza-to-consistency-it-pays-design.jpg",
+      mockup: "assets/img/projects/merch-design/send-aza-to-consistency-it-pays-mockup.jpeg"
+    },
+    {
+      id: "the-flow-aint-free",
+      title: "The Flow Ain't Free",
+      design: "assets/img/projects/merch-design/the-flow-aint-free-design.jpg",
+      mockup: "assets/img/projects/merch-design/the-flow-aint-free-mockup.jpeg"
+    },
+    {
+      id: "man-made-god-breathed",
+      title: "Man Made, God Breathed",
+      design: "assets/img/projects/merch-design/man-made-god-breathed-design.jpg",
+      mockup: "assets/img/projects/merch-design/man-made-god-breathed-mockup.jpeg"
+    },
+    {
+      id: "created-in-gods-image-now-creating",
+      title: "Created in God's Image, Now Creating",
+      design: "assets/img/projects/merch-design/created-in-gods-image-now-creating-design.jpg",
+      mockup: "assets/img/projects/merch-design/created-in-gods-image-now-creating-mockup.jpeg"
+    },
+    {
+      id: "holy-ghost-writer",
+      title: "Holy Ghost Writer",
+      design: "assets/img/projects/merch-design/holy-ghost-writer-design.jpg",
+      mockup: "assets/img/projects/merch-design/holy-ghost-writer-mockup.jpeg"
     }
   ],
 
