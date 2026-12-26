@@ -558,6 +558,45 @@ function renderPackagingDesignGallery() {
   }).join("");
 }
 
+/* MERCH DESIGNS GALLERY */
+
+function renderMerchDesignGallery() {
+  const projects = shuffleProjectsForSession(
+    data.merchDesign,
+    "merch-designs"
+  );
+
+  return projects.map(project => {
+    const lightboxGroup = `merch-design-${project.id}`;
+
+    return `
+      <article class="merch-design-project">
+        <div class="merch-design-pair">
+          <div class="merch-design-image-frame">
+            <img
+              class="merch-design-image"
+              src="${escapeHTML(project.design)}"
+              alt="${escapeHTML(`${project.title} original flat design`)}"
+              data-lightbox-group="${lightboxGroup}"
+              loading="lazy"
+            >
+          </div>
+          <div class="merch-design-image-frame">
+            <img
+              class="merch-design-image"
+              src="${escapeHTML(project.mockup)}"
+              alt="${escapeHTML(`${project.title} merchandise mockup`)}"
+              data-lightbox-group="${lightboxGroup}"
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <h2 class="merch-design-title">${escapeHTML(project.title)}</h2>
+      </article>
+    `;
+  }).join("");
+}
+
 
 /* MOTION DESIGN GALLERY */
 
@@ -1073,6 +1112,10 @@ function renderProjectSections(sections) {
         gallery.classList.add("packaging-design-gallery");
         description.textContent = "Packaging concepts, artwork and mockups by The OLIS Brand.";
         gallery.innerHTML = renderPackagingDesignGallery();
+      } else if (selectedCategory === "merch-designs") {
+        gallery.classList.add("merch-design-gallery");
+        description.textContent = "";
+        gallery.innerHTML = renderMerchDesignGallery();
       } else if (selectedCategory === "motion-design") {
         gallery.classList.add("motion-design-gallery");
         const selectedMotionSection = params.get("section");
@@ -1510,7 +1553,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img, .packaging-project-image"
+      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img, .packaging-project-image, .merch-design-image"
     );
 
     if (!image) return;

@@ -1175,6 +1175,50 @@ body.lightbox-open {
   font-size: 11px;
 }
 
+/* MERCH DESIGNS GALLERY */
+
+#project-gallery.merch-design-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(36px, 5vw, 64px) clamp(20px, 3vw, 40px);
+  padding-bottom: 100px;
+}
+
+.merch-design-project {
+  min-width: 0;
+}
+
+.merch-design-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.merch-design-image-frame {
+  min-width: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid rgba(100, 141, 229, 0.16);
+  background: #080808;
+}
+
+.merch-design-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.merch-design-title {
+  margin: 13px 0 0;
+  color: #fff;
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
 /* PACKAGING DESIGN GALLERY */
 
 #project-gallery.packaging-design-gallery {
@@ -1262,6 +1306,17 @@ body.lightbox-open {
   }
 }
 
+@media (max-width: 900px) {
+  #project-gallery.merch-design-gallery {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .merch-design-pair {
+    gap: 12px;
+  }
+}
+
 @media (max-width: 600px) {
   #project-gallery.product-photography-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1291,6 +1346,15 @@ body.lightbox-open {
 
   .packaging-project-supporting {
     gap: 7px;
+  }
+
+  .merch-design-pair {
+    gap: 8px;
+  }
+
+  .merch-design-title {
+    margin-top: 10px;
+    font-size: 14px;
   }
 
   .packaging-project-artwork figcaption {
