@@ -1170,11 +1170,17 @@ function renderProjectSections(sections) {
         ];
 
         gallery.innerHTML = projects.length
-          ? projects.map((project, index) => `
+          ? projects.map((project, index) => {
+              const cover = project.randomGalleryCover && project.gallery?.length
+                ? project.gallery[Math.floor(Math.random() * project.gallery.length)]
+                : project.image;
+
+              return `
               <a class="project-card ${layouts[index % layouts.length]}"
                  href="project.html?id=${encodeURIComponent(project.id)}">
                 <div class="project-image">
-                  <img src="${escapeHTML(project.image)}"
+                  <img${project.eventPhotographyCollection ? ' class="event-photo-cover"' : ""}
+                       src="${escapeHTML(cover)}"
                        alt="${escapeHTML(project.title)}"
                        loading="lazy">
                 </div>
@@ -1183,7 +1189,8 @@ function renderProjectSections(sections) {
                   <span>${project.categories.map(categoryName).join(" / ")}</span>
                 </div>
               </a>
-            `).join("")
+            `;
+            }).join("")
           : `
               <div class="empty-state">
                 <h2>Projects coming soon.</h2>
@@ -1217,12 +1224,12 @@ detail.innerHTML = `
   <a class="back-link" href="javascript:history.back()">← BACK</a>
 
   <div class="project-detail-heading">
-    <span class="eyebrow">SELECTED WORK</span>
+    ${project.collectionOnly ? "" : '<span class="eyebrow">SELECTED WORK</span>'}
     <h1>${escapeHTML(project.title)}</h1>
-    <p>${escapeHTML(project.description || "")}</p>
+    ${project.collectionOnly ? "" : `<p>${escapeHTML(project.description || "")}</p>`}
   </div>
 
-  <div class="project-meta">
+  ${project.collectionOnly ? "" : `<div class="project-meta">
 
     ${project.date || project.year ? `
       <div class="project-meta-item">
@@ -1256,7 +1263,7 @@ detail.innerHTML = `
       </span>
     </div>
 
-  </div>
+  </div>`}
 
   ${project.photoManipulation
     ? renderPhotoManipulationDetails(project)
@@ -1265,13 +1272,14 @@ detail.innerHTML = `
   ${project.sections && project.sections.length
   ? `
     ${project.gallery && project.gallery.length ? `
-      <section class="project-gallery">
+      <section class="project-gallery${project.eventPhotographyCollection ? " project-gallery--event-photography" : ""}">
         ${project.gallery.map((image, index) => `
           <figure class="project-gallery-item">
             <img
               class="project-gallery-image"
               src="${escapeHTML(image)}"
               alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+              ${project.lightboxGroup ? `data-lightbox-group="${escapeHTML(project.lightboxGroup)}"` : ""}
               loading="lazy"
             >
           </figure>
@@ -1283,7 +1291,7 @@ detail.innerHTML = `
   `
   : `
     ${project.id.startsWith("hustle-bustle-issue-") ? "" : `
-  ${project.image && !project.photoManipulation ? `
+  ${project.image && !project.photoManipulation && !project.collectionOnly ? `
     <img
       class="project-hero-image"
       src="${escapeHTML(project.image)}"
@@ -1293,13 +1301,14 @@ detail.innerHTML = `
 `}
 
     ${project.gallery && project.gallery.length ? `
-      <section class="project-gallery">
+      <section class="project-gallery${project.eventPhotographyCollection ? " project-gallery--event-photography" : ""}">
         ${project.gallery.map((image, index) => `
           <figure class="project-gallery-item">
             <img
               class="project-gallery-image"
               src="${escapeHTML(image)}"
               alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+              ${project.lightboxGroup ? `data-lightbox-group="${escapeHTML(project.lightboxGroup)}"` : ""}
               loading="lazy"
             >
           </figure>
@@ -1553,7 +1562,7 @@ detail.innerHTML = `
 
  document.addEventListener("click", function(event) {
     const image = event.target.closest(
-      ".project-card img, .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img, .packaging-project-image, .merch-design-image"
+      ".project-card img:not(.event-photo-cover), .project-card-image, .logo-presentation-image, .product-photo-image, .photo-final-image, .project-hero-image, .project-gallery-image, .project-concept-images img, .project-section-image, .creative-ad-image, .motion-gallery-grid .motion-entry:not(.motion-viewer-card) img, .packaging-project-image, .merch-design-image"
     );
 
     if (!image) return;
