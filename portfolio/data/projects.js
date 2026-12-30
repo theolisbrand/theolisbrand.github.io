@@ -25,6 +25,216 @@ window.OLIS_PORTFOLIO = {
     ["Presentation Design", "presentation-designs"]
   ],
 
+  carouselDesigns: [
+    {
+      id: "12-days-of-christmas",
+      title: "12 Days of Christmas",
+      folder: "12-days-of-christmas",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg",
+        "slide (8).jpg"
+      ]
+    },
+    {
+      id: "african-countries-youve-visited",
+      title: "African Countries You've Visited",
+      folder: "african-countries-youve-visited",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg"
+      ]
+    },
+    {
+      id: "black-excellence-outfit-guide-men",
+      title: "Black Excellence Outfit Guide — Men",
+      folder: "black-excellence-outfit-guide-men",
+      slides: [
+        "slideMen (1).jpg",
+        "slideMen (2).jpg",
+        "slideMen (3).jpg",
+        "slideMen (4).jpg",
+        "slideMen (5).jpg",
+        "slideMen (6).jpg",
+        "slideMen (7).jpg",
+        "slideMen (8).jpg",
+        "slideMen (9).jpg"
+      ]
+    },
+    {
+      id: "black-excellence-outfit-guide-women",
+      title: "Black Excellence Outfit Guide — Women",
+      folder: "black-excellence-outfit-guide-women",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg",
+        "slide (8).jpg",
+        "slide (9).jpg",
+        "slide (10).jpg"
+      ]
+    },
+    {
+      id: "dgathering-creative-contest-2023",
+      title: "The Gathering Creative Contest 2023",
+      folder: "dgathering-creative-contest-2023",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg"
+      ]
+    },
+    {
+      id: "dgathering-did-you-forget",
+      title: "The Gathering — Did You Forget?",
+      folder: "dgathering-did-you-forget",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg",
+        "slide (8).jpg",
+        "slide (9).jpg",
+        "slide (10).jpg"
+      ]
+    },
+    {
+      id: "high-performance-sales-strategy",
+      title: "High Performance Sales Strategy",
+      folder: "high-performance-sales-strategy",
+      slides: [
+        "slide (1).gif",
+        "slide (2).gif",
+        "slide (3).gif",
+        "slide (4).gif",
+        "slide (5).gif",
+        "slide (6).gif",
+        "slide (7).gif"
+      ]
+    },
+    {
+      id: "invest-wisely-five-things-to-know",
+      title: "Invest Wisely — Five Things to Know",
+      folder: "invest-wisely-five-things-to-know",
+      slides: [
+        "slide.png",
+        "slide (1).jpg",
+        "slide (2).png",
+        "slide (3).png",
+        "slide (4).png"
+      ]
+    },
+    {
+      id: "make-more-money-from-extra-money",
+      title: "Make More Money from Extra Money",
+      folder: "make-more-money-from-extra-money",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg"
+      ]
+    },
+    {
+      id: "microvest-core-values",
+      title: "Microvest Core Values",
+      folder: "microvest-core-values",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg"
+      ]
+    },
+    {
+      id: "new-business-mistakes",
+      title: "New Business Mistakes",
+      folder: "new-business-mistakes",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg"
+      ]
+    },
+    {
+      id: "quality-equipment-for-media-production",
+      title: "Quality Equipment for Media Production",
+      folder: "quality-equipment-for-media-production",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg"
+      ]
+    },
+    {
+      id: "singles-conference-one-day",
+      title: "Singles Conference — One Day",
+      folder: "singles-conference-one-day",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg"
+      ]
+    },
+    {
+      id: "stop-allowing-them-to-eat-your-fruits",
+      title: "Stop Allowing Them to Eat Your Fruits",
+      folder: "stop-allowing-them-to-eat-your-fruits",
+      slides: [
+        "slide (1).jpg",
+        "slide (2).jpg",
+        "slide (3).jpg",
+        "slide (4).jpg",
+        "slide (5).jpg",
+        "slide (6).jpg",
+        "slide (7).jpg"
+      ]
+    },
+    {
+      id: "tired-of-lagos-beaches",
+      title: "Tired of Lagos Beaches",
+      folder: "tired-of-lagos-beaches",
+      slides: [
+        "slide (0).jpg",
+        "slide (1).png",
+        "slide (2).png",
+        "slide (3).png",
+        "slide (4).png",
+        "slide (5).png"
+      ]
+    }
+  ],
+
   packagingDesign: [
     {
       id: "addmie-spice",

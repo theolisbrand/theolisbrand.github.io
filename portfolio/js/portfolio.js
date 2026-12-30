@@ -598,6 +598,40 @@ function renderMerchDesignGallery() {
 }
 
 
+function renderCarouselDesignsGallery() {
+  return `
+    <section class="carousel-designs-gallery" aria-labelledby="carousel-designs-heading">
+      <h2 id="carousel-designs-heading">Carousel Designs</h2>
+      ${data.carouselDesigns.map(project => {
+        const lightboxGroup = `carousel-design-${project.id}`;
+
+        return `
+          <article class="carousel-designs-project">
+            <h3>${escapeHTML(project.title)}</h3>
+            <div class="carousel-designs-track" aria-label="${escapeHTML(`${project.title} slides`)}">
+              ${project.slides.map((slide, index) => {
+                const source = `assets/img/projects/graphic-design/carousel-designs/${project.folder}/${slide}`;
+
+                return `
+                  <img
+                    class="project-gallery-image carousel-designs-slide"
+                    src="${escapeHTML(source)}"
+                    alt="${escapeHTML(`${project.title}, slide ${index + 1}`)}"
+                    data-lightbox-group="${escapeHTML(lightboxGroup)}"
+                    data-lightbox-start-first="true"
+                    loading="lazy"
+                  >
+                `;
+              }).join("")}
+            </div>
+          </article>
+        `;
+      }).join("")}
+    </section>
+  `;
+}
+
+
 /* MOTION DESIGN GALLERY */
 
 const motionDesignCategories = [
@@ -1169,7 +1203,7 @@ function renderProjectSections(sections) {
           "project-card--wide"
         ];
 
-        gallery.innerHTML = projects.length
+        const projectCards = projects.length
           ? projects.map((project, index) => {
               const cover = project.randomGalleryCover && project.gallery?.length
                 ? project.gallery[Math.floor(Math.random() * project.gallery.length)]
@@ -1197,6 +1231,10 @@ function renderProjectSections(sections) {
                 <p>We're preparing this collection. Check back shortly.</p>
               </div>
             `;
+
+        gallery.innerHTML = selectedCategory === "graphic-designs"
+          ? `${projectCards}${renderCarouselDesignsGallery()}`
+          : projectCards;
       }
     }
 }
@@ -1474,7 +1512,9 @@ detail.innerHTML = `
       galleryImages = [image];
     }
 
-    currentIndex = galleryImages.indexOf(image);
+    currentIndex = image.dataset.lightboxStartFirst === "true"
+      ? 0
+      : galleryImages.indexOf(image);
 
     if (currentIndex < 0) currentIndex = 0;
 

@@ -659,10 +659,66 @@ body.lightbox-open {
   object-fit: contain;
 }
 
+.carousel-designs-gallery {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 38px;
+  min-width: 0;
+  margin: 50px 0 70px;
+}
+
+.carousel-designs-gallery > h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.carousel-designs-project {
+  min-width: 0;
+}
+
+.carousel-designs-project h3 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.carousel-designs-track {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px;
+  background: #000;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-color: #648DE5 #111;
+}
+
+.carousel-designs-slide {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: none;
+  height: clamp(180px, 32vw, 420px);
+  background: #000;
+  object-fit: contain;
+  scroll-snap-align: start;
+}
+
 @media (max-width: 700px) {
   .project-gallery {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .carousel-designs-gallery {
+    gap: 28px;
+    margin: 35px 0 50px;
+  }
+
+  .carousel-designs-slide {
+    height: clamp(150px, 48vw, 280px);
   }
 }
 
