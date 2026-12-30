@@ -31,6 +31,7 @@ window.OLIS_PORTFOLIO = {
       title: "12 Days of Christmas",
       folder: "12-days-of-christmas",
       slides: [
+        "slide (0).jpg",
         "slide (1).jpg",
         "slide (2).jpg",
         "slide (3).jpg",
@@ -90,19 +91,19 @@ window.OLIS_PORTFOLIO = {
     },
     {
       id: "dgathering-creative-contest-2023",
-      title: "The Gathering Creative Contest 2023",
+      title: "D'Gathering Creative Contest 2023",
       folder: "dgathering-creative-contest-2023",
       slides: [
+        "slide (0).jpg"
         "slide (1).jpg",
         "slide (2).jpg",
         "slide (3).jpg",
-        "slide (4).jpg",
         "slide (5).jpg"
       ]
     },
     {
       id: "dgathering-did-you-forget",
-      title: "The Gathering — Did You Forget?",
+      title: "D'Gathering — Did You Forget?",
       folder: "dgathering-did-you-forget",
       slides: [
         "slide (1).jpg",
@@ -136,7 +137,7 @@ window.OLIS_PORTFOLIO = {
       title: "Invest Wisely — Five Things to Know",
       folder: "invest-wisely-five-things-to-know",
       slides: [
-        "slide.png",
+        "slide (0).png",
         "slide (1).jpg",
         "slide (2).png",
         "slide (3).png",
