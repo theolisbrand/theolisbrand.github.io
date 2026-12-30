@@ -631,6 +631,67 @@ function renderCarouselDesignsGallery() {
   `;
 }
 
+function renderChurchDesignsGallery() {
+  const collectionCards = data.churchDesigns.collections.map(collection => ({
+    id: collection.id,
+    type: "collection",
+    title: collection.title,
+    image: `${collection.folder}/${collection.images[0]}`,
+    images: collection.images.map(image => `${collection.folder}/${image}`)
+  }));
+  const standaloneCards = data.churchDesigns.standalone.map(image => ({
+    id: `church-design-${image}`,
+    type: "image",
+    title: `Church design — ${image.replace(/\.[^.]+$/, "")}`,
+    image: `assets/img/projects/graphic-design/church-designs/${image}`
+  }));
+  const cards = shuffleProjectsForSession(
+    [...collectionCards, ...standaloneCards],
+    "church-designs"
+  );
+
+  return `
+    <section class="project-gallery church-designs-gallery" aria-label="Church Designs gallery">
+      ${cards.map(card => {
+        const lightboxGroup = card.type === "collection"
+          ? `church-designs-${card.id}`
+          : "";
+        const alt = card.type === "collection"
+          ? `${card.title} collection cover`
+          : card.title;
+
+        return `
+          <figure class="project-gallery-item church-designs-gallery-item">
+            <img
+              class="project-gallery-image"
+              src="${escapeHTML(card.image)}"
+              alt="${escapeHTML(alt)}"
+              ${lightboxGroup ? `data-lightbox-group="${escapeHTML(lightboxGroup)}" data-lightbox-start-first="true"` : ""}
+              loading="lazy"
+            >
+            ${card.type === "collection" ? `
+              ${card.images.slice(1).map((image, index) => `
+                <img
+                  class="church-designs-hidden-image"
+                  src="${escapeHTML(image)}"
+                  alt="${escapeHTML(`${card.title}, image ${index + 2}`)}"
+                  data-lightbox-group="${escapeHTML(lightboxGroup)}"
+                  hidden
+                  loading="lazy"
+                >
+              `).join("")}
+              <figcaption class="church-designs-caption">
+                <strong>${escapeHTML(card.title)}</strong>
+                <span>${card.images.length} images</span>
+              </figcaption>
+            ` : ""}
+          </figure>
+        `;
+      }).join("")}
+    </section>
+  `;
+}
+
 
 /* MOTION DESIGN GALLERY */
 
@@ -1210,7 +1271,7 @@ function renderProjectSections(sections) {
                 : project.image;
 
               return `
-              <a class="project-card ${layouts[index % layouts.length]}${project.carouselDesignsCollection ? " carousel-designs-collection-card" : ""}"
+              <a class="project-card ${layouts[index % layouts.length]}${project.carouselDesignsCollection ? " carousel-designs-collection-card" : ""}${project.churchDesignsCollection ? " church-designs-project-card" : ""}"
                  href="project.html?id=${encodeURIComponent(project.id)}">
                 <div class="project-image">
                   <img${project.eventPhotographyCollection ? ' class="event-photo-cover"' : ""}
@@ -1249,6 +1310,18 @@ function renderProjectSections(sections) {
           <h1>Project not found.</h1>
           <a href="index.html">Back to portfolio</a>
         </div>`;
+      return;
+    }
+
+    if (project.churchDesignsCollection) {
+      document.title = `${project.title} | The OLIS Brand`;
+      detail.innerHTML = `
+        <a class="back-link" href="projects.html?category=graphic-designs">← BACK</a>
+        <div class="project-detail-heading">
+          <h1>${escapeHTML(project.title)}</h1>
+        </div>
+        ${renderChurchDesignsGallery()}
+      `;
       return;
     }
 
@@ -1615,6 +1688,7 @@ detail.innerHTML = `
 
     if (!image) return;
     if (image.closest(".carousel-designs-collection-card")) return;
+    if (image.closest(".church-designs-project-card")) return;
 
     event.preventDefault();
     event.stopPropagation();

@@ -659,6 +659,29 @@ body.lightbox-open {
   object-fit: contain;
 }
 
+.church-designs-gallery-item {
+  background: #080808;
+}
+
+.church-designs-gallery-item .church-designs-hidden-image {
+  display: none !important;
+}
+
+.church-designs-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px;
+  color: #fff;
+}
+
+.church-designs-caption span {
+  color: #aaa;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
 .carousel-designs-gallery {
   grid-column: 1 / -1;
   display: grid;

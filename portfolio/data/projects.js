@@ -25,6 +25,76 @@ window.OLIS_PORTFOLIO = {
     ["Presentation Design", "presentation-designs"]
   ],
 
+  churchDesigns: {
+    collections: [
+      {
+        id: "acn-programme",
+        title: "ACN Programme",
+        folder: "assets/img/projects/graphic-design/church-designs/ACN Programme",
+        images: [
+          "acn-programme.jpg",
+          "acn-programme (2).jpg",
+          "acn-programme (3).jpg",
+          "acn-programme (4).jpg",
+          "acn-programme (5).jpg",
+          "acn-programme (6).jpg",
+          "acn-programme (7).jpg",
+          "acn-programme (8).jpg",
+          "acn-programme (9).jpg",
+          "acn-programme (10).jpg",
+          "acn-programme (11).jpg",
+          "acn-programme (12).jpg"
+        ]
+      },
+      {
+        id: "yaya-convention",
+        title: "YAYA Convention",
+        folder: "assets/img/projects/graphic-design/church-designs/YAYA Convention",
+        images: [
+          "yaya-convention (0).jpg",
+          "yaya-convention (1).jpg",
+          "yaya-convention (2).jpg",
+          "yaya-convention (3).jpg",
+          "yaya-convention (4).jpg",
+          "yaya-convention (5).jpg",
+          "yaya-convention (6).jpg",
+          "yaya-convention (7).jpg",
+          "yaya-convention (8).jpg",
+          "yaya-convention (9).jpg"
+        ]
+      }
+    ],
+    standalone: [
+      "church-event.jpg",
+      "church-event (2).jpg",
+      "church-event (3).jpg",
+      "church-event (4).jpg",
+      "church-event (5).jpg",
+      "church-event (6).jpg",
+      "church-event (7).jpg",
+      "church-event (8).jpg",
+      "church-event (9).jpg",
+      "church-event (10).jpg",
+      "church-event (11).jpg",
+      "church-event (12).jpg",
+      "church-event (13).jpg",
+      "church-event (14).jpg",
+      "church-event (15).jpg",
+      "church-event (16).jpg",
+      "church-event (17).jpg",
+      "church-event (18).jpg",
+      "church-event (19).jpg",
+      "church-event (20).jpg",
+      "church-event (21).jpg",
+      "church-event (22).jpg",
+      "church-event (23).jpg",
+      "church-event (24).jpg",
+      "church-event (25).jpg",
+      "church-event (26).jpg",
+      "church-event (27).jpg"
+    ]
+  },
+
   carouselDesigns: [
     {
       id: "12-days-of-christmas",
@@ -3973,6 +4043,14 @@ projects: [
   categories: ["graphic-designs"],
   collectionOnly: true,
   carouselDesignsCollection: true
+},
+{
+  id: "church-designs",
+  title: "Church Designs",
+  image: "assets/img/projects/graphic-design/church-designs/YAYA Convention/yaya-convention (0).jpg",
+  categories: ["graphic-designs"],
+  collectionOnly: true,
+  churchDesignsCollection: true
 },
 {
   id: "business-card-designs",
