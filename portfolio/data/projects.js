@@ -95,6 +95,29 @@ window.OLIS_PORTFOLIO = {
     ]
   },
 
+  countdownDesigns: {
+    collections: [
+      {
+        id: "the-gathering-illuminators",
+        title: "The Gathering Illuminators",
+        folder: "assets/img/projects/graphic-design/countdown-designs/dgathering-illuminators",
+        images: [
+          "10.jpg",
+          "9.jpg",
+          "8.jpg",
+          "7.jpg",
+          "6.jpg",
+          "5.jpg",
+          "4.jpg",
+          "3.jpg",
+          "2.jpg",
+          "1.jpg",
+          "Today.jpg"
+        ]
+      }
+    ]
+  },
+
   carouselDesigns: [
     {
       id: "12-days-of-christmas",
@@ -4043,6 +4066,14 @@ projects: [
   categories: ["graphic-designs"],
   collectionOnly: true,
   carouselDesignsCollection: true
+},
+{
+  id: "countdown-designs",
+  title: "Countdown Designs",
+  image: "assets/img/projects/graphic-design/countdown-designs/dgathering-illuminators/10.jpg",
+  categories: ["graphic-designs"],
+  collectionOnly: true,
+  countdownDesignsCollection: true
 },
 {
   id: "church-designs",
