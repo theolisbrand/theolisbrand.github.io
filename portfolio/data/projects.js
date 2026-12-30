@@ -137,8 +137,8 @@ window.OLIS_PORTFOLIO = {
       title: "Invest Wisely — Five Things to Know",
       folder: "invest-wisely-five-things-to-know",
       slides: [
-        "slide (0).png",
-        "slide (1).jpg",
+        "slide (0).jpg",
+        "slide (1).png",
         "slide (2).png",
         "slide (3).png",
         "slide (4).png"
