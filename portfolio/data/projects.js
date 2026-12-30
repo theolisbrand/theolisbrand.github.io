@@ -94,7 +94,7 @@ window.OLIS_PORTFOLIO = {
       title: "D'Gathering Creative Contest 2023",
       folder: "dgathering-creative-contest-2023",
       slides: [
-        "slide (0).jpg"
+        "slide (0).jpg",
         "slide (1).jpg",
         "slide (2).jpg",
         "slide (3).jpg",
