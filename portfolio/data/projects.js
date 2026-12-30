@@ -3966,6 +3966,14 @@ projects: [
 
   
 {
+  id: "carousel-designs",
+  title: "Carousel Designs",
+  image: "assets/img/projects/graphic-design/carousel-designs/12-days-of-christmas/slide (0).jpg",
+  categories: ["graphic-designs"],
+  collectionOnly: true,
+  carouselDesignsCollection: true
+},
+{
   id: "business-card-designs",
   title: "Business Card Designs",
   description: "A collection of business card designs developed for different brands and organisations. Each design explores how visual identity, layout, typography and presentation come together to create distinctive and functional business cards.",

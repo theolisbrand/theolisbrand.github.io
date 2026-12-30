@@ -1210,7 +1210,7 @@ function renderProjectSections(sections) {
                 : project.image;
 
               return `
-              <a class="project-card ${layouts[index % layouts.length]}"
+              <a class="project-card ${layouts[index % layouts.length]}${project.carouselDesignsCollection ? " carousel-designs-collection-card" : ""}"
                  href="project.html?id=${encodeURIComponent(project.id)}">
                 <div class="project-image">
                   <img${project.eventPhotographyCollection ? ' class="event-photo-cover"' : ""}
@@ -1232,9 +1232,7 @@ function renderProjectSections(sections) {
               </div>
             `;
 
-        gallery.innerHTML = selectedCategory === "graphic-designs"
-          ? `${projectCards}${renderCarouselDesignsGallery()}`
-          : projectCards;
+        gallery.innerHTML = projectCards;
       }
     }
 }
@@ -1256,8 +1254,18 @@ function renderProjectSections(sections) {
 
     document.title = `${project.title} | The OLIS Brand`;
 
-    
+    if (project.carouselDesignsCollection) {
+      detail.innerHTML = `
+        <a class="back-link" href="projects.html?category=graphic-designs">← BACK</a>
+        <div class="project-detail-heading">
+          <h1>${escapeHTML(project.title)}</h1>
+        </div>
+        ${renderCarouselDesignsGallery()}
+      `;
+      return;
+    }
 
+    
 detail.innerHTML = `
   <a class="back-link" href="javascript:history.back()">← BACK</a>
 
@@ -1606,6 +1614,7 @@ detail.innerHTML = `
     );
 
     if (!image) return;
+    if (image.closest(".carousel-designs-collection-card")) return;
 
     event.preventDefault();
     event.stopPropagation();
