@@ -1504,21 +1504,27 @@ detail.innerHTML = `
   ` : ""}
 `}
 
-    ${project.gallery && project.gallery.length ? `
-      <section class="project-gallery${project.eventPhotographyCollection ? " project-gallery--event-photography" : ""}">
-        ${project.gallery.map((image, index) => `
-          <figure class="project-gallery-item">
-            <img
-              class="project-gallery-image"
-              src="${escapeHTML(image)}"
-              alt="${escapeHTML(project.title)} gallery image ${index + 1}"
-              ${project.lightboxGroup ? `data-lightbox-group="${escapeHTML(project.lightboxGroup)}"` : ""}
-              loading="lazy"
-            >
-          </figure>
-        `).join("")}
-      </section>
-    ` : ""}
+    
+    ${project.gallery && project.gallery.length
+      ? project.id === "meme-designs"
+        ? renderMemeDesignsGallery(project)
+        : `
+          <section class="project-gallery${project.eventPhotographyCollection ? " project-gallery--event-photography" : ""}">
+            ${project.gallery.map((image, index) => `
+              <figure class="project-gallery-item">
+                <img
+                  class="project-gallery-image"
+                  src="${escapeHTML(image)}"
+                  alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+                  ${project.lightboxGroup ? `data-lightbox-group="${escapeHTML(project.lightboxGroup)}"` : ""}
+                  loading="lazy"
+                >
+              </figure>
+            `).join("")}
+          </section>
+        `
+      : ""}
+
 
     ${project.concepts && project.concepts.length ? `
       <section class="project-concepts">
