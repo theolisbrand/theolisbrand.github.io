@@ -1495,7 +1495,7 @@ detail.innerHTML = `
   `
   : `
     ${project.id.startsWith("hustle-bustle-issue-") ? "" : `
-  ${project.image && !project.photoManipulation && !project.collectionOnly ? `
+  ${project.image && !project.photoManipulation && !project.collectionOnly && project.id !== "meme-designs" ? `
     <img
       class="project-hero-image"
       src="${escapeHTML(project.image)}"
