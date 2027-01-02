@@ -4087,7 +4087,7 @@ projects: [
   {
   id: "meme-designs",
   title: "Meme Designs",
-  image: "assets/img/projects/graphic-design/meme-designs/meme.jpg",
+  image: "assets/img/projects/graphic-design/meme-designs/meme (6).jpg",
   categories: ["graphic-designs"],
   lightboxGroup: "meme-designs",
   gallery: [
