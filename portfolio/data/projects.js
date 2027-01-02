@@ -62,7 +62,21 @@ window.OLIS_PORTFOLIO = {
           "yaya-convention (8).jpg",
           "yaya-convention (9).jpg"
         ]
-      }
+      },
+
+      {
+  id: "empowerme-experience",
+  title: "EmpowerMe Experience",
+  folder: "assets/img/projects/graphic-design/church-designs/EmpowerMe Experience",
+  images: [
+    "main-design.jpg",
+    "facilitators.jpg",
+    "3.jpg",
+    "2.jpg",
+    "1.jpg",
+    "Today.jpg"
+  ]
+}
     ],
     standalone: [
       "church-event.jpg",
@@ -114,7 +128,19 @@ window.OLIS_PORTFOLIO = {
           "1.jpg",
           "Today.jpg"
         ]
-      }
+      },
+
+      {
+  id: "empowerme-experience",
+  title: "EmpowerMe Experience",
+  folder: "assets/img/projects/graphic-design/countdown-designs/EmpowerMe Experience",
+  images: [
+    "3.jpg",
+    "2.jpg",
+    "1.jpg",
+    "Today.jpg"
+  ]
+}
     ]
   },
 
