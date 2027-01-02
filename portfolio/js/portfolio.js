@@ -50,6 +50,46 @@ function shuffleProjectsForSession(projects, category) {
 }
 
   
+function renderMemeDesignsGallery(project) {
+  const images = project.gallery.map((src, index) => ({
+    id: `meme-design-${index + 1}`,
+    src
+  }));
+
+  const shuffledImages = shuffleProjectsForSession(
+    images,
+    "meme-designs-gallery"
+  );
+
+  const tileSizes = [
+    "meme-tile-large",
+    "meme-tile-small",
+    "meme-tile-medium",
+    "meme-tile-medium",
+    "meme-tile-small",
+    "meme-tile-large",
+    "meme-tile-small",
+    "meme-tile-medium"
+  ];
+
+  return `
+    <section class="project-gallery meme-designs-gallery" aria-label="Meme Designs gallery">
+      ${shuffledImages.map((item, index) => `
+        <figure class="project-gallery-item meme-designs-gallery-item ${tileSizes[index % tileSizes.length]}">
+          <img
+            class="project-gallery-image meme-designs-gallery-image"
+            src="${escapeHTML(item.src)}"
+            alt="${escapeHTML(project.title)} gallery image ${index + 1}"
+            data-lightbox-group="${escapeHTML(project.lightboxGroup)}"
+            loading="lazy"
+          >
+        </figure>
+      `).join("")}
+    </section>
+  `;
+}
+
+  
 /* CREATIVE ADS GALLERY HELPERS */
 
 
