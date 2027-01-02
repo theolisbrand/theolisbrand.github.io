@@ -355,6 +355,21 @@ window.OLIS_PORTFOLIO = {
     }
   ],
 
+    playstoreDesigns: [
+    {
+      id: "stuloan",
+      title: "StuLoan",
+      folder: "stuloan",
+      slides: [
+        "stuloan.jpg",
+        "stuloan (2).jpg",
+        "stuloan (3).jpg",
+        "stuloan (4).jpg",
+        "stuloan (5).jpg"
+      ]
+    }
+  ],
+
   packagingDesign: [
     {
       id: "addmie-spice",
@@ -4084,7 +4099,15 @@ projects: [
   ]
 },
 
-  
+
+  {
+  id: "playstore-designs",
+  title: "Playstore Designs",
+  image: "assets/img/projects/graphic-design/playstore-designs/stuloan/stuloan.jpg",
+  categories: ["graphic-designs"],
+  collectionOnly: true,
+  playstoreDesignsCollection: true
+},
 {
   id: "carousel-designs",
   title: "Carousel Designs",
