@@ -671,6 +671,38 @@ function renderCarouselDesignsGallery() {
   `;
 }
 
+  function renderPlaystoreDesignsGallery() {
+  return `
+    <section class="carousel-designs-gallery" aria-label="Playstore Designs">
+      ${data.playstoreDesigns.map(project => {
+        const lightboxGroup = `playstore-design-${project.id}`;
+
+        return `
+          <article class="carousel-designs-project">
+            <h3>${escapeHTML(project.title)}</h3>
+            <div class="carousel-designs-track" aria-label="${escapeHTML(`${project.title} slides`)}">
+              ${project.slides.map((slide, index) => {
+                const source = `assets/img/projects/graphic-design/playstore-designs/${project.folder}/${slide}`;
+
+                return `
+                  <img
+                    class="project-gallery-image carousel-designs-slide"
+                    src="${escapeHTML(source)}"
+                    alt="${escapeHTML(`${project.title}, slide ${index + 1}`)}"
+                    data-lightbox-group="${escapeHTML(lightboxGroup)}"
+                    data-lightbox-start-first="true"
+                    loading="lazy"
+                  >
+                `;
+              }).join("")}
+            </div>
+          </article>
+        `;
+      }).join("")}
+    </section>
+  `;
+}
+
 function renderCountdownDesignsGallery() {
   return `
     <section class="carousel-designs-gallery countdown-designs-gallery" aria-label="Countdown Designs">
@@ -1344,7 +1376,7 @@ function renderProjectSections(sections) {
                 : project.image;
 
               return `
-              <a class="project-card ${layouts[index % layouts.length]}${project.carouselDesignsCollection ? " carousel-designs-collection-card" : ""}${project.churchDesignsCollection ? " church-designs-project-card" : ""}${project.countdownDesignsCollection ? " countdown-designs-project-card" : ""}"
+              <a class="project-card ${layouts[index % layouts.length]}${project.carouselDesignsCollection ? " carousel-designs-collection-card" : ""}${project.churchDesignsCollection ? " church-designs-project-card" : ""}${project.countdownDesignsCollection ? " countdown-designs-project-card" : ""}${project.playstoreDesignsCollection ? " playstore-designs-project-card" : ""}"
                  href="project.html?id=${encodeURIComponent(project.id)}">
                 <div class="project-image">
                   <img${project.eventPhotographyCollection ? ' class="event-photo-cover"' : ""}
@@ -1410,7 +1442,20 @@ function renderProjectSections(sections) {
       return;
     }
 
+    if (project.playstoreDesignsCollection) {
+  document.title = `${project.title} | The OLIS Brand`;
+  detail.innerHTML = `
+    <a class="back-link" href="projects.html?category=graphic-designs">← BACK</a>
+    <div class="project-detail-heading">
+      <h1>${escapeHTML(project.title)}</h1>
+    </div>
+    ${renderPlaystoreDesignsGallery()}
+  `;
+  return;
+}
+ 
     document.title = `${project.title} | The OLIS Brand`;
+    
 
     if (project.carouselDesignsCollection) {
       detail.innerHTML = `
@@ -1781,6 +1826,7 @@ detail.innerHTML = `
     if (image.closest(".carousel-designs-collection-card")) return;
     if (image.closest(".church-designs-project-card")) return;
     if (image.closest(".countdown-designs-project-card")) return;
+   if (image.closest(".playstore-designs-project-card")) return;
 
     event.preventDefault();
     event.stopPropagation();
