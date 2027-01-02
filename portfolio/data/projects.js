@@ -4083,6 +4083,25 @@ projects: [
   collectionOnly: true,
   churchDesignsCollection: true
 },
+
+  {
+  id: "meme-designs",
+  title: "Meme Designs",
+  image: "assets/img/projects/graphic-design/meme-designs/meme.jpg",
+  categories: ["graphic-designs"],
+  lightboxGroup: "meme-designs",
+  gallery: [
+    "assets/img/projects/graphic-design/meme-designs/meme.jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (2).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (3).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (4).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (5).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (6).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (7).jpg",
+    "assets/img/projects/graphic-design/meme-designs/meme (8).jpg"
+  ]
+},
+  
 {
   id: "business-card-designs",
   title: "Business Card Designs",
